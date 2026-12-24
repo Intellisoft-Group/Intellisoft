@@ -71,14 +71,33 @@ function coverToImages(coverPath: string | null, title: string) {
   };
 }
 
+function readExistingPostFile(slug: string): Record<string, unknown> | null {
+  const file = path.join(POSTS_DIR, `${slug}.json`);
+  if (!fs.existsSync(file)) return null;
+  try {
+    return JSON.parse(fs.readFileSync(file, "utf8")) as Record<string, unknown>;
+  } catch {
+    return null;
+  }
+}
+
 export function writeBlogPostFile(post: SyncPost): void {
   ensureDirs();
+  const existing = readExistingPostFile(post.slug);
   const category = post.categoryName || "Insights";
   const categorySlug = post.categorySlug || slugify(category);
   const publishedAt = (post.publishedAt || post.updatedAt).toISOString();
   const images = coverToImages(post.coverPath, post.title);
+  const existingCard =
+    existing && typeof existing.cardImage === "object" && existing.cardImage
+      ? (existing.cardImage as { jpg?: string; webp?: string })
+      : null;
+  const existingCover =
+    (typeof existing?.coverPath === "string" && existing.coverPath) || existingCard?.jpg || existingCard?.webp || null;
+  const keepExistingImages = Boolean(existing && (!post.coverPath || post.coverPath === existingCover));
 
   const filePost = {
+    ...(existing || {}),
     title: post.title,
     slug: post.slug,
     metaTitle: post.seoTitle || `${post.title} | Intellisoft`,
@@ -86,16 +105,16 @@ export function writeBlogPostFile(post: SyncPost): void {
     excerpt: post.excerpt || post.seoDescription || "",
     category,
     categorySlug,
-    author: post.authorName || "Intellisoft Team",
+    author: post.authorName || (typeof existing?.author === "string" ? existing.author : "Intellisoft Team"),
     status: post.status,
-    noindex: false,
+    noindex: post.status === "published" ? false : Boolean(existing?.noindex),
     publishedAt,
     updatedAt: post.updatedAt.toISOString(),
     readingTimeMin: post.readingTimeMin || 1,
     bodyHtml: post.bodyHtml,
     tags: post.tagNames || [],
-    ...images,
-    canonicalPath: `blog/${post.slug}/`,
+    ...(keepExistingImages ? {} : images),
+    canonicalPath: typeof existing?.canonicalPath === "string" ? existing.canonicalPath : `blog/${post.slug}/`,
   };
 
   fs.writeFileSync(path.join(POSTS_DIR, `${post.slug}.json`), JSON.stringify(filePost, null, 2) + "\n", "utf8");

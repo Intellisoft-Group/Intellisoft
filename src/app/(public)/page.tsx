@@ -10,7 +10,7 @@ import { locationLinksVisible } from "@/lib/workspace-settings";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Intellisoft – Technology Company in India | Software & AI",
+  title: "Intellisoft – Technology Company in India",
   description:
     "Intellisoft is a technology company in India building software, web and mobile apps, AI, cloud and digital solutions for growing businesses.",
   alternates: { canonical: absUrl("") },

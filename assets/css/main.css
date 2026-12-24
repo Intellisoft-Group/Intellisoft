@@ -8764,6 +8764,21 @@ a.people-portrait:hover {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 16px;
   }
+  .people-portrait-caption {
+    padding: 2.75rem 0.55rem 0.75rem;
+  }
+  .people-portrait-name,
+  .people-portrait-role {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .people-portrait-name {
+    font-size: 1rem;
+  }
+  .people-portrait-role {
+    font-size: 0.75rem;
+  }
   .people-profile-portrait {
     max-width: none;
   }

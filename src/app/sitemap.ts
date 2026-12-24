@@ -59,6 +59,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     entries.push({ url: absUrl(`platforms/${pl.id}`), lastModified: now, changeFrequency: "monthly", priority: 0.7 });
   }
 
+  const leadership = await getContent<{ leaders?: { slug?: string }[] }>("leadership");
+  for (const leader of leadership.leaders || []) {
+    const slug = String(leader.slug || "").trim();
+    if (!slug) continue;
+    entries.push({
+      url: absUrl(`leadership/${slug}`),
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.65,
+    });
+  }
+
   const idx = getBlogIndex();
   for (const cat of idx?.categories || []) {
     entries.push({

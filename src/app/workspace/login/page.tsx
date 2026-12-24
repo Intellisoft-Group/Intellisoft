@@ -1,9 +1,21 @@
+import type { Metadata } from "next";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { WorkspaceLoginForm } from "@/components/workspace/WorkspaceLoginForm";
 import { authenticateUser, createSession, getSessionUser } from "@/lib/auth";
 import { verifyMathCaptcha } from "@/lib/math-captcha";
 import { isRateLimited } from "@/lib/rate-limit";
+
+export const metadata: Metadata = {
+  title: "Workspace sign in | Intellisoft",
+  robots: {
+    index: false,
+    follow: false,
+    nocache: true,
+    noarchive: true,
+    nosnippet: true,
+  },
+};
 
 function safeWorkspaceNext(raw: FormDataEntryValue | string | null | undefined): string {
   const value = String(raw || "").trim();

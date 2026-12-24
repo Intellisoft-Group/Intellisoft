@@ -5,6 +5,7 @@ import { desc, eq } from "drizzle-orm";
 import { WorkspaceShell } from "@/components/WorkspaceShell";
 import { getDb, schema } from "@/db";
 import { canWriteBlog, getSessionUser } from "@/lib/auth";
+import { importFileBlogPostsIntoWorkspace } from "@/lib/workspace-blog-import";
 import { unsyncWorkspacePostFile } from "@/lib/workspace-blog-sync";
 
 export const dynamic = "force-dynamic";
@@ -31,6 +32,7 @@ export default async function WorkspaceBlogListPage() {
   const user = await getSessionUser();
   if (!canWriteBlog(user)) redirect("/workspace");
   const db = getDb();
+  if (db) await importFileBlogPostsIntoWorkspace();
   const posts = db
     ? await db
         .select({
@@ -44,7 +46,6 @@ export default async function WorkspaceBlogListPage() {
         })
         .from(schema.workspaceBlogPosts)
         .orderBy(desc(schema.workspaceBlogPosts.updatedAt))
-        .limit(100)
     : [];
 
   return (

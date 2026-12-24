@@ -3,6 +3,7 @@ import path from "node:path";
 import bcrypt from "bcryptjs";
 import { getDb, schema } from "./index";
 import { DATA_MODULES } from "../lib/modules";
+import { importFileBlogPostsIntoWorkspace } from "../lib/workspace-blog-import";
 
 async function seed() {
   const db = getDb();
@@ -63,7 +64,10 @@ async function seed() {
       });
   }
 
-  console.log("Seed complete: super admin, default blog categories, and content modules synced to PostgreSQL.");
+  const importedPosts = await importFileBlogPostsIntoWorkspace();
+  console.log(
+    `Seed complete: super admin, default blog categories, content modules, and ${importedPosts} blog posts synced to PostgreSQL.`
+  );
   process.exit(0);
 }
 

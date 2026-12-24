@@ -34,7 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <link rel="preload" href="/assets/images/logo.svg" as="image" type="image/svg+xml" />
         <link rel="preload" href="/assets/images/content/home-hero-poster.jpg" as="image" />
-        <link rel="stylesheet" href="/assets/css/main.css?v=20261224s32" />
+        <link rel="stylesheet" href="/assets/css/main.css?v=20261224s33" />
       </head>
       <body className={plusJakarta.className}>{children}</body>
     </html>

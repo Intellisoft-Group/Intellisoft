@@ -5,6 +5,7 @@ import { WorkspaceShell } from "@/components/WorkspaceShell";
 import { getDb, schema } from "@/db";
 import { canAccessInquiries, canManageContent, canWriteBlog, getSessionUser } from "@/lib/auth";
 import { getContent } from "@/lib/content";
+import { importFileBlogPostsIntoWorkspace } from "@/lib/workspace-blog-import";
 import { getSetting } from "@/lib/workspace-settings";
 import { inquiryStatusClass, inquiryStatusLabel } from "@/lib/workspace-labels";
 
@@ -51,6 +52,7 @@ export default async function WorkspaceDashboardPage() {
           .limit(8);
       }
       if (showBlog) {
+        await importFileBlogPostsIntoWorkspace();
         const [bCount] = await db.select({ c: sql<number>`count(*)::int` }).from(schema.workspaceBlogPosts);
         blogTotal = bCount?.c || 0;
       }
