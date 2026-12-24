@@ -39,7 +39,11 @@ export async function POST(req: NextRequest) {
 
   if (file.type.startsWith("image/") && file.type !== "image/gif") {
     storedName = `${prefix}.webp`;
-    outBuf = await sharp(buf).resize({ width: 1600, withoutEnlargement: true }).webp({ quality: 84 }).toBuffer();
+    try {
+      outBuf = await sharp(buf).resize({ width: 1600, withoutEnlargement: true }).webp({ quality: 84 }).toBuffer();
+    } catch {
+      return NextResponse.json({ ok: false, error: "That image could not be processed." }, { status: 422 });
+    }
     finalMime = "image/webp";
   } else {
     const ext = file.type === "application/pdf" ? "pdf" : "gif";

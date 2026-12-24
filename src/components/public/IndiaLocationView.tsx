@@ -16,6 +16,7 @@ import {
   type IndiaPageRecord,
 } from "@/lib/india-pages";
 import { INDIA_REGION_ORDER, regionForStateSlug } from "@/lib/india-regions";
+import { jsonLd } from "@/lib/json-ld";
 
 const METRO_URLS = [
   "/india/delhi/",
@@ -277,7 +278,7 @@ export async function IndiaLocationView({ page }: { page: IndiaPageRecord }) {
           <script
             key={index}
             type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(node) }}
+            dangerouslySetInnerHTML={{ __html: jsonLd(node) }}
           />
         ))}
 
@@ -510,7 +511,7 @@ export async function IndiaLocationView({ page }: { page: IndiaPageRecord }) {
         <script
           key={index}
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(node) }}
+          dangerouslySetInnerHTML={{ __html: jsonLd(node) }}
         />
       ))}
 

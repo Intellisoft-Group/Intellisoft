@@ -53,7 +53,6 @@ export function ServiceDetailView({
                       width={800}
                       height={500}
                       decoding="async"
-                      fetchPriority="high"
                     />
                   </picture>
                 </figure>

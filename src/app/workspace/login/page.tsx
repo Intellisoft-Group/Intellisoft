@@ -1,5 +1,8 @@
+import { headers } from "next/headers";
 import { redirect } from "next/navigation";
+import { WorkspaceLoginForm } from "@/components/workspace/WorkspaceLoginForm";
 import { authenticateUser, createSession, getSessionUser } from "@/lib/auth";
+import { verifyMathCaptcha } from "@/lib/math-captcha";
 import { isRateLimited } from "@/lib/rate-limit";
 
 function safeWorkspaceNext(raw: FormDataEntryValue | string | null | undefined): string {
@@ -14,6 +17,7 @@ function loginErrorMessage(error?: string): string | null {
   if (error === "missing") return "Enter both email and password to continue.";
   if (error === "rate") return "Too many login attempts. Try again in 15 minutes.";
   if (error === "invalid") return "Invalid email or password.";
+  if (error === "captcha") return "Incorrect or expired security check. Please try again.";
   return null;
 }
 
@@ -25,8 +29,15 @@ async function loginAction(formData: FormData) {
   if (!email || !password) {
     redirect(`/workspace/login?error=missing${next !== "/workspace" ? `&next=${encodeURIComponent(next)}` : ""}`);
   }
-  if (isRateLimited(`login:${email}`, 8, 15 * 60 * 1000)) {
+  const headerStore = await headers();
+  const ip = (headerStore.get("x-forwarded-for")?.split(",")[0]?.trim() || "local").slice(0, 45);
+  if (isRateLimited(`login:${email}:${ip}`, 8, 15 * 60 * 1000)) {
     redirect(`/workspace/login?error=rate${next !== "/workspace" ? `&next=${encodeURIComponent(next)}` : ""}`);
+  }
+  const captchaToken = String(formData.get("captcha_token") || "");
+  const captchaAnswer = String(formData.get("captcha_answer") || "");
+  if (!verifyMathCaptcha(captchaToken, captchaAnswer)) {
+    redirect(`/workspace/login?error=captcha${next !== "/workspace" ? `&next=${encodeURIComponent(next)}` : ""}`);
   }
   const user = await authenticateUser(email, password);
   if (!user) {
@@ -63,25 +74,7 @@ export default async function WorkspaceLoginPage({
         <h1>Sign in to Workspace</h1>
         <p className="ws-login-lead">Use your Intellisoft workspace account to manage the website.</p>
 
-        <form action={loginAction} className="ws-login-form">
-          <input type="hidden" name="next" value={next} />
-          {errorMessage ? (
-            <div className="ws-alert ws-alert-error" role="alert">
-              {errorMessage}
-            </div>
-          ) : null}
-          <label className="ws-login-field">
-            Email
-            <input name="email" type="email" autoComplete="username" required />
-          </label>
-          <label className="ws-login-field">
-            Password
-            <input name="password" type="password" autoComplete="current-password" required />
-          </label>
-          <button type="submit" className="btn btn-primary ws-login-submit">
-            Sign in
-          </button>
-        </form>
+        <WorkspaceLoginForm action={loginAction} next={next} errorMessage={errorMessage} />
 
         <p className="ws-login-foot">
           <a href="/">Back to website</a>

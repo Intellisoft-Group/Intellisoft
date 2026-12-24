@@ -89,7 +89,6 @@ export async function PublicShell({ children }: { children: React.ReactNode }) {
               width={160}
               height={40}
               decoding="async"
-              fetchPriority="high"
             />
           </Link>
           <nav className="nav-desktop" aria-label="Primary">
@@ -155,11 +154,13 @@ export async function PublicShell({ children }: { children: React.ReactNode }) {
                   {item.label} {chevron}
                 </button>
                 <div className="mobile-submenu">
-                  {item.children!.map((ch) => (
-                    <Link key={ch.label} href={normalizeHref(ch.href)}>
-                      {ch.label}
-                    </Link>
-                  ))}
+                  <div className="mobile-submenu-inner">
+                    {item.children!.map((ch) => (
+                      <Link key={ch.label} href={normalizeHref(ch.href)}>
+                        {ch.label}
+                      </Link>
+                    ))}
+                  </div>
                 </div>
               </div>
             );

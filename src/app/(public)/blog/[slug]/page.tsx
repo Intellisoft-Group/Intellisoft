@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { absUrl } from "@/lib/content";
-import { decodeHtmlEntities, injectTocAndAnchors, purifyBlogHtml, stripInlineFaqSection } from "@/lib/blog";
+import { decodeHtmlEntities, injectTocAndAnchors, purifyBlogHtml, stripInlineFaqSection, stripLeadingH1 } from "@/lib/blog";
+import { jsonLd } from "@/lib/json-ld";
 import {
   formatPublishedDate,
   getBlogPost,
@@ -50,7 +51,7 @@ export default async function BlogPostPage({ params }: Props) {
   const post = getBlogPost(slug);
   if (!post || !isPubliclyVisible(post)) notFound();
 
-  const clean = purifyBlogHtml(post.bodyHtml);
+  const clean = stripLeadingH1(purifyBlogHtml(post.bodyHtml));
   const { html: anchored } = injectTocAndAnchors(clean);
   const faqs = (post.faqs || []).map((f) => ({
     question: decodeHtmlEntities(f.question),
@@ -111,7 +112,7 @@ export default async function BlogPostPage({ params }: Props) {
           // eslint-disable-next-line react/no-array-index-key
           key={i}
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(node) }}
+          dangerouslySetInnerHTML={{ __html: jsonLd(node) }}
         />
       ))}
       <div className="container blog-layout">
@@ -127,15 +128,10 @@ export default async function BlogPostPage({ params }: Props) {
             <time dateTime={post.publishedAt}>
               Published: <strong>{formatPublishedDate(post.publishedAt)}</strong>
             </time>
-            {post.readingTimeMin ? (
-              <span>
-                <strong>{post.readingTimeMin} min</strong> read
-              </span>
-            ) : null}
           </div>
 
           {post.featuredHtml ? (
-            <div className="blog-post-cover" dangerouslySetInnerHTML={{ __html: post.featuredHtml }} />
+            <div className="blog-post-cover" dangerouslySetInnerHTML={{ __html: purifyBlogHtml(post.featuredHtml) }} />
           ) : null}
 
           <div className="blog-content" dangerouslySetInnerHTML={{ __html: html }} />

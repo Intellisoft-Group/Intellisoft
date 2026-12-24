@@ -12,10 +12,10 @@ const inquirySchema = z.object({
   email: z.string().trim().email("Valid email is required").max(190),
   phone: z.string().trim().max(60).optional().default(""),
   company: z.string().trim().max(160).optional().default(""),
-  subject: z.string().trim().max(255).optional().default(""),
   service_interest: z.string().trim().max(160).optional().default(""),
   budget_range: z.string().trim().max(80).optional().default(""),
   message: z.string().trim().min(1, "Message is required").max(10000),
+  marketing_consent: z.boolean().optional().default(false),
   source_page: z.string().trim().max(255).optional().default(""),
   city: z.string().trim().max(160).optional().default(""),
   page_url: z.string().trim().max(255).optional().default(""),
@@ -25,13 +25,14 @@ const inquirySchema = z.object({
   utm_content: z.string().trim().max(160).optional().default(""),
   utm_term: z.string().trim().max(160).optional().default(""),
   website: z.string().optional().default(""),
+  hp_company: z.string().optional().default(""),
   _csrf: z.string().optional().default(""),
   captcha_token: z.string().min(1, "Security check is required"),
   captcha_answer: z.union([z.string(), z.number()]),
 });
 
 export async function POST(req: NextRequest) {
-  const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "127.0.0.1";
+  const ip = (req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "127.0.0.1").slice(0, 45);
   if (isRateLimited(`inquiry:${ip}`, 20, 60 * 60 * 1000)) {
     return NextResponse.json({ ok: false, error: "Too many submissions. Please try again later." }, { status: 429 });
   }
@@ -44,7 +45,8 @@ export async function POST(req: NextRequest) {
   }
 
   // Honeypot
-  if (typeof rawBody.website === "string" && rawBody.website.trim() !== "") {
+  const honeypot = [rawBody.hp_company, rawBody.website].find((value) => typeof value === "string" && value.trim());
+  if (honeypot) {
     return NextResponse.json({ ok: true, id: 0 });
   }
 
@@ -101,11 +103,11 @@ export async function POST(req: NextRequest) {
         email: d.email,
         phone: d.phone || null,
         company: d.company || null,
-        subject: d.subject || null,
         serviceInterest: d.service_interest || null,
         budgetRange: d.budget_range || null,
         message: storedMessage,
-        sourcePage: d.page_url || d.source_page || req.headers.get("referer") || null,
+        marketingConsent: d.marketing_consent,
+        sourcePage: (d.page_url || d.source_page || req.headers.get("referer") || "").slice(0, 255) || null,
         ipAddress: ip,
         userAgent: (req.headers.get("user-agent") || "").slice(0, 255),
       })
@@ -121,6 +123,7 @@ export async function POST(req: NextRequest) {
       serviceInterest: d.service_interest,
       budgetRange: d.budget_range,
       message: storedMessage,
+      marketingConsent: d.marketing_consent,
     }).catch(() => {});
 
     sendInquiryAutoReply(d.email, d.full_name).catch(() => {});

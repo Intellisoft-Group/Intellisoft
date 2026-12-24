@@ -11,6 +11,7 @@ export interface InquiryNotificationPayload {
   serviceInterest?: string | null;
   budgetRange?: string | null;
   message: string;
+  marketingConsent?: boolean | null;
 }
 
 function createTransport() {
@@ -43,6 +44,7 @@ export async function sendInquiryNotification(payload: InquiryNotificationPayloa
     payload.company ? `Company: ${payload.company}` : null,
     payload.serviceInterest ? `Service: ${payload.serviceInterest}` : null,
     payload.budgetRange ? `Budget: ${payload.budgetRange}` : null,
+    `Marketing and call consent: ${payload.marketingConsent ? "Yes" : "No"}`,
     "",
     payload.message,
   ]

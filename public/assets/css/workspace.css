@@ -1839,10 +1839,100 @@ button.ws-cms-tab {
   box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.16);
 }
 
+.ws-login-password {
+  position: relative;
+  display: block;
+}
+
+.ws-login-password input {
+  padding-right: 44px;
+}
+
+.ws-login-eye {
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #64748b;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.ws-login-eye:hover,
+.ws-login-eye:focus-visible {
+  color: #4f46e5;
+  outline: none;
+}
+
+.ws-login-eye svg {
+  width: 20px;
+  height: 20px;
+}
+
+.ws-login-captcha-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) 40px;
+  gap: 8px;
+  align-items: center;
+}
+
+.ws-login-captcha-question {
+  min-width: 4.75rem;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #f8fafc;
+  color: #0f172a;
+  font-weight: 700;
+  text-align: center;
+}
+
+.ws-login-captcha-refresh {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #fff;
+  color: #475569;
+  cursor: pointer;
+}
+
+.ws-login-captcha-refresh:hover:not(:disabled),
+.ws-login-captcha-refresh:focus-visible {
+  border-color: #4f46e5;
+  color: #4f46e5;
+  outline: none;
+}
+
+.ws-login-captcha-refresh:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.ws-login-captcha-refresh svg {
+  width: 18px;
+  height: 18px;
+}
+
 .ws-login-submit {
   width: 100%;
   margin-top: 4px;
   padding: 11px 14px;
+}
+
+.ws-login-submit:disabled {
+  opacity: 0.65;
+  cursor: default;
 }
 
 .ws-login-foot {
@@ -1962,5 +2052,80 @@ button.ws-cms-tab {
   }
   .ws-main-actions .btn {
     flex: 1 1 auto;
+  }
+}
+
+/* Mobile: inset workspace controls and keep a consistent tap height */
+@media (max-width: 1024px) {
+  .ws-topbar {
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 900px) {
+  .ws-main {
+    padding: 16px 20px 32px;
+    padding-top: 76px;
+  }
+}
+
+@media (max-width: 640px) {
+  .ws-login {
+    padding: 24px 20px;
+  }
+
+  .ws-login-card {
+    padding: 24px 20px 20px;
+  }
+
+  .ws-toolbar input[type="search"],
+  .ws-toolbar input[type="text"],
+  .ws-toolbar input[type="email"],
+  .ws-toolbar input[type="password"],
+  .ws-toolbar select,
+  .ws-label input,
+  .ws-label select,
+  .ws-label textarea,
+  .ws-form-field input[type="text"],
+  .ws-form-field input[type="number"],
+  .ws-form-field textarea,
+  .ws-form-list input[type="text"],
+  .ws-form-list textarea,
+  .ws-form-image-controls input[type="text"],
+  .ws-select,
+  .ws-textarea,
+  .ws-login-field input,
+  .ws-post-slug input {
+    min-height: 48px;
+    font-size: 16px;
+    box-sizing: border-box;
+  }
+
+  .ws-label textarea,
+  .ws-form-field textarea,
+  .ws-form-list textarea,
+  .ws-textarea {
+    min-height: 120px;
+  }
+
+  .ws-login-field input,
+  .ws-login-submit,
+  .ws-toolbar input[type="search"] {
+    width: 100%;
+  }
+
+  .ws-login-captcha-row {
+    grid-template-columns: auto minmax(0, 1fr) 48px;
+  }
+
+  .ws-login-captcha-question,
+  .ws-login-captcha-refresh,
+  .ws-login-submit {
+    min-height: 48px;
+  }
+
+  .ws-login-captcha-refresh {
+    width: 48px;
+    height: 48px;
   }
 }

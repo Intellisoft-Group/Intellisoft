@@ -138,20 +138,35 @@ export default async function HomePage() {
           <p className="trust-strip-label">Trusted by</p>
           <div className="trust-strip-logos">
             <div className="marquee marquee-compact">
-              <div className="marquee-track">
-                {[...clients, ...clients].map((c, i) => (
-                  <div className="client-logo client-logo-img" key={`${c.name}-${i}`}>
-                    <img
-                      src={mediaUrl(c.logo)}
-                      alt={c.name}
-                      width={128}
-                      height={34}
-                      loading={i < clients.length ? "eager" : "lazy"}
-                      decoding="async"
-                      fetchPriority={i < 4 ? "high" : "auto"}
-                    />
-                  </div>
-                ))}
+              <div className="marquee-track trust-logo-track">
+                <div className="trust-logo-seq">
+                  {clients.map((c, i) => (
+                    <div className="client-logo client-logo-img" key={c.name}>
+                      <img
+                        src={mediaUrl(c.logo)}
+                        alt={c.name}
+                        width={124}
+                        height={46}
+                        loading="eager"
+                        decoding="async"
+                      />
+                    </div>
+                  ))}
+                </div>
+                <div className="trust-logo-seq" aria-hidden="true">
+                  {clients.map((c) => (
+                    <div className="client-logo client-logo-img" key={`clone-${c.name}`}>
+                      <img
+                        src={mediaUrl(c.logo)}
+                        alt=""
+                        width={124}
+                        height={46}
+                        loading="eager"
+                        decoding="async"
+                      />
+                    </div>
+                  ))}
+                </div>
               </div>
             </div>
           </div>

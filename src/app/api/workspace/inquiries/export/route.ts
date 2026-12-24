@@ -36,12 +36,17 @@ export async function GET(req: NextRequest) {
     );
   }
 
-  const rows = await db
-    .select()
-    .from(schema.workspaceInquiries)
-    .where(and(...filters))
-    .orderBy(desc(schema.workspaceInquiries.createdAt))
-    .limit(2000);
+  let rows: (typeof schema.workspaceInquiries.$inferSelect)[] = [];
+  try {
+    rows = await db
+      .select()
+      .from(schema.workspaceInquiries)
+      .where(and(...filters))
+      .orderBy(desc(schema.workspaceInquiries.createdAt))
+      .limit(2000);
+  } catch {
+    return NextResponse.json({ ok: false, error: "Unable to export inquiries." }, { status: 500 });
+  }
 
   const header = [
     "id",
@@ -51,14 +56,18 @@ export async function GET(req: NextRequest) {
     "email",
     "phone",
     "company",
-    "subject",
     "serviceInterest",
     "budgetRange",
     "message",
+    "marketingConsent",
     "sourcePage",
     "createdAt",
   ];
-  const escape = (v: unknown) => `"${String(v ?? "").replace(/"/g, '""')}"`;
+  const escape = (v: unknown) => {
+    let value = String(v ?? "");
+    if (/^[=+\-@\t\r]/.test(value)) value = `'${value}`;
+    return `"${value.replace(/"/g, '""')}"`;
+  };
   const lines = [
     header.join(","),
     ...rows.map((r) =>
@@ -70,12 +79,12 @@ export async function GET(req: NextRequest) {
         r.email,
         r.phone,
         r.company,
-        r.subject,
         r.serviceInterest,
         r.budgetRange,
         r.message,
+        r.marketingConsent == null ? "" : r.marketingConsent ? "Yes" : "No",
         r.sourcePage,
-        r.createdAt.toISOString(),
+        r.createdAt instanceof Date ? r.createdAt.toISOString() : String(r.createdAt ?? ""),
       ]
         .map(escape)
         .join(",")

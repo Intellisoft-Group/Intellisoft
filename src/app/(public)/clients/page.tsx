@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 export default async function ClientsPage() {
   const site = await getContent<{
-    clients?: { name: string; logo: string; industry?: string }[];
+    clients?: { name: string; logo: string }[];
   }>("site");
   const clients = site.clients || [];
 
@@ -35,8 +35,6 @@ export default async function ClientsPage() {
                 <div className="client-grid-logo">
                   <img src={mediaUrl(c.logo)} alt={`${c.name} logo`} loading="lazy" />
                 </div>
-                <h3>{c.name}</h3>
-                {c.industry ? <p className="client-grid-industry">{c.industry}</p> : null}
               </article>
             ))}
           </div>

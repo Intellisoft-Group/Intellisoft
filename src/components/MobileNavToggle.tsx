@@ -1,32 +1,49 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 
 const PANEL_ID = "site-mobile-nav";
-const CLOSE_MS = 320;
+let snapFrame = 0;
+
+function cancelHeaderSnap() {
+  if (!snapFrame) return;
+  cancelAnimationFrame(snapFrame);
+  snapFrame = 0;
+}
+
+function releaseHeaderSnap() {
+  cancelHeaderSnap();
+  snapFrame = requestAnimationFrame(() => {
+    snapFrame = requestAnimationFrame(() => {
+      document.body.classList.remove("mobile-nav-snap");
+      snapFrame = 0;
+    });
+  });
+}
 
 function applyScrollLock(isOpen: boolean) {
   const header = document.querySelector<HTMLElement>(".site-header");
+  const wasOpen = document.body.classList.contains("mobile-nav-open");
+  /* Keep the header transition off until the closed style paints, so the white logo strip clears with the panel */
+  if (isOpen) {
+    cancelHeaderSnap();
+    document.body.classList.remove("mobile-nav-snap");
+  } else if (wasOpen) {
+    document.body.classList.add("mobile-nav-snap");
+  }
   document.body.classList.toggle("mobile-nav-open", isOpen);
   document.body.style.overflow = isOpen ? "hidden" : "";
   /* Rely on html { scrollbar-gutter: stable } — do not pad body/header or the toggle jumps */
   if (header && isOpen) header.classList.remove("header-at-footer");
+  if (!isOpen && wasOpen) releaseHeaderSnap();
 }
 
 export function MobileNavToggle() {
   const [open, setOpen] = useState(false);
-  const closeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   useEffect(() => {
     const panel = document.getElementById(PANEL_ID);
     if (!panel) return;
-
-    const clearCloseTimer = () => {
-      if (closeTimerRef.current) {
-        clearTimeout(closeTimerRef.current);
-        closeTimerRef.current = null;
-      }
-    };
 
     const onLinkClick = (e: Event) => {
       const target = e.target as HTMLElement | null;
@@ -40,49 +57,28 @@ export function MobileNavToggle() {
     panel.addEventListener("click", onLinkClick);
     document.addEventListener("keydown", onKey);
 
-    clearCloseTimer();
-
     if (open) {
       applyScrollLock(true);
       panel.classList.add("open");
     } else {
+      applyScrollLock(false);
       panel.classList.remove("open");
-      let closed = false;
-      const finishClose = () => {
-        if (closed) return;
-        closed = true;
-        clearCloseTimer();
-        panel.removeEventListener("transitionend", onTransitionEnd);
-        applyScrollLock(false);
-      };
-      const onTransitionEnd = (e: TransitionEvent) => {
-        if (e.target !== panel) return;
-        if (e.propertyName !== "opacity" && e.propertyName !== "transform") return;
-        finishClose();
-      };
-      /* Already closed with no animation (first mount) */
-      if (!document.body.classList.contains("mobile-nav-open")) {
-        applyScrollLock(false);
-      } else {
-        panel.addEventListener("transitionend", onTransitionEnd);
-        closeTimerRef.current = setTimeout(finishClose, CLOSE_MS);
-      }
     }
 
     return () => {
       panel.removeEventListener("click", onLinkClick);
       document.removeEventListener("keydown", onKey);
-      clearCloseTimer();
     };
   }, [open]);
 
   useEffect(() => {
     return () => {
       const panel = document.getElementById(PANEL_ID);
-      if (closeTimerRef.current) clearTimeout(closeTimerRef.current);
       if (!panel) return;
+      cancelHeaderSnap();
       panel.classList.remove("open");
       document.body.classList.remove("mobile-nav-open");
+      document.body.classList.remove("mobile-nav-snap");
       document.body.style.overflow = "";
     };
   }, []);

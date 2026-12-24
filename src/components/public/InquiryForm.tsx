@@ -1,9 +1,48 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState, type ReactNode } from "react";
+import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 
 type FormType = "contact" | "quote";
+
+function RequiredMark() {
+  return (
+    <>
+      <span className="req" aria-hidden="true">
+        *
+      </span>
+      <span className="sr-only"> required</span>
+    </>
+  );
+}
+
+function FieldError({ id, message }: { id: string; message?: string }) {
+  if (!message) return null;
+  return (
+    <p className="form-field-error" id={id} role="alert">
+      {message}
+    </p>
+  );
+}
+
+function FieldIcon({ children, align = "center" }: { children: ReactNode; align?: "center" | "top" }) {
+  return (
+    <span className={`form-field-icon${align === "top" ? " form-field-icon-top" : ""}`} aria-hidden="true">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.75"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        focusable="false"
+      >
+        {children}
+      </svg>
+    </span>
+  );
+}
 
 export function InquiryForm({
   formType = "contact",
@@ -26,26 +65,24 @@ export function InquiryForm({
   const [captchaToken, setCaptchaToken] = useState("");
   const [captchaAnswer, setCaptchaAnswer] = useState("");
   const [captchaLoading, setCaptchaLoading] = useState(true);
+  const [captchaError, setCaptchaError] = useState("");
+  const [fieldErrors, setFieldErrors] = useState<Record<string, string>>({});
 
   const defaults = useMemo(() => {
     const role = searchParams.get("role") || "";
     const service = searchParams.get("service") || "";
-    let subject = "";
+    const serviceLabel = service.replace(/[-_]+/g, " ");
     let message = "";
     if (role) {
-      subject = `Job application: ${role}`;
       message = `I would like to apply for the ${role} role at Intellisoft.\n\n`;
-    } else if (service) {
-      const label = service.replace(/[-_]+/g, " ");
-      subject = `Inquiry: ${label}`;
-      message = `Service interest: ${label}\n\n`;
     }
-    return { subject, message, service };
+    return { message, service: serviceLabel };
   }, [searchParams]);
 
   const loadCaptcha = useCallback(async () => {
     setCaptchaLoading(true);
     setCaptchaAnswer("");
+    setCaptchaError("");
     try {
       const res = await fetch("/api/v1/captcha");
       const json = (await res.json()) as { ok?: boolean; question?: string; token?: string };
@@ -57,6 +94,7 @@ export function InquiryForm({
     } catch {
       setCaptchaQuestion("");
       setCaptchaToken("");
+      setCaptchaError("Could not load the security check. Refresh and try again.");
     } finally {
       setCaptchaLoading(false);
     }
@@ -68,65 +106,14 @@ export function InquiryForm({
     void loadCaptcha();
   }, [formType, loadCaptcha]);
 
-  // Refresh CAPTCHA after idle time, and before the signed token expires.
+  // Refresh the security check before the signed token expires. Keep the typed answer until then.
   useEffect(() => {
-    const IDLE_MS = 3 * 60 * 1000;
     const MAX_AGE_MS = 8 * 60 * 1000;
-    let idleTimer: ReturnType<typeof setTimeout> | undefined;
-    let maxAgeTimer: ReturnType<typeof setTimeout> | undefined;
-
-    const armIdle = () => {
-      if (idleTimer) clearTimeout(idleTimer);
-      idleTimer = setTimeout(() => {
-        if (document.visibilityState === "visible") {
-          void loadCaptcha();
-          armIdle();
-          armMaxAge();
-        }
-      }, IDLE_MS);
-    };
-
-    const armMaxAge = () => {
-      if (maxAgeTimer) clearTimeout(maxAgeTimer);
-      maxAgeTimer = setTimeout(() => {
-        if (document.visibilityState === "visible") {
-          void loadCaptcha();
-          armIdle();
-          armMaxAge();
-        }
-      }, MAX_AGE_MS);
-    };
-
-    const onActivity = () => {
-      armIdle();
-    };
-
-    const onVisibility = () => {
-      if (document.visibilityState === "visible") {
-        void loadCaptcha();
-        armIdle();
-        armMaxAge();
-      }
-    };
-
-    const events: (keyof WindowEventMap)[] = ["mousemove", "keydown", "scroll", "touchstart", "click"];
-    for (const ev of events) {
-      window.addEventListener(ev, onActivity, { passive: true });
-    }
-    document.addEventListener("visibilitychange", onVisibility);
-
-    armIdle();
-    armMaxAge();
-
-    return () => {
-      if (idleTimer) clearTimeout(idleTimer);
-      if (maxAgeTimer) clearTimeout(maxAgeTimer);
-      for (const ev of events) {
-        window.removeEventListener(ev, onActivity);
-      }
-      document.removeEventListener("visibilitychange", onVisibility);
-    };
-  }, [loadCaptcha]);
+    const timer = window.setTimeout(() => {
+      void loadCaptcha();
+    }, MAX_AGE_MS);
+    return () => window.clearTimeout(timer);
+  }, [captchaToken, loadCaptcha]);
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -135,14 +122,30 @@ export function InquiryForm({
     setError("");
     const form = e.currentTarget;
     const data = new FormData(form);
-    if (String(data.get("website") || "").trim()) {
+    if (String(data.get("hp_company") || "").trim()) {
       setStatus("ok");
       setPending(false);
       return;
     }
 
+    const name = String(data.get("name") || "").trim();
+    const email = String(data.get("email") || "").trim();
+    const message = String(data.get("message") || "").trim();
     const answer = String(data.get("captcha_answer") || captchaAnswer || "").trim();
-    if (!captchaToken || !answer) {
+    const nextErrors: Record<string, string> = {};
+    if (!name) nextErrors.name = "Full name is required.";
+    if (!email) nextErrors.email = "Email is required.";
+    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) nextErrors.email = "Enter a valid email.";
+    if (!message) nextErrors.message = "Message is required.";
+    if (!answer) nextErrors.captcha_answer = "Security check is required.";
+    if (Object.keys(nextErrors).length) {
+      setFieldErrors(nextErrors);
+      setPending(false);
+      return;
+    }
+    setFieldErrors({});
+
+    if (!captchaToken) {
       setStatus("error");
       setError("Please complete the security check.");
       setPending(false);
@@ -161,11 +164,12 @@ export function InquiryForm({
         email: String(data.get("email") || ""),
         phone: String(data.get("phone") || ""),
         company: String(data.get("company") || ""),
-        subject: String(data.get("subject") || ""),
         service: String(data.get("service") || ""),
         budget: String(data.get("budget") || ""),
         message: String(data.get("message") || ""),
-        website: String(data.get("website") || ""),
+        marketing_consent: data.get("marketing_consent") === "yes",
+        hp_company: String(data.get("hp_company") || ""),
+        website: String(data.get("hp_company") || ""),
         source_page: locationFields?.pageUrl || (typeof window !== "undefined" ? window.location.pathname : ""),
         city: locationFields?.city || "",
         page_url: locationFields?.pageUrl || (typeof window !== "undefined" ? window.location.pathname : ""),
@@ -192,6 +196,7 @@ export function InquiryForm({
         throw new Error(json.error || "We could not submit your request right now. Please try again.");
       }
       form.reset();
+      setFieldErrors({});
       setStatus("ok");
       void loadCaptcha();
     } catch (err) {
@@ -204,47 +209,94 @@ export function InquiryForm({
   }
 
   return (
-    <form onSubmit={onSubmit} data-form-type={formType}>
+    <form onSubmit={onSubmit} data-form-type={formType} noValidate>
       <div className="form-grid">
         <div className="form-group">
-          <label htmlFor="name">Full name</label>
-          <input id="name" name="name" type="text" required placeholder="Your name" />
+          <label htmlFor="name">
+            Full name
+            <RequiredMark />
+          </label>
+          <div className="form-field">
+            <FieldIcon>
+              <circle cx="12" cy="8" r="3.25" />
+              <path d="M5.5 19.25c.7-3.1 3.2-5 6.5-5s5.8 1.9 6.5 5" />
+            </FieldIcon>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              required
+              placeholder="Your name"
+              aria-invalid={fieldErrors.name ? true : undefined}
+              aria-describedby={fieldErrors.name ? "name-error" : undefined}
+              onChange={() => setFieldErrors((prev) => ({ ...prev, name: "" }))}
+            />
+          </div>
+          <FieldError id="name-error" message={fieldErrors.name} />
         </div>
         <div className="form-group">
-          <label htmlFor="email">Email</label>
-          <input id="email" name="email" type="email" required placeholder="you@company.com" />
+          <label htmlFor="email">
+            Email
+            <RequiredMark />
+          </label>
+          <div className="form-field">
+            <FieldIcon>
+              <rect x="3.5" y="5.5" width="17" height="13" rx="2" />
+              <path d="M4.5 7.5 12 13l7.5-5.5" />
+            </FieldIcon>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              required
+              placeholder="you@company.com"
+              aria-invalid={fieldErrors.email ? true : undefined}
+              aria-describedby={fieldErrors.email ? "email-error" : undefined}
+              onChange={() => setFieldErrors((prev) => ({ ...prev, email: "" }))}
+            />
+          </div>
+          <FieldError id="email-error" message={fieldErrors.email} />
         </div>
         <div className="form-group">
           <label htmlFor="phone">Phone</label>
-          <input id="phone" name="phone" type="tel" placeholder="+91 ..." />
+          <div className="form-field">
+            <FieldIcon>
+              <path d="M7.5 3.75h3.1l1.15 3.2-1.7 1.15a12.4 12.4 0 0 0 5.85 5.85l1.15-1.7 3.2 1.15v3.1c0 .7-.55 1.3-1.25 1.35A15.4 15.4 0 0 1 3.15 5c.05-.7.65-1.25 1.35-1.25Z" />
+            </FieldIcon>
+            <input id="phone" name="phone" type="tel" placeholder="+91 ..." />
+          </div>
         </div>
         {showCompany ? (
           <div className="form-group">
             <label htmlFor="company">Company</label>
-            <input id="company" name="company" type="text" placeholder="Company name" />
+            <div className="form-field">
+              <FieldIcon>
+                <path d="M4.5 20.5V6.5A1.5 1.5 0 0 1 6 5h7.5A1.5 1.5 0 0 1 15 6.5v14" />
+                <path d="M15 10.5h3.5A1.5 1.5 0 0 1 20 12v8.5" />
+                <path d="M3.5 20.5h17" />
+                <path d="M7.5 8.5h1.5M11 8.5h1.5M7.5 12h1.5M11 12h1.5M7.5 15.5h1.5M11 15.5h1.5" />
+              </FieldIcon>
+              <input id="company" name="company" type="text" placeholder="Company name" />
+            </div>
           </div>
-        ) : (
-          <div className="form-group">
-            <label htmlFor="subject">Subject</label>
-            <input
-              id="subject"
-              name="subject"
-              type="text"
-              placeholder="How can we help?"
-              defaultValue={defaults.subject}
-            />
-          </div>
-        )}
+        ) : null}
         {showService ? (
           <div className="form-group">
             <label htmlFor="service">Service interest</label>
-            <input
-              id="service"
-              name="service"
-              type="text"
-              placeholder="e.g. Website development"
-              defaultValue={locationFields?.service || defaults.service}
-            />
+            <div className="form-field">
+              <FieldIcon>
+                <rect x="3.5" y="4.5" width="17" height="12" rx="2" />
+                <path d="M8 20h8" />
+                <path d="M12 16.5V20" />
+              </FieldIcon>
+              <input
+                id="service"
+                name="service"
+                type="text"
+                placeholder="e.g. Website development"
+                defaultValue={locationFields?.service || defaults.service}
+              />
+            </div>
           </div>
         ) : null}
         {locationFields ? (
@@ -257,50 +309,70 @@ export function InquiryForm({
         {showBudget ? (
           <div className="form-group">
             <label htmlFor="budget">Budget range</label>
-            <input id="budget" name="budget" type="text" placeholder="Optional" />
-          </div>
-        ) : null}
-        {showCompany ? (
-          <div className="form-group">
-            <label htmlFor="subject">Subject</label>
-            <input
-              id="subject"
-              name="subject"
-              type="text"
-              placeholder="How can we help?"
-              defaultValue={defaults.subject}
-            />
+            <div className="form-field">
+              <FieldIcon>
+                <rect x="3.5" y="6.5" width="17" height="11" rx="2" />
+                <path d="M3.5 10h17" />
+                <circle cx="12" cy="13.75" r="1.6" />
+              </FieldIcon>
+              <input id="budget" name="budget" type="text" placeholder="Optional" />
+            </div>
           </div>
         ) : null}
         <div className="form-group full">
-          <label htmlFor="message">Message</label>
-          <textarea
-            id="message"
-            name="message"
-            required
-            placeholder="Tell us about your project or inquiry"
-            defaultValue={defaults.message}
-          />
+          <label htmlFor="message">
+            Message
+            <RequiredMark />
+          </label>
+          <div className="form-field form-field-textarea">
+            <FieldIcon align="top">
+              <path d="M5 6.5h14A1.5 1.5 0 0 1 20.5 8v7A1.5 1.5 0 0 1 19 16.5H9.5L5 20v-3.5A1.5 1.5 0 0 1 3.5 15V8A1.5 1.5 0 0 1 5 6.5Z" />
+            </FieldIcon>
+            <textarea
+              id="message"
+              name="message"
+              required
+              placeholder="Tell us about your project or inquiry"
+              defaultValue={defaults.message}
+              aria-invalid={fieldErrors.message ? true : undefined}
+              aria-describedby={fieldErrors.message ? "message-error" : undefined}
+              onChange={() => setFieldErrors((prev) => ({ ...prev, message: "" }))}
+            />
+          </div>
+          <FieldError id="message-error" message={fieldErrors.message} />
         </div>
         <div className="form-group full form-captcha">
-          <label htmlFor="captcha_answer">Security check</label>
+          <label htmlFor="captcha_answer">
+            Security check
+            <RequiredMark />
+          </label>
           <div className="form-captcha-row">
             <span className="form-captcha-question" id="captcha_question" aria-live="polite">
               {captchaLoading ? "…" : captchaQuestion || "—"}
             </span>
-            <input
-              id="captcha_answer"
-              name="captcha_answer"
-              type="text"
-              inputMode="numeric"
-              required
-              autoComplete="off"
-              aria-describedby="captcha_question"
-              value={captchaAnswer}
-              onChange={(e) => setCaptchaAnswer(e.target.value)}
-              placeholder="Answer"
-              disabled={captchaLoading || !captchaToken}
-            />
+            <div className="form-field">
+              <FieldIcon>
+                <rect x="5" y="11" width="14" height="9" rx="2" />
+                <path d="M8.5 11V8.25a3.5 3.5 0 0 1 7 0V11" />
+              </FieldIcon>
+              <input
+                id="captcha_answer"
+                name="captcha_answer"
+                type="text"
+                inputMode="numeric"
+                required
+                autoComplete="off"
+                value={captchaAnswer}
+                onChange={(e) => {
+                  setCaptchaAnswer(e.target.value);
+                  setFieldErrors((prev) => ({ ...prev, captcha_answer: "" }));
+                }}
+                placeholder="Answer"
+                disabled={captchaLoading || !captchaToken}
+                aria-invalid={fieldErrors.captcha_answer ? true : undefined}
+                aria-describedby={fieldErrors.captcha_answer ? "captcha_question captcha-error" : "captcha_question"}
+              />
+            </div>
             <button
               type="button"
               className="form-captcha-refresh"
@@ -317,11 +389,23 @@ export function InquiryForm({
               </svg>
             </button>
           </div>
+          <FieldError id="captcha-error" message={fieldErrors.captcha_answer || captchaError} />
         </div>
+      </div>
+      <div className="form-consent">
+        <input id="marketing_consent" type="checkbox" name="marketing_consent" value="yes" defaultChecked />
+        <span>
+          <label htmlFor="marketing_consent">
+            I agree that Intellisoft may use my details to contact me about this request and for related
+            marketing calls and updates.
+          </label>{" "}
+          See the <Link href="/privacy-policy">Privacy Policy</Link> and{" "}
+          <Link href="/terms-of-service">Terms of Service</Link>.
+        </span>
       </div>
       <input
         type="text"
-        name="website"
+        name="hp_company"
         tabIndex={-1}
         autoComplete="off"
         aria-hidden="true"
@@ -330,7 +414,6 @@ export function InquiryForm({
       <button className="btn btn-primary mt-24" type="submit" disabled={pending || captchaLoading || !captchaToken}>
         {pending ? "Sending…" : formType === "quote" ? "Send enquiry" : "Send message"}
       </button>
-      <p className="form-note">Required fields must be completed before submitting.</p>
       {status === "error" ? (
         <div className="form-error show" role="alert">
           {error}

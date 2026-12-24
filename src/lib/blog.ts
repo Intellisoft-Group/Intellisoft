@@ -76,6 +76,10 @@ export function decodeHtmlEntities(input: string): string {
 }
 
 /** Remove the inline FAQ block from body HTML when structured faqs are rendered separately. */
+export function stripLeadingH1(html: string): string {
+  return html.replace(/^\s*<h1\b[^>]*>[\s\S]*?<\/h1>/i, "").trim();
+}
+
 export function stripInlineFaqSection(html: string): string {
   return html
     .replace(

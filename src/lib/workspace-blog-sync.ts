@@ -33,26 +33,41 @@ function ensureDirs() {
   fs.mkdirSync(POSTS_DIR, { recursive: true });
 }
 
+function escapeAttr(value: string): string {
+  return value.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+
+function safeCoverPath(coverPath: string): string | null {
+  const pathValue = coverPath.trim();
+  if (!pathValue) return null;
+  if (pathValue.startsWith("/") && !pathValue.startsWith("//") && !pathValue.includes("\\") && !pathValue.includes("\"")) {
+    return pathValue;
+  }
+  if (/^https?:\/\//i.test(pathValue) && !/[\s"'<>]/.test(pathValue)) return pathValue;
+  return null;
+}
+
 function coverToImages(coverPath: string | null, title: string) {
-  if (!coverPath) return {};
+  const safePath = coverPath ? safeCoverPath(coverPath) : null;
+  if (!safePath) return {};
   const alt = `Blog cover: ${title}`;
   return {
     featuredImage: {
-      og_image: coverPath.startsWith("http") ? coverPath : `https://www.intellisoft.in${coverPath}`,
-      card_jpg: coverPath,
-      card_webp: coverPath.endsWith(".webp") ? coverPath : undefined,
-      hero_jpg: coverPath,
+      og_image: safePath.startsWith("http") ? safePath : `https://www.intellisoft.in${safePath}`,
+      card_jpg: safePath,
+      card_webp: safePath.endsWith(".webp") ? safePath : undefined,
+      hero_jpg: safePath,
       alt,
     },
-    featuredHtml: `<picture><img src="${coverPath}" alt="${alt.replace(/"/g, "&quot;")}" width="1200" height="630" fetchpriority="high" decoding="async"></picture>`,
+    featuredHtml: `<picture><img src="${escapeAttr(safePath)}" alt="${escapeAttr(alt)}" width="1200" height="630" fetchpriority="high" decoding="async"></picture>`,
     cardImage: {
-      jpg: coverPath,
-      webp: coverPath.endsWith(".webp") ? coverPath : undefined,
+      jpg: safePath,
+      webp: safePath.endsWith(".webp") ? safePath : undefined,
       width: 800,
       height: 500,
       alt,
     },
-    ogImage: coverPath,
+    ogImage: safePath,
   };
 }
 

@@ -107,12 +107,12 @@ export default async function InquiryDetailPage({ params }: { params: Promise<{ 
             <dd>{row.phone || "—"}</dd>
             <dt className="ws-muted">Company</dt>
             <dd>{row.company || "—"}</dd>
-            <dt className="ws-muted">Subject</dt>
-            <dd>{row.subject || "—"}</dd>
             <dt className="ws-muted">Service</dt>
             <dd>{row.serviceInterest || "—"}</dd>
             <dt className="ws-muted">Budget</dt>
             <dd>{row.budgetRange || "—"}</dd>
+            <dt className="ws-muted">Marketing and call consent</dt>
+            <dd>{row.marketingConsent == null ? "Not recorded" : row.marketingConsent ? "Yes" : "No"}</dd>
             <dt className="ws-muted">Source</dt>
             <dd>{row.sourcePage || "—"}</dd>
             <dt className="ws-muted">Received</dt>

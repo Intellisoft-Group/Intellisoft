@@ -13,7 +13,10 @@ async function seed() {
   // 1) Initial Super Admin
   const adminEmail = (process.env.ADMIN_EMAIL || "admin@intellisoft.in").toLowerCase();
   const adminName = process.env.ADMIN_NAME || "Administrator";
-  const adminPassword = process.env.ADMIN_PASSWORD || "ChangeMe123!";
+  const adminPassword = process.env.ADMIN_PASSWORD;
+  if (!adminPassword) {
+    throw new Error("ADMIN_PASSWORD is not set. Set it in .env before running db:seed.");
+  }
   const passwordHash = await bcrypt.hash(adminPassword, 12);
 
   await db
