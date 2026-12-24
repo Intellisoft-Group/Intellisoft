@@ -1,0 +1,61 @@
+{
+  "title": "Website Hacked? What to Do in the First 24 Hours",
+  "slug": "website-hacked-first-24-hours",
+  "metaTitle": "Website Hacked? What to Do First | Intellisoft",
+  "metaDescription": "Signs your website is hacked and a step-by-step plan for the first 24 hours: contain, secure, clean, restore, report and prevent it happening again.",
+  "excerpt": "Signs your website is hacked and a step-by-step plan for the first 24 hours: contain, secure, clean, restore, report and prevent it happening again.",
+  "category": "Security and compliance",
+  "categorySlug": "security-and-compliance",
+  "author": "Intellisoft Team",
+  "targetKeyword": "website hacked what to do",
+  "linksTo": [
+    "/enquiry?service=cybersecurity",
+    "/services/application-maintenance-support/",
+    "/services/backup-disaster-recovery/",
+    "/services/cybersecurity/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-09-29T05:00:00.000Z",
+  "updatedAt": "2023-09-29T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>Website Hacked? What to Do in the First 24 Hours</h1>\n<p>Finding out your website has been hacked is stressful. Visitors may see strange content, Google may show a warning, or customers may report spam emails from your domain. Acting quickly and calmly limits the damage.</p>\n<h2>Signs your website may be hacked</h2>\n<ul>\n<li>Unknown pages, links or pop-ups appear.</li>\n<li>Visitors are redirected to other websites.</li>\n<li>Google shows &quot;This site may be hacked&quot; or a security warning.</li>\n<li>Your hosting provider suspends the account.</li>\n<li>Admin passwords suddenly do not work.</li>\n<li>Unknown admin users appear.</li>\n<li>Search results show spam titles for your pages.</li>\n</ul>\n<h2>The first 24 hours: step by step</h2>\n<h3>1. Stay calm and record what you see</h3>\n<p>Take screenshots and note the time and symptoms. This helps the investigation.</p>\n<h3>2. Contain the damage</h3>\n<p>Put the website into maintenance mode or take it offline temporarily if it is harming visitors.</p>\n<h3>3. Change all passwords</h3>\n<p>Hosting, website admin, database, FTP or SFTP, domain registrar and email accounts. Turn on two-step verification everywhere.</p>\n<h3>4. Contact your hosting provider and technical team</h3>\n<p>They can check server logs, isolate the account and help identify how attackers got in. Our <a href=\"/services/cybersecurity/\">cybersecurity</a> team can help.</p>\n<h3>5. Find and close the entry point</h3>\n<p>Common causes are outdated plugins or themes, weak passwords, vulnerable code or leaked credentials. Fix the weakness, or the attack may repeat.</p>\n<h3>6. Clean or restore</h3>\n<p>Remove malicious files and users, or restore from a clean backup taken before the attack. See our <a href=\"/services/backup-disaster-recovery/\">backup and disaster recovery</a> service.</p>\n<h3>7. Update everything</h3>\n<p>Update the platform, themes, plugins and server software.</p>\n<h3>8. Check Google Search Console</h3>\n<p>Review security issues, request a review once the site is clean and remove spam pages from Google&#39;s index.</p>\n<h3>9. Inform the right people</h3>\n<p>If customer data may have been exposed, take advice on your obligations. India&#39;s CERT-In requires certain cyber incidents to be reported within 6 hours of noticing them, and the Digital Personal Data Protection Act, 2023 includes duties around personal data breaches.</p>\n<h2>After the incident</h2>\n<table>\n<thead>\n<tr>\n<th>Action</th>\n<th>Why</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Regular updates</td>\n<td>Close known vulnerabilities</td>\n</tr>\n<tr>\n<td>Strong passwords and two-step verification</td>\n<td>Stop account takeovers</td>\n</tr>\n<tr>\n<td>Web application firewall</td>\n<td>Block common attacks</td>\n</tr>\n<tr>\n<td>Daily backups stored off-server</td>\n<td>Recover quickly</td>\n</tr>\n<tr>\n<td>Security monitoring</td>\n<td>Detect problems early</td>\n</tr>\n<tr>\n<td>Regular maintenance</td>\n<td>Keep the website healthy</td>\n</tr>\n</tbody></table>\n<p>Ongoing <a href=\"/services/application-maintenance-support/\">maintenance and support</a> prevents most attacks.</p>\n<h2>How Intellisoft helps</h2>\n<p>At Intellisoft, we help businesses recover hacked websites, close security gaps and put monitoring, backups and maintenance in place so it does not happen again.</p>\n<p><strong>Website hacked or acting strangely?</strong> Contact us through our <a href=\"/enquiry?service=cybersecurity\">Project Enquiry form</a> or WhatsApp.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Will my Google rankings recover?</strong>\nUsually, once the site is clean and Google&#39;s warnings are removed. Acting quickly limits the impact.</p>\n<p><strong>Should I just restore a backup?</strong>\nRestoring helps, but you must also fix how attackers got in, or they may return.</p>\n<p><strong>How can I prevent hacks?</strong>\nKeep software updated, use strong passwords with two-step verification, take regular backups and monitor your website.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/website-hacked-first-24-hours-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/website-hacked-first-24-hours-card.webp",
+    "card_jpg": "/assets/images/blog/website-hacked-first-24-hours-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/website-hacked-first-24-hours-og.webp",
+    "hero_jpg": "/assets/images/blog/website-hacked-first-24-hours-og.jpg",
+    "alt": "Blog cover: Website Hacked? What to Do in the First 24 Hours"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/website-hacked-first-24-hours-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/website-hacked-first-24-hours-og.jpg\" alt=\"Blog cover: Website Hacked? What to Do in the First 24 Hours\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/website-hacked-first-24-hours-card.webp",
+    "jpg": "/assets/images/blog/website-hacked-first-24-hours-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: Website Hacked? What to Do in the First 24 Hours"
+  },
+  "faqs": [
+    {
+      "question": "Will my Google rankings recover?",
+      "answer": "Usually, once the site is clean and Google&#39;s warnings are removed. Acting quickly limits the impact."
+    },
+    {
+      "question": "Should I just restore a backup?",
+      "answer": "Restoring helps, but you must also fix how attackers got in, or they may return."
+    },
+    {
+      "question": "How can I prevent hacks?",
+      "answer": "Keep software updated, use strong passwords with two-step verification, take regular backups and monitor your website."
+    }
+  ],
+  "canonicalPath": "/blog/website-hacked-first-24-hours/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/website-hacked-first-24-hours-og.jpg",
+  "sourceFile": "82-website-hacked-first-24-hours.md",
+  "missingLinks": []
+}

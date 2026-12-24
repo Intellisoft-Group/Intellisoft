@@ -1,0 +1,61 @@
+{
+  "title": "What Happens After You Sign with a Technology Company: The Project Process Explained",
+  "slug": "technology-project-process-explained",
+  "metaTitle": "Software Project Process, Step by Step | Intellisoft",
+  "metaDescription": "Signed with a technology company? Here is what happens next: kickoff, discovery, design, development, testing, launch and support, and what you need to do.",
+  "excerpt": "Signed with a technology company? Here is what happens next: kickoff, discovery, design, development, testing, launch and support, and what you need to do.",
+  "category": "Buying process",
+  "categorySlug": "buying-process",
+  "author": "Intellisoft Team",
+  "targetKeyword": "software development process",
+  "linksTo": [
+    "/enquiry?service=custom-software-development",
+    "/services/custom-software-development/",
+    "/services/software-testing-qa/",
+    "/services/ui-ux-design/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-10-13T05:00:00.000Z",
+  "updatedAt": "2023-10-13T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>What Happens After You Sign with a Technology Company: The Project Process Explained</h1>\n<p>You have chosen a technology partner and signed the contract. What happens next? Knowing the stages, and your role in each, helps the project run smoothly and on time.</p>\n<h2>The 7 stages</h2>\n<h3>1. Kickoff</h3>\n<p>The project team and your team meet. You agree goals, roles, communication channels, meeting rhythm and the first milestones.</p>\n<p><strong>Your role:</strong> name one decision-maker and share access to existing systems and accounts.</p>\n<h3>2. Discovery and planning</h3>\n<p>The team studies your requirements in detail, maps user journeys, confirms features and creates a detailed plan.</p>\n<p><strong>Your role:</strong> answer questions, share examples and confirm priorities.</p>\n<h3>3. Design</h3>\n<p><a href=\"/services/ui-ux-design/\">UI/UX designers</a> create wireframes, then visual designs and clickable prototypes.</p>\n<p><strong>Your role:</strong> review and give clear, consolidated feedback quickly.</p>\n<h3>4. Development</h3>\n<p>Developers build the product in short cycles called sprints, usually one or two weeks, with a demo at the end of each.</p>\n<p><strong>Your role:</strong> attend demos, test builds and keep feedback flowing.</p>\n<h3>5. Testing</h3>\n<p><a href=\"/services/software-testing-qa/\">Testing and QA</a> runs throughout development, with focused testing before launch: features, devices, performance and security.</p>\n<p><strong>Your role:</strong> do user acceptance testing and confirm the product works for your business.</p>\n<h3>6. Launch</h3>\n<p>The product goes live: websites are published, apps are submitted to app stores, data is migrated and users are trained.</p>\n<p><strong>Your role:</strong> prepare your team and customers, and approve go-live.</p>\n<h3>7. Support and improvement</h3>\n<p>The team fixes issues, monitors performance and plans the next improvements.</p>\n<p><strong>Your role:</strong> report issues, share user feedback and plan the next phase.</p>\n<h2>Process at a glance</h2>\n<table>\n<thead>\n<tr>\n<th>Stage</th>\n<th>Main output</th>\n<th>Your main role</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Kickoff</td>\n<td>Plan, roles, communication</td>\n<td>Name a decision-maker</td>\n</tr>\n<tr>\n<td>Discovery</td>\n<td>Detailed scope and plan</td>\n<td>Answer questions, confirm priorities</td>\n</tr>\n<tr>\n<td>Design</td>\n<td>Wireframes and designs</td>\n<td>Give timely feedback</td>\n</tr>\n<tr>\n<td>Development</td>\n<td>Working software in sprints</td>\n<td>Attend demos, test builds</td>\n</tr>\n<tr>\n<td>Testing</td>\n<td>Stable, tested product</td>\n<td>User acceptance testing</td>\n</tr>\n<tr>\n<td>Launch</td>\n<td>Live product</td>\n<td>Approve go-live, prepare users</td>\n</tr>\n<tr>\n<td>Support</td>\n<td>Fixes and improvements</td>\n<td>Report issues, share feedback</td>\n</tr>\n</tbody></table>\n<h2>What keeps projects on track</h2>\n<ul>\n<li>Quick decisions and feedback.</li>\n<li>One clear decision-maker.</li>\n<li>Content and data ready on time.</li>\n<li>Changes discussed and approved through an agreed process.</li>\n<li>Regular, honest communication on both sides.</li>\n</ul>\n<h2>How Intellisoft runs projects</h2>\n<p>At Intellisoft, every <a href=\"/services/custom-software-development/\">custom software</a>, website and app project follows this structured process, with regular demos, shared project tools and a single point of contact, so you always know what is happening.</p>\n<p><strong>Planning a project?</strong> Tell us about it in our <a href=\"/enquiry?service=custom-software-development\">Project Enquiry form</a>.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>How often will we meet?</strong>\nUsually a weekly progress meeting plus a demo at the end of each sprint.</p>\n<p><strong>Can we change requirements during development?</strong>\nYes, through an agreed change process that shows the effect on time and cost.</p>\n<p><strong>What is user acceptance testing?</strong>\nYour team tests the product against real business tasks before launch to confirm it works as needed.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/technology-project-process-explained-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/technology-project-process-explained-card.webp",
+    "card_jpg": "/assets/images/blog/technology-project-process-explained-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/technology-project-process-explained-og.webp",
+    "hero_jpg": "/assets/images/blog/technology-project-process-explained-og.jpg",
+    "alt": "Blog cover: What Happens After You Sign with a Technology Company: The Project Process Explained"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/technology-project-process-explained-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/technology-project-process-explained-og.jpg\" alt=\"Blog cover: What Happens After You Sign with a Technology Company: The Project Process Explained\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/technology-project-process-explained-card.webp",
+    "jpg": "/assets/images/blog/technology-project-process-explained-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: What Happens After You Sign with a Technology Company: The Project Process Explained"
+  },
+  "faqs": [
+    {
+      "question": "How often will we meet?",
+      "answer": "Usually a weekly progress meeting plus a demo at the end of each sprint."
+    },
+    {
+      "question": "Can we change requirements during development?",
+      "answer": "Yes, through an agreed change process that shows the effect on time and cost."
+    },
+    {
+      "question": "What is user acceptance testing?",
+      "answer": "Your team tests the product against real business tasks before launch to confirm it works as needed."
+    }
+  ],
+  "canonicalPath": "/blog/technology-project-process-explained/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/technology-project-process-explained-og.jpg",
+  "sourceFile": "96-technology-project-process-explained.md",
+  "missingLinks": []
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Restaurant Online Ordering: Own System vs Delivery Apps",
+  "slug": "restaurant-online-ordering-own-vs-apps",
+  "metaTitle": "Restaurant Online Ordering: Own System vs Apps | Intellisoft",
+  "metaDescription": "Should your restaurant rely on delivery apps or build its own online ordering? Compare reach, commissions, customer data and control, and how to use both.",
+  "excerpt": "Should your restaurant rely on delivery apps or build its own online ordering? Compare reach, commissions, customer data and control, and how to use both.",
+  "category": "Industries",
+  "categorySlug": "industries",
+  "author": "Intellisoft Team",
+  "targetKeyword": "restaurant online ordering system",
+  "linksTo": [
+    "/enquiry?service=ecommerce-development",
+    "/services/digital-marketing/",
+    "/services/ecommerce-development/",
+    "/services/mobile-app-development/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-09-22T05:00:00.000Z",
+  "updatedAt": "2023-09-22T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>Restaurant Online Ordering: Own System vs Delivery Apps</h1>\n<p>Food delivery apps have made it easy for restaurants to reach customers online. But commissions, limited access to customer data and dependence on one platform push many restaurants to add their own online ordering. Which is better? For most restaurants, the answer is a mix.</p>\n<h2>Delivery apps</h2>\n<p><strong>Strengths</strong></p>\n<ul>\n<li>Huge reach and ready customers.</li>\n<li>Delivery fleet included.</li>\n<li>Easy to start.</li>\n</ul>\n<p><strong>Limitations</strong></p>\n<ul>\n<li>Commission on each order, which reduces margins.</li>\n<li>Limited access to customer details.</li>\n<li>Your brand competes with many others on the same screen.</li>\n<li>Rules and fees can change.</li>\n</ul>\n<h2>Your own online ordering</h2>\n<p><strong>Strengths</strong></p>\n<ul>\n<li>Lower cost per order over time.</li>\n<li>You own customer data and can build loyalty.</li>\n<li>Your brand, your menu presentation, your offers.</li>\n<li>Direct relationship with regular customers.</li>\n</ul>\n<p><strong>Limitations</strong></p>\n<ul>\n<li>You need to bring customers yourself through marketing.</li>\n<li>Delivery must be arranged, through your own staff or a delivery partner.</li>\n<li>Setup and maintenance costs.</li>\n</ul>\n<h2>Side-by-side comparison</h2>\n<table>\n<thead>\n<tr>\n<th>Factor</th>\n<th>Delivery apps</th>\n<th>Own ordering system</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Reach</td>\n<td>Very high</td>\n<td>Depends on your marketing</td>\n</tr>\n<tr>\n<td>Cost per order</td>\n<td>Commission</td>\n<td>Payment and delivery costs only</td>\n</tr>\n<tr>\n<td>Customer data</td>\n<td>Limited</td>\n<td>Fully yours (with consent)</td>\n</tr>\n<tr>\n<td>Branding</td>\n<td>Shared screen</td>\n<td>Fully yours</td>\n</tr>\n<tr>\n<td>Loyalty programmes</td>\n<td>Platform-controlled</td>\n<td>Your own</td>\n</tr>\n<tr>\n<td>Delivery</td>\n<td>Included</td>\n<td>Arrange yourself or with a partner</td>\n</tr>\n<tr>\n<td>Control</td>\n<td>Platform rules</td>\n<td>Your rules</td>\n</tr>\n</tbody></table>\n<h2>The hybrid approach</h2>\n<p>Use delivery apps to be discovered by new customers, then encourage repeat customers to order directly through your website, app or WhatsApp with loyalty rewards. India&#39;s ONDC network is another channel some restaurants explore.</p>\n<h2>What your own ordering system needs</h2>\n<ul>\n<li>Mobile-friendly menu with photos and options.</li>\n<li>Cart, online payments and cash on delivery if you choose.</li>\n<li>Order notifications to the kitchen.</li>\n<li>Delivery or pickup options and time slots.</li>\n<li>Order status updates by SMS or WhatsApp.</li>\n<li>Loyalty points, offers and reorder buttons.</li>\n<li>Simple admin panel for menu, prices and stock.</li>\n</ul>\n<h2>How Intellisoft helps restaurants</h2>\n<p>At Intellisoft, we build online ordering websites and <a href=\"/services/mobile-app-development/\">apps</a> for restaurants and cloud kitchens through our <a href=\"/services/ecommerce-development/\">e-commerce development</a> service, and our <a href=\"/services/digital-marketing/\">digital marketing</a> team helps bring customers to order directly.</p>\n<p><strong>Want your own online ordering?</strong> Tell us about your restaurant in our <a href=\"/enquiry?service=ecommerce-development\">Project Enquiry form</a>.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Do I need an app, or is a website enough?</strong>\nA mobile-friendly ordering website is a good start. An app helps when you have many regular customers.</p>\n<p><strong>Can I take orders on WhatsApp?</strong>\nYes. WhatsApp ordering with a catalogue or chatbot works well for many restaurants.</p>\n<p><strong>Should I leave delivery apps?</strong>\nUsually not. Most restaurants benefit from being on apps and building direct orders alongside them.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/restaurant-online-ordering-own-vs-apps-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/restaurant-online-ordering-own-vs-apps-card.webp",
+    "card_jpg": "/assets/images/blog/restaurant-online-ordering-own-vs-apps-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/restaurant-online-ordering-own-vs-apps-og.webp",
+    "hero_jpg": "/assets/images/blog/restaurant-online-ordering-own-vs-apps-og.jpg",
+    "alt": "Blog cover: Restaurant Online Ordering: Own System vs Delivery Apps"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/restaurant-online-ordering-own-vs-apps-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/restaurant-online-ordering-own-vs-apps-og.jpg\" alt=\"Blog cover: Restaurant Online Ordering: Own System vs Delivery Apps\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/restaurant-online-ordering-own-vs-apps-card.webp",
+    "jpg": "/assets/images/blog/restaurant-online-ordering-own-vs-apps-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: Restaurant Online Ordering: Own System vs Delivery Apps"
+  },
+  "faqs": [
+    {
+      "question": "Do I need an app, or is a website enough?",
+      "answer": "A mobile-friendly ordering website is a good start. An app helps when you have many regular customers."
+    },
+    {
+      "question": "Can I take orders on WhatsApp?",
+      "answer": "Yes. WhatsApp ordering with a catalogue or chatbot works well for many restaurants."
+    },
+    {
+      "question": "Should I leave delivery apps?",
+      "answer": "Usually not. Most restaurants benefit from being on apps and building direct orders alongside them."
+    }
+  ],
+  "canonicalPath": "/blog/restaurant-online-ordering-own-vs-apps/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/restaurant-online-ordering-own-vs-apps-og.jpg",
+  "sourceFile": "75-restaurant-online-ordering-own-vs-apps.md",
+  "missingLinks": []
+}

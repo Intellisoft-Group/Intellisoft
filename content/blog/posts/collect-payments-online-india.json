@@ -1,0 +1,62 @@
+{
+  "title": "How to Collect Payments Online for Your Business",
+  "slug": "collect-payments-online-india",
+  "metaTitle": "How to Collect Payments Online in India | Intellisoft",
+  "metaDescription": "Get paid faster with online payments. Compare UPI QR codes, payment links, website checkout, invoices and subscriptions, and how to set them up safely.",
+  "excerpt": "Get paid faster with online payments. Compare UPI QR codes, payment links, website checkout, invoices and subscriptions, and how to set them up safely.",
+  "category": "Business problems",
+  "categorySlug": "business-problems",
+  "author": "Intellisoft Team",
+  "targetKeyword": "collect payments online india",
+  "linksTo": [
+    "/blog/choose-payment-gateway-india/",
+    "/enquiry?service=ecommerce-development",
+    "/services/api-integration/",
+    "/services/ecommerce-development/",
+    "/services/website-development/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-10-03T05:00:00.000Z",
+  "updatedAt": "2023-10-03T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>How to Collect Payments Online for Your Business</h1>\n<p>Chasing payments by cheque or cash slows your business down. Online payments let customers pay instantly from their phone, and you get clear records for accounts. In India, UPI has made online payments part of everyday life.</p>\n<h2>Ways to collect payments online</h2>\n<table>\n<thead>\n<tr>\n<th>Method</th>\n<th>Best for</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>UPI QR code</td>\n<td>Shops, counters and small businesses</td>\n</tr>\n<tr>\n<td>Payment links</td>\n<td>Sending a link by WhatsApp, SMS or email for a specific amount</td>\n</tr>\n<tr>\n<td>Website checkout</td>\n<td>Online stores and service bookings</td>\n</tr>\n<tr>\n<td>Invoice with payment link</td>\n<td>B2B invoices and professional services</td>\n</tr>\n<tr>\n<td>Subscriptions and recurring payments</td>\n<td>Memberships, SaaS and regular services</td>\n</tr>\n<tr>\n<td>In-app payments</td>\n<td>Mobile apps for orders and bookings</td>\n</tr>\n</tbody></table>\n<h2>Choosing a method</h2>\n<ul>\n<li><strong>Selling online?</strong> Use website checkout through a payment gateway. See <a href=\"/blog/choose-payment-gateway-india/\">Choosing a payment gateway</a>.</li>\n<li><strong>Sending quotes or invoices?</strong> Use payment links or invoices with a pay button.</li>\n<li><strong>Regular charges?</strong> Use recurring payments, with customer consent through the authorised mandate process.</li>\n<li><strong>In-person sales?</strong> A UPI QR code is simple and widely used.</li>\n</ul>\n<h2>Setting up online payments</h2>\n<ol>\n<li><strong>Choose a payment provider</strong> that supports the methods you need.</li>\n<li><strong>Complete business verification (KYC)</strong> with the correct documents.</li>\n<li><strong>Add clear policies</strong> for refunds, cancellations and privacy on your website.</li>\n<li><strong>Integrate payments</strong> into your website, app or billing system. Our <a href=\"/services/ecommerce-development/\">e-commerce development</a> team does this as part of store and website projects.</li>\n<li><strong>Test</strong> successful, failed and refunded payments.</li>\n<li><strong>Connect to accounting</strong> through <a href=\"/services/api-integration/\">API integration</a> so payments update records automatically.</li>\n</ol>\n<h2>Best practices</h2>\n<ul>\n<li>Send automatic receipts and confirmations.</li>\n<li>Send polite reminders before and after due dates.</li>\n<li>Show clear amounts, taxes and what the payment is for.</li>\n<li>Offer the methods your customers prefer, especially UPI.</li>\n<li>Reconcile payments regularly.</li>\n</ul>\n<h2>Keep payments safe</h2>\n<ul>\n<li>Use a reputable, compliant payment provider.</li>\n<li>Never ask customers to share card details or OTPs by phone or message.</li>\n<li>Use HTTPS on every page.</li>\n<li>Protect admin accounts with strong passwords and two-step verification.</li>\n<li>Warn customers about fake payment requests.</li>\n</ul>\n<h2>How Intellisoft helps</h2>\n<p>At Intellisoft, we add online payments to <a href=\"/services/website-development/\">websites</a>, apps and billing systems, with payment links, checkout, recurring payments and automatic reconciliation.</p>\n<p><strong>Want to get paid faster?</strong> Tell us how you bill customers in our <a href=\"/enquiry?service=ecommerce-development\">Project Enquiry form</a>.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Do I need a website to collect payments online?</strong>\nNo. UPI QR codes and payment links work without a website, though a website adds trust and convenience.</p>\n<p><strong>Can I send payment links on WhatsApp?</strong>\nYes. Payment links can be shared by WhatsApp, SMS or email.</p>\n<p><strong>How are online payments recorded in accounts?</strong>\nThrough payment provider reports or automatic integration with your accounting software.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/collect-payments-online-india-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/collect-payments-online-india-card.webp",
+    "card_jpg": "/assets/images/blog/collect-payments-online-india-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/collect-payments-online-india-og.webp",
+    "hero_jpg": "/assets/images/blog/collect-payments-online-india-og.jpg",
+    "alt": "Blog cover: How to Collect Payments Online for Your Business"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/collect-payments-online-india-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/collect-payments-online-india-og.jpg\" alt=\"Blog cover: How to Collect Payments Online for Your Business\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/collect-payments-online-india-card.webp",
+    "jpg": "/assets/images/blog/collect-payments-online-india-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: How to Collect Payments Online for Your Business"
+  },
+  "faqs": [
+    {
+      "question": "Do I need a website to collect payments online?",
+      "answer": "No. UPI QR codes and payment links work without a website, though a website adds trust and convenience."
+    },
+    {
+      "question": "Can I send payment links on WhatsApp?",
+      "answer": "Yes. Payment links can be shared by WhatsApp, SMS or email."
+    },
+    {
+      "question": "How are online payments recorded in accounts?",
+      "answer": "Through payment provider reports or automatic integration with your accounting software."
+    }
+  ],
+  "canonicalPath": "/blog/collect-payments-online-india/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/collect-payments-online-india-og.jpg",
+  "sourceFile": "86-collect-payments-online-india.md",
+  "missingLinks": []
+}

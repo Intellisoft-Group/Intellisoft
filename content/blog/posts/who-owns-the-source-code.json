@@ -1,0 +1,61 @@
+{
+  "title": "Who Owns the Code? Intellectual Property in Technology Projects",
+  "slug": "who-owns-the-source-code",
+  "metaTitle": "Who Owns the Source Code in Tech Projects? | Intellisoft",
+  "metaDescription": "Paying for a website, app or software? Learn who owns the code, designs and data, what your contract should say, and how to avoid being locked in.",
+  "excerpt": "Paying for a website, app or software? Learn who owns the code, designs and data, what your contract should say, and how to avoid being locked in.",
+  "category": "Buying process",
+  "categorySlug": "buying-process",
+  "author": "Intellisoft Team",
+  "targetKeyword": "who owns source code",
+  "linksTo": [
+    "/enquiry?service=custom-software-development",
+    "/services/application-maintenance-support/",
+    "/services/custom-software-development/",
+    "/services/mobile-app-development/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-10-15T05:00:00.000Z",
+  "updatedAt": "2023-10-15T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>Who Owns the Code? Intellectual Property in Technology Projects</h1>\n<p>When you pay a company to build your website, app or software, you might assume you own everything. That is not always true. Ownership depends on your contract, and unclear terms can leave you unable to change developers, move hosting or even access your own app.</p>\n<p><em>This article is general information, not legal advice. Have a legal professional review your contracts.</em></p>\n<h2>What you should own</h2>\n<ul>\n<li><strong>Source code</strong> written specifically for your project.</li>\n<li><strong>Designs:</strong> UI designs, graphics and design files.</li>\n<li><strong>Content and data:</strong> text, images, customer data and databases.</li>\n<li><strong>Accounts:</strong> domain, hosting, cloud, app store and code repository accounts.</li>\n<li><strong>Documentation:</strong> technical notes and setup instructions.</li>\n</ul>\n<h2>What you may not fully own</h2>\n<ul>\n<li><strong>Third-party software</strong> such as open-source libraries, plugins, themes and licensed tools. You get a licence to use them, under their terms.</li>\n<li><strong>The developer&#39;s pre-existing tools or frameworks,</strong> which they may reuse across clients. Your contract should give you a permanent licence to use them in your product.</li>\n</ul>\n<h2>What your contract should say</h2>\n<table>\n<thead>\n<tr>\n<th>Clause</th>\n<th>What to look for</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Ownership</td>\n<td>Code, designs and documentation transfer to your company on payment</td>\n</tr>\n<tr>\n<td>Licence for reused components</td>\n<td>Permanent, transferable right to use them in your product</td>\n</tr>\n<tr>\n<td>Third-party components</td>\n<td>Listed, with their licences</td>\n</tr>\n<tr>\n<td>Repository access</td>\n<td>You have access to the code throughout the project</td>\n</tr>\n<tr>\n<td>Accounts</td>\n<td>Domains, hosting and app stores registered in your company&#39;s name</td>\n</tr>\n<tr>\n<td>Confidentiality</td>\n<td>Your ideas and data are protected</td>\n</tr>\n<tr>\n<td>Handover</td>\n<td>Code, documentation and access handed over when the contract ends</td>\n</tr>\n</tbody></table>\n<h2>Warning signs</h2>\n<ul>\n<li>The app is published under the developer&#39;s app store account.</li>\n<li>The domain or hosting is in the developer&#39;s name.</li>\n<li>You cannot access the code repository.</li>\n<li>The contract says the developer keeps ownership.</li>\n<li>Your system only works on the developer&#39;s proprietary platform with no exit plan.</li>\n</ul>\n<h2>How to protect your business</h2>\n<ol>\n<li>Agree ownership terms in writing before work starts.</li>\n<li>Create company-owned accounts for domain, hosting, cloud, app stores and code repository.</li>\n<li>Ask for repository access from the first week.</li>\n<li>Keep an up-to-date list of all accounts and who has access.</li>\n<li>Ask for documentation as part of delivery.</li>\n</ol>\n<h2>Switching developers later</h2>\n<p>If you own your code, accounts and documentation, another team can take over maintenance or development. Read about our <a href=\"/services/application-maintenance-support/\">maintenance and support</a> service for systems built by others.</p>\n<h2>How Intellisoft handles ownership</h2>\n<p>At Intellisoft, your company owns the code, designs and documentation we create for your <a href=\"/services/custom-software-development/\">custom software</a>, websites and <a href=\"/services/mobile-app-development/\">mobile apps</a>. We register accounts in your company&#39;s name and give you repository access throughout the project.</p>\n<p><strong>Want clear ownership on your next project?</strong> Tell us about it in our <a href=\"/enquiry?service=custom-software-development\">Project Enquiry form</a>.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Do I automatically own code I paid for?</strong>\nNot always. Ownership depends on your contract. Make sure it clearly transfers ownership to your company.</p>\n<p><strong>What about open-source code in my project?</strong>\nYou use it under its licence terms. A good partner lists all third-party components and their licences.</p>\n<p><strong>Can a developer refuse to hand over code?</strong>\nDisputes can happen if contracts are unclear. Clear ownership and handover clauses prevent this.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/who-owns-the-source-code-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/who-owns-the-source-code-card.webp",
+    "card_jpg": "/assets/images/blog/who-owns-the-source-code-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/who-owns-the-source-code-og.webp",
+    "hero_jpg": "/assets/images/blog/who-owns-the-source-code-og.jpg",
+    "alt": "Blog cover: Who Owns the Code? Intellectual Property in Technology Projects"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/who-owns-the-source-code-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/who-owns-the-source-code-og.jpg\" alt=\"Blog cover: Who Owns the Code? Intellectual Property in Technology Projects\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/who-owns-the-source-code-card.webp",
+    "jpg": "/assets/images/blog/who-owns-the-source-code-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: Who Owns the Code? Intellectual Property in Technology Projects"
+  },
+  "faqs": [
+    {
+      "question": "Do I automatically own code I paid for?",
+      "answer": "Not always. Ownership depends on your contract. Make sure it clearly transfers ownership to your company."
+    },
+    {
+      "question": "What about open-source code in my project?",
+      "answer": "You use it under its licence terms. A good partner lists all third-party components and their licences."
+    },
+    {
+      "question": "Can a developer refuse to hand over code?",
+      "answer": "Disputes can happen if contracts are unclear. Clear ownership and handover clauses prevent this."
+    }
+  ],
+  "canonicalPath": "/blog/who-owns-the-source-code/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/who-owns-the-source-code-og.jpg",
+  "sourceFile": "98-who-owns-the-source-code.md",
+  "missingLinks": []
+}

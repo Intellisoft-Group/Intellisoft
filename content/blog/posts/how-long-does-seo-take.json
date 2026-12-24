@@ -1,0 +1,61 @@
+{
+  "title": "How Long Does SEO Take to Show Results?",
+  "slug": "how-long-does-seo-take",
+  "metaTitle": "How Long Does SEO Take to Show Results? | Intellisoft",
+  "metaDescription": "SEO takes time, but how much? See a realistic month-by-month timeline, the factors that speed it up or slow it down, and how to measure progress early.",
+  "excerpt": "SEO takes time, but how much? See a realistic month-by-month timeline, the factors that speed it up or slow it down, and how to measure progress early.",
+  "category": "Digital Transformation",
+  "categorySlug": "digital-transformation",
+  "author": "Intellisoft Team",
+  "targetKeyword": "how long does seo take",
+  "linksTo": [
+    "/enquiry?service=seo",
+    "/services/performance-optimisation/",
+    "/services/seo/",
+    "/services/website-development/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-08-26T05:00:00.000Z",
+  "updatedAt": "2023-08-26T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>How Long Does SEO Take to Show Results?</h1>\n<p>It is the first question most business owners ask about SEO, and the honest answer is: usually several months. Google&#39;s own guidance has noted that it often takes four months to a year to see the full benefit of SEO changes.</p>\n<p>That can feel slow, but SEO results build on each other and keep bringing visitors without paying for every click. This guide explains a realistic timeline and what affects it.</p>\n<h2>A realistic SEO timeline</h2>\n<table>\n<thead>\n<tr>\n<th>Period</th>\n<th>What usually happens</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Month 1</td>\n<td>Audit, technical fixes, keyword research, Search Console setup</td>\n</tr>\n<tr>\n<td>Months 2 to 3</td>\n<td>Service pages improved, new content published, pages indexed, early movement for less competitive searches</td>\n</tr>\n<tr>\n<td>Months 4 to 6</td>\n<td>Rankings improve for more searches, traffic and enquiries start to grow</td>\n</tr>\n<tr>\n<td>Months 6 to 12</td>\n<td>Stronger rankings for competitive searches, steady growth in enquiries</td>\n</tr>\n<tr>\n<td>After 12 months</td>\n<td>Compounding results as content and authority build</td>\n</tr>\n</tbody></table>\n<p>Every website is different, so treat this as a general guide.</p>\n<h2>What makes SEO faster or slower</h2>\n<h3>Website age and history</h3>\n<p>New websites usually take longer. Established websites with some authority often see changes sooner.</p>\n<h3>Competition</h3>\n<p>Ranking for &quot;software company in India&quot; is far harder than for a specific service in a specific industry or city.</p>\n<h3>Technical health</h3>\n<p>Websites that are slow, hard to crawl or full of errors need fixes before content can perform. See our <a href=\"/services/performance-optimisation/\">performance optimisation</a> service.</p>\n<h3>Content quality and depth</h3>\n<p>Clear, genuinely helpful pages that answer real questions rank faster than thin pages.</p>\n<h3>Trust and mentions</h3>\n<p>Links and mentions from relevant, trusted websites help Google see your business as credible.</p>\n<h3>Consistency</h3>\n<p>Regular improvements and new content work better than a one-time effort.</p>\n<h2>How to see progress before rankings move</h2>\n<p>Early signs that SEO is working:</p>\n<ul>\n<li>More of your pages indexed in Google Search Console.</li>\n<li>More impressions, meaning your pages appear in more searches.</li>\n<li>Rankings improving for longer, more specific searches.</li>\n<li>More visitors to service pages and blog posts.</li>\n<li>More enquiries from organic search.</li>\n</ul>\n<h2>Why quick-result promises are a warning sign</h2>\n<p>Be cautious of anyone who guarantees first-page rankings in days or weeks. Shortcuts such as buying links or publishing large amounts of low-quality content can lead to penalties that take far longer to recover from.</p>\n<h2>How to get results sooner</h2>\n<ul>\n<li>Fix technical issues first.</li>\n<li>Start with specific, less competitive searches that bring buyers.</li>\n<li>Build a strong page for every service.</li>\n<li>Publish helpful content consistently.</li>\n<li>Use paid ads for quick enquiries while SEO grows.</li>\n</ul>\n<h2>How Intellisoft approaches SEO</h2>\n<p>At Intellisoft, our <a href=\"/services/seo/\">SEO services</a> start with a full audit and a clear plan, then focus on the changes most likely to bring enquiries first. We report on impressions, rankings, traffic and enquiries every month, so you can see progress from the start. If your website itself is holding you back, our <a href=\"/services/website-development/\">website development</a> team can rebuild it for search.</p>\n<p><strong>Want a realistic SEO plan?</strong> Share your website in our <a href=\"/enquiry?service=seo\">Project Enquiry form</a> and we&#39;ll tell you where to start.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Can SEO work in one month?</strong>\nSome technical fixes and less competitive searches can improve quickly, but most businesses need several months to see meaningful results.</p>\n<p><strong>Do I have to keep doing SEO forever?</strong>\nResults last, but competitors keep improving and search keeps changing. Ongoing work protects and grows your rankings.</p>\n<p><strong>Is SEO better than Google Ads?</strong>\nThey do different jobs. Ads bring quick, paid traffic. SEO builds long-term traffic without paying per click. Many businesses use both.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/how-long-does-seo-take-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/how-long-does-seo-take-card.webp",
+    "card_jpg": "/assets/images/blog/how-long-does-seo-take-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/how-long-does-seo-take-og.webp",
+    "hero_jpg": "/assets/images/blog/how-long-does-seo-take-og.jpg",
+    "alt": "Blog cover: How Long Does SEO Take to Show Results?"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/how-long-does-seo-take-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/how-long-does-seo-take-og.jpg\" alt=\"Blog cover: How Long Does SEO Take to Show Results?\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/how-long-does-seo-take-card.webp",
+    "jpg": "/assets/images/blog/how-long-does-seo-take-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: How Long Does SEO Take to Show Results?"
+  },
+  "faqs": [
+    {
+      "question": "Can SEO work in one month?",
+      "answer": "Some technical fixes and less competitive searches can improve quickly, but most businesses need several months to see meaningful results."
+    },
+    {
+      "question": "Do I have to keep doing SEO forever?",
+      "answer": "Results last, but competitors keep improving and search keeps changing. Ongoing work protects and grows your rankings."
+    },
+    {
+      "question": "Is SEO better than Google Ads?",
+      "answer": "They do different jobs. Ads bring quick, paid traffic. SEO builds long-term traffic without paying per click. Many businesses use both."
+    }
+  ],
+  "canonicalPath": "/blog/how-long-does-seo-take/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/how-long-does-seo-take-og.jpg",
+  "sourceFile": "48-how-long-does-seo-take.md",
+  "missingLinks": []
+}

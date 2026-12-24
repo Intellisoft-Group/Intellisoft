@@ -1,0 +1,62 @@
+{
+  "title": "Managed IT Services: What They Include and When to Outsource",
+  "slug": "managed-it-services-guide",
+  "metaTitle": "Managed IT Services: What's Included and When | Intellisoft",
+  "metaDescription": "What do managed IT services include, and when should a business outsource IT? Learn the typical services, benefits, costs to consider and how to choose.",
+  "excerpt": "What do managed IT services include, and when should a business outsource IT? Learn the typical services, benefits, costs to consider and how to choose.",
+  "category": "Cloud & IT Infrastructure",
+  "categorySlug": "cloud-and-it-infrastructure",
+  "author": "Intellisoft Team",
+  "targetKeyword": "managed it services",
+  "linksTo": [
+    "/blog/in-house-vs-outsourced-it-support/",
+    "/enquiry?service=managed-it-infrastructure",
+    "/services/backup-disaster-recovery/",
+    "/services/it-helpdesk-support/",
+    "/services/managed-it-infrastructure/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-09-15T05:00:00.000Z",
+  "updatedAt": "2023-09-15T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>Managed IT Services: What They Include and When to Outsource</h1>\n<p>As a business grows, IT becomes harder to manage: more laptops, more accounts, more software, more security risks. Many small and medium businesses do not need a full in-house IT team. Instead, they use managed IT services, where a technology partner looks after IT for a predictable monthly fee.</p>\n<h2>What managed IT services usually include</h2>\n<table>\n<thead>\n<tr>\n<th>Service</th>\n<th>What it covers</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Helpdesk support</td>\n<td>Help for staff with computers, email, software and access</td>\n</tr>\n<tr>\n<td>Device management</td>\n<td>Setup, updates and security for laptops, desktops and phones</td>\n</tr>\n<tr>\n<td>Network management</td>\n<td>Internet, Wi-Fi, firewalls and office networks</td>\n</tr>\n<tr>\n<td>Cloud and email</td>\n<td>Microsoft 365 or Google Workspace setup and management</td>\n</tr>\n<tr>\n<td>Server and cloud management</td>\n<td>Monitoring, updates and performance</td>\n</tr>\n<tr>\n<td>Security</td>\n<td>Antivirus, patching, access control, monitoring</td>\n</tr>\n<tr>\n<td>Backup and recovery</td>\n<td>Regular backups and tested restores</td>\n</tr>\n<tr>\n<td>User onboarding and offboarding</td>\n<td>Accounts and devices for joiners and leavers</td>\n</tr>\n<tr>\n<td>Vendor management</td>\n<td>Dealing with internet, software and hardware providers</td>\n</tr>\n<tr>\n<td>Reporting and planning</td>\n<td>Regular reports and technology recommendations</td>\n</tr>\n</tbody></table>\n<h2>Signs it is time to outsource IT</h2>\n<ul>\n<li>Staff waste time fixing their own IT problems.</li>\n<li>The &quot;IT person&quot; is someone with another full-time job.</li>\n<li>You are not sure backups work.</li>\n<li>Security updates are irregular.</li>\n<li>New joiners wait days for laptops and accounts.</li>\n<li>IT problems cause downtime and lost work.</li>\n</ul>\n<h2>Benefits</h2>\n<ul>\n<li><strong>Predictable costs</strong> instead of surprise repair bills.</li>\n<li><strong>Access to specialists</strong> across networks, cloud and security.</li>\n<li><strong>Proactive monitoring</strong> that prevents problems.</li>\n<li><strong>Better security</strong> through consistent updates and controls.</li>\n<li><strong>More focus</strong> on running your business.</li>\n</ul>\n<h2>What to look for in a provider</h2>\n<ul>\n<li>Clear scope of services in writing.</li>\n<li>Defined response and resolution times.</li>\n<li>Remote and on-site support options.</li>\n<li>Security practices and backup testing.</li>\n<li>Regular reporting and review meetings.</li>\n<li>Experience with businesses like yours.</li>\n</ul>\n<h2>In-house, outsourced or both?</h2>\n<p>Some businesses keep one in-house IT coordinator and use a managed provider for specialist work and out-of-hours support. Read <a href=\"/blog/in-house-vs-outsourced-it-support/\">in-house IT vs outsourced IT support</a> for a detailed comparison.</p>\n<h2>How Intellisoft provides managed IT</h2>\n<p>At Intellisoft, our <a href=\"/services/managed-it-infrastructure/\">managed IT infrastructure</a> service looks after your devices, networks, cloud, email and security, with <a href=\"/services/it-helpdesk-support/\">IT helpdesk support</a> for your team and <a href=\"/services/backup-disaster-recovery/\">backup and disaster recovery</a> built in.</p>\n<p><strong>Want IT that just works?</strong> Tell us about your team and systems in our <a href=\"/enquiry?service=managed-it-infrastructure\">Project Enquiry form</a>.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Are managed IT services only for large companies?</strong>\nNo. Small and medium businesses often benefit most, because they get specialist support without hiring a full team.</p>\n<p><strong>Is support remote or on-site?</strong>\nMost issues are solved remotely. On-site support depends on the provider and your location.</p>\n<p><strong>How are managed IT services priced?</strong>\nUsually a monthly fee based on users, devices and services. Get a written scope so you know what is included.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/managed-it-services-guide-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/managed-it-services-guide-card.webp",
+    "card_jpg": "/assets/images/blog/managed-it-services-guide-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/managed-it-services-guide-og.webp",
+    "hero_jpg": "/assets/images/blog/managed-it-services-guide-og.jpg",
+    "alt": "Blog cover: Managed IT Services: What They Include and When to Outsource"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/managed-it-services-guide-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/managed-it-services-guide-og.jpg\" alt=\"Blog cover: Managed IT Services: What They Include and When to Outsource\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/managed-it-services-guide-card.webp",
+    "jpg": "/assets/images/blog/managed-it-services-guide-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: Managed IT Services: What They Include and When to Outsource"
+  },
+  "faqs": [
+    {
+      "question": "Are managed IT services only for large companies?",
+      "answer": "No. Small and medium businesses often benefit most, because they get specialist support without hiring a full team."
+    },
+    {
+      "question": "Is support remote or on-site?",
+      "answer": "Most issues are solved remotely. On-site support depends on the provider and your location."
+    },
+    {
+      "question": "How are managed IT services priced?",
+      "answer": "Usually a monthly fee based on users, devices and services. Get a written scope so you know what is included."
+    }
+  ],
+  "canonicalPath": "/blog/managed-it-services-guide/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/managed-it-services-guide-og.jpg",
+  "sourceFile": "68-managed-it-services-guide.md",
+  "missingLinks": []
+}

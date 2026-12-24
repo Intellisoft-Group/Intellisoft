@@ -1,0 +1,62 @@
+{
+  "title": "Our Team",
+  "lead": "The people behind Intellisoft's engineering, design, cloud, and delivery practices.",
+  "members": [
+    {
+      "name": "Teja Sai",
+      "title": "Partnership Officer",
+      "department": "",
+      "initials": "TS",
+      "portrait": "",
+      "summary": ""
+    },
+    {
+      "name": "Pragya Batu",
+      "title": "",
+      "department": "",
+      "initials": "PB",
+      "portrait": "",
+      "summary": ""
+    },
+    {
+      "name": "Priyanshi",
+      "title": "",
+      "department": "",
+      "initials": "PR",
+      "portrait": "",
+      "summary": ""
+    },
+    {
+      "name": "Aisha Khan",
+      "title": "Engineering Lead",
+      "department": "",
+      "initials": "AK",
+      "portrait": "",
+      "summary": ""
+    },
+    {
+      "name": "Rohan Mehta",
+      "title": "Delivery Manager",
+      "department": "",
+      "initials": "RM",
+      "portrait": "",
+      "summary": ""
+    },
+    {
+      "name": "Neha Sharma",
+      "title": "Design Lead",
+      "department": "",
+      "initials": "NS",
+      "portrait": "",
+      "summary": ""
+    },
+    {
+      "name": "Vikram Patel",
+      "title": "Cloud Engineer",
+      "department": "",
+      "initials": "VP",
+      "portrait": "",
+      "summary": ""
+    }
+  ]
+}

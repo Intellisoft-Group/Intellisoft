@@ -1,0 +1,18 @@
+export const PRIORITY_CITY_URLS = [
+  "/india/delhi/",
+  "/india/maharashtra/mumbai/",
+  "/india/karnataka/bengaluru/",
+  "/india/telangana/hyderabad/",
+  "/india/tamil-nadu/chennai/",
+  "/india/west-bengal/kolkata/",
+  "/india/maharashtra/pune/",
+  "/india/gujarat/ahmedabad/",
+  "/india/rajasthan/jaipur/",
+  "/india/uttar-pradesh/lucknow/",
+  "/india/gujarat/surat/",
+  "/india/madhya-pradesh/indore/",
+  "/india/kerala/kochi/",
+  "/india/tamil-nadu/coimbatore/",
+  "/india/maharashtra/nagpur/",
+  "/india/andhra-pradesh/visakhapatnam/",
+] as const;

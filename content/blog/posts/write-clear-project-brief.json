@@ -1,0 +1,63 @@
+{
+  "title": "How to Write a Clear Brief for Your App or Website",
+  "slug": "write-clear-project-brief",
+  "metaTitle": "Write a Clear Brief for Your App or Website | Intellisoft",
+  "metaDescription": "A one-page brief gets you better quotes and fewer surprises. Learn the 8 things a good app or website brief includes, with a simple template to fill in.",
+  "excerpt": "A one-page brief gets you better quotes and fewer surprises. Learn the 8 things a good app or website brief includes, with a simple template to fill in.",
+  "category": "Buying process",
+  "categorySlug": "buying-process",
+  "author": "Intellisoft Team",
+  "targetKeyword": "how to write project brief",
+  "linksTo": [
+    "/blog/mobile-app-requirements-template/",
+    "/blog/website-requirements-template/",
+    "/enquiry?service=mobile-app-development",
+    "/services/mobile-app-development/",
+    "/services/mvp-product-development/",
+    "/services/website-development/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-10-14T05:00:00.000Z",
+  "updatedAt": "2023-10-14T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>How to Write a Clear Brief for Your App or Website</h1>\n<p>A clear brief is the fastest way to get accurate quotes, realistic timelines and a product that matches what you imagined. It does not need to be long or technical. One or two pages covering the right points is enough.</p>\n<h2>The 8 things a good brief includes</h2>\n<h3>1. About your business</h3>\n<p>What you do, who your customers are and what makes you different.</p>\n<h3>2. The problem or goal</h3>\n<p>Why you need this website or app now, and what should change because of it.</p>\n<h3>3. Who will use it</h3>\n<p>Customers, staff, partners or admins, and what each group needs to do.</p>\n<h3>4. Key features</h3>\n<p>List the must-have features. Mark nice-to-have ideas separately.</p>\n<h3>5. Examples you like</h3>\n<p>Two or three websites or apps you like, and what you like about each.</p>\n<h3>6. Existing systems</h3>\n<p>Tools it must connect to, such as your CRM, payment gateway, Tally or WhatsApp.</p>\n<h3>7. Timeline and budget</h3>\n<p>Your target launch date, any fixed deadlines and a budget range.</p>\n<h3>8. Success measures</h3>\n<p>How you will judge success: enquiries, sales, bookings, time saved or user numbers.</p>\n<h2>Simple brief template</h2>\n<table>\n<thead>\n<tr>\n<th>Section</th>\n<th>Your answer</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Business in two sentences</td>\n<td></td>\n</tr>\n<tr>\n<td>Problem or goal</td>\n<td></td>\n</tr>\n<tr>\n<td>Users and what they need to do</td>\n<td></td>\n</tr>\n<tr>\n<td>Must-have features</td>\n<td></td>\n</tr>\n<tr>\n<td>Nice-to-have features</td>\n<td></td>\n</tr>\n<tr>\n<td>Examples you like</td>\n<td></td>\n</tr>\n<tr>\n<td>Systems to connect</td>\n<td></td>\n</tr>\n<tr>\n<td>Target launch date</td>\n<td></td>\n</tr>\n<tr>\n<td>Budget range</td>\n<td></td>\n</tr>\n<tr>\n<td>How you will measure success</td>\n<td></td>\n</tr>\n</tbody></table>\n<h2>Tips for a better brief</h2>\n<ul>\n<li><strong>Describe problems, not just solutions.</strong> &quot;Customers keep calling to check order status&quot; helps more than &quot;we need a tracking page&quot;.</li>\n<li><strong>Be honest about what you don&#39;t know.</strong> Good partners will help fill the gaps.</li>\n<li><strong>Keep it short.</strong> Clarity matters more than length.</li>\n<li><strong>Prioritise.</strong> Not everything can be in the first version. Read about <a href=\"/services/mvp-product-development/\">MVP and product development</a>.</li>\n</ul>\n<p>For more detailed planning, use our <a href=\"/blog/website-requirements-template/\">website requirements template</a> or <a href=\"/blog/mobile-app-requirements-template/\">mobile app requirements template</a>.</p>\n<h2>Common mistakes</h2>\n<ul>\n<li>Only listing features without explaining the goal.</li>\n<li>No examples, leaving design direction to guesswork.</li>\n<li>No budget range.</li>\n<li>Mixing must-haves and wishes in one long list.</li>\n</ul>\n<h2>How Intellisoft uses your brief</h2>\n<p>At Intellisoft, we review every brief with you, ask the questions that fill the gaps and turn it into a clear plan for your <a href=\"/services/website-development/\">website</a> or <a href=\"/services/mobile-app-development/\">mobile app</a>. If you do not have a brief yet, we can build one together in a short call.</p>\n<p><strong>Ready to share your idea?</strong> Send your brief through our <a href=\"/enquiry?service=mobile-app-development\">Project Enquiry form</a>.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>How long should a project brief be?</strong>\nOne or two pages is usually enough for a first conversation.</p>\n<p><strong>Do I need technical knowledge to write a brief?</strong>\nNo. Describe your business, users and goals in plain language.</p>\n<p><strong>What if my brief changes later?</strong>\nThat is normal. The brief is a starting point, refined during discovery.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/write-clear-project-brief-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/write-clear-project-brief-card.webp",
+    "card_jpg": "/assets/images/blog/write-clear-project-brief-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/write-clear-project-brief-og.webp",
+    "hero_jpg": "/assets/images/blog/write-clear-project-brief-og.jpg",
+    "alt": "Blog cover: How to Write a Clear Brief for Your App or Website"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/write-clear-project-brief-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/write-clear-project-brief-og.jpg\" alt=\"Blog cover: How to Write a Clear Brief for Your App or Website\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/write-clear-project-brief-card.webp",
+    "jpg": "/assets/images/blog/write-clear-project-brief-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: How to Write a Clear Brief for Your App or Website"
+  },
+  "faqs": [
+    {
+      "question": "How long should a project brief be?",
+      "answer": "One or two pages is usually enough for a first conversation."
+    },
+    {
+      "question": "Do I need technical knowledge to write a brief?",
+      "answer": "No. Describe your business, users and goals in plain language."
+    },
+    {
+      "question": "What if my brief changes later?",
+      "answer": "That is normal. The brief is a starting point, refined during discovery."
+    }
+  ],
+  "canonicalPath": "/blog/write-clear-project-brief/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/write-clear-project-brief-og.jpg",
+  "sourceFile": "97-write-clear-project-brief.md",
+  "missingLinks": []
+}

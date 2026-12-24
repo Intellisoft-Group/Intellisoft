@@ -1,0 +1,19 @@
+{
+  "testimonials": [
+    {
+      "author": "Yashoda Hospitals",
+      "role": "Healthcare Partner",
+      "quote": "Intellisoft delivered a secure patient portal and hospital website with fast load times and HIPAA-aware architecture. Their IT consulting team understood healthcare compliance from day one."
+    },
+    {
+      "author": "Repute Today",
+      "role": "Media Partner",
+      "quote": "Intellisoft’s scalable solutions have improved our news delivery platform, helping us stay agile and efficient in a fast-paced industry."
+    },
+    {
+      "author": "Tride Mobility",
+      "role": "Mobility Company",
+      "quote": "Intellisoft's tech expertise has enhanced our mobility solutions, helping us stay competitive and efficient. We value their commitment to innovation and support."
+    }
+  ]
+}

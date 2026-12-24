@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# OS and editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Generated local output
+drizzle/
+*.log
+npm-debug.log*
+.cache/
+
+# Runtime uploads
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Legacy PHP and static hosting leftovers
+/blog/
+/workspace/
+/faq
+/thank-you
+/.htaccess
+/router.php
+/sitemap.php
+/sitemap.xml
+/robots.txt
+/_headers
+/llms.txt
+/BLOG_LINK_REPORT.md
+/SERVICE_PAGES_REPORT.md
+
+# Blog import archives; published posts live in content/blog
+/content/blog-all-100/
+/content/blog-complete/
+
+# Legacy static-site scripts; Next.js uses the React components instead
+/assets/js/
+/public/assets/js/

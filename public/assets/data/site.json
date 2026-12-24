@@ -1,0 +1,374 @@
+{
+  "company": {
+    "name": "Intellisoft",
+    "subheadline": "IT services, software development, and business consulting for organizations across India.",
+    "mission": "Delivering reliable, practical technology solutions that help businesses grow.",
+    "trademark": "Intellisoft™ is an applied trademark in India.",
+    "email": "contact@intellisoft.in",
+    "phone": "+91 9705134869",
+    "whatsapp": "919705134869",
+    "logo": "assets/images/logo.svg",
+    "logoFooter": "assets/images/logo.svg",
+    "social": {
+      "linkedin": "https://in.linkedin.com/company/intellisoft-official",
+      "twitter": "https://x.com/theintellisoft",
+      "instagram": "https://www.instagram.com/theintellisoft",
+      "youtube": "https://www.youtube.com/@theintellisoft",
+      "github": "https://github.com/theintellisoft"
+    }
+  },
+  "media": {
+    "about": "assets/images/content/photo-1573164713714-d95e436ab8d6.jpg",
+    "office": "assets/images/content/photo-1497366811353-6870744d04b2.jpg",
+    "meeting": "assets/images/content/photo-1522071820081-009f0129c71c.jpg",
+    "workspace": "assets/images/content/home-svc-software.jpg",
+    "team": "assets/images/content/photo-1522071820081-009f0129c71c.jpg",
+    "cyber": "assets/images/content/home-svc-ai.jpg",
+    "cloud": "assets/images/content/home-svc-cloud.jpg",
+    "strategy": "assets/images/content/home-svc-support.jpg",
+    "heroPoster": "assets/images/content/home-hero-poster.jpg"
+  },
+  "homepage": {
+    "hero": {
+      "eyebrow": "",
+      "title": "Technology services for growing businesses",
+      "titleEmphasis": "for growing businesses",
+      "lead": "Software, cloud and IT support that help your organisation run and grow with confidence.",
+      "poster": "assets/images/content/home-hero-poster.jpg"
+    },
+    "valueProps": [
+      {
+        "title": "End-to-end engineering",
+        "text": "One technical team plans, builds, deploys and supports your systems — clear ownership at every stage."
+      },
+      {
+        "title": "Reliable systems",
+        "text": "Secure, tested and documented software and infrastructure your team can operate with confidence."
+      },
+      {
+        "title": "Owned by you",
+        "text": "Code, designs and accounts belong to your organisation. We help you run them long after launch."
+      }
+    ],
+    "process": [
+      {
+        "step": "01",
+        "title": "Scope",
+        "text": "We define goals, constraints, timeline and success criteria before build starts."
+      },
+      {
+        "step": "02",
+        "title": "Design",
+        "text": "We agree architecture, interfaces and delivery plan so the build stays controlled."
+      },
+      {
+        "step": "03",
+        "title": "Build",
+        "text": "We implement in stages with testing, reviews and transparent progress reporting."
+      },
+      {
+        "step": "04",
+        "title": "Operate",
+        "text": "After go-live we monitor, maintain and improve the systems in production."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What does Intellisoft do?",
+        "a": "Intellisoft is a technology company. We design and build software, websites and apps, set up cloud systems, and provide ongoing IT support for organisations across India."
+      },
+      {
+        "q": "Do you work with businesses across India?",
+        "a": "Yes. We work with organisations across India. Most projects run online with regular calls, written updates and shared progress so everyone stays aligned."
+      },
+      {
+        "q": "How do we get started?",
+        "a": "Send an Enquiry on our website, email contact@intellisoft.in, or message +91 9705134869 on WhatsApp. We usually reply within one to two business days with next steps."
+      },
+      {
+        "q": "Will you protect our ideas and data?",
+        "a": "Yes. We can sign an NDA before you share details. Your code, designs and documents belong to you under the contract."
+      }
+    ]
+  },
+  "aboutPage": {
+    "hero": {
+      "eyebrow": "About us",
+      "title": "About Intellisoft",
+      "lead": "Intellisoft helps organizations design, build, and operate software with clear scope, reliable delivery, and long-term support — serving clients across India."
+    },
+    "story": {
+      "eyebrow": "Who we are",
+      "title": "Practical technology, delivered with care",
+      "paragraphs": [
+        "Intellisoft is an IT company offering software development, business consulting, and outsourcing for startups, growing businesses, and enterprise teams.",
+        "We help clients move from idea to production with clear scope, careful engineering, and support that continues after launch. Our work covers custom applications, websites, mobile apps, cloud infrastructure, and managed services.",
+        "Founded on 10 July 2023, we have focused on lasting partnerships — combining practical delivery with the industry context needed for sound technology decisions."
+      ],
+      "missionTitle": "Our mission",
+      "mission": "Deliver reliable technology that helps businesses progress — with responsible delivery, strong security practices, and long-term partnership."
+    },
+    "values": [
+      {
+        "icon": "delivery",
+        "title": "End-to-end delivery",
+        "text": "Discovery, design, development, deployment, and support under one roof — fewer handoffs and clearer accountability."
+      },
+      {
+        "icon": "industry",
+        "title": "Industry-aware engineering",
+        "text": "Experience across healthcare, real estate, hospitality, retail, and education — solutions that fit operational and customer realities."
+      },
+      {
+        "icon": "scale",
+        "title": "Built to scale with you",
+        "text": "Architectures and processes designed for growth — whether you are validating an MVP or modernizing enterprise systems."
+      }
+    ],
+    "process": [
+      {
+        "step": "01",
+        "title": "Discover",
+        "text": "Understand goals, constraints, and success metrics before a single line of code is written."
+      },
+      {
+        "step": "02",
+        "title": "Design",
+        "text": "Shape architecture, scope, and delivery plans that balance speed with long-term maintainability."
+      },
+      {
+        "step": "03",
+        "title": "Deliver",
+        "text": "Ship in structured sprints with transparent reporting, QA discipline, and stakeholder alignment."
+      },
+      {
+        "step": "04",
+        "title": "Support",
+        "text": "Stay engaged after launch — optimize, scale, and evolve systems as your business grows."
+      }
+    ],
+    "security": {
+      "eyebrow": "Governance",
+      "title": "Information security commitment",
+      "text": "Intellisoft is committed to safeguarding the confidentiality, integrity, and availability of all physical and electronic information assets of the organization.",
+      "cta": "Read our Information Security statement",
+      "href": "information-security"
+    }
+  },
+  "affiliations": [
+    {
+      "name": "MSME Registered"
+    },
+    {
+      "name": "Microsoft Partner Network"
+    },
+    {
+      "name": "Google Cloud Partner"
+    }
+  ],
+  "clients": [
+    {
+      "name": "Sai Pet Palace",
+      "slug": "sai-pet-palace",
+      "logo": "assets/images/clients/sai-pet-palace.png"
+    },
+    {
+      "name": "Repute Today",
+      "slug": "repute-today",
+      "logo": "assets/images/clients/repute-today.png"
+    },
+    {
+      "name": "The Repute",
+      "slug": "the-repute",
+      "logo": "assets/images/clients/the-repute.png"
+    },
+    {
+      "name": "Teak & Terrazzo",
+      "slug": "teak-and-terrazzo",
+      "logo": "assets/images/clients/teak-and-terrazzo.jpg"
+    },
+    {
+      "name": "Project Scout",
+      "slug": "project-scout",
+      "logo": "assets/images/clients/project-scout.png"
+    },
+    {
+      "name": "Ethican Biologicals",
+      "slug": "ethican-biologicals",
+      "logo": "assets/images/clients/ethican-biologicals.png"
+    },
+    {
+      "name": "ProjectScope Technologies",
+      "slug": "projectscope-technologies",
+      "logo": "assets/images/clients/projectscope-technologies.png"
+    }
+  ],
+  "nav": {
+    "main": [
+      {
+        "label": "About",
+        "href": "about",
+        "children": [
+          {
+            "label": "About Us",
+            "href": "about",
+            "desc": "Our story, mission, and values"
+          },
+          {
+            "label": "Leadership",
+            "href": "leadership",
+            "desc": "Meet our Chairman and CEO"
+          },
+          {
+            "label": "Our Team",
+            "href": "team",
+            "desc": "The people behind our delivery"
+          },
+          {
+            "label": "Clients",
+            "href": "clients",
+            "desc": "Organizations we partner with"
+          },
+          {
+            "label": "Contact Us",
+            "href": "contact",
+            "desc": "Get in touch with our experts"
+          }
+        ]
+      },
+      {
+        "label": "Services",
+        "href": "services"
+      },
+      {
+        "label": "Blog",
+        "href": "blog"
+      },
+      {
+        "label": "Industries",
+        "href": "industries"
+      },
+      {
+        "label": "Projects",
+        "href": "projects"
+      },
+      {
+        "label": "Careers",
+        "href": "careers",
+        "children": [
+          {
+            "label": "Careers at Intellisoft",
+            "href": "careers",
+            "desc": "Join our engineering and consulting teams"
+          },
+          {
+            "label": "Campus Ambassador Program",
+            "href": "campus-ambassador",
+            "desc": "Lead technology initiatives on your campus"
+          }
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Software, AI, cloud and managed IT services for organisations across India.",
+    "columns": [
+      {
+        "title": "Company",
+        "links": [
+          {
+            "label": "About Us",
+            "href": "about"
+          },
+          {
+            "label": "Leadership",
+            "href": "leadership"
+          },
+          {
+            "label": "Our Team",
+            "href": "team"
+          },
+          {
+            "label": "Careers",
+            "href": "careers"
+          },
+          {
+            "label": "Campus Ambassador",
+            "href": "campus-ambassador"
+          },
+          {
+            "label": "Contact",
+            "href": "contact"
+          }
+        ]
+      },
+      {
+        "title": "Solutions",
+        "links": [
+          {
+            "label": "Services",
+            "href": "services"
+          },
+          {
+            "label": "Industries",
+            "href": "industries"
+          },
+          {
+            "label": "Projects",
+            "href": "projects"
+          },
+          {
+            "label": "Blog",
+            "href": "blog"
+          },
+          {
+            "label": "Send an Enquiry",
+            "href": "enquiry"
+          }
+        ]
+      },
+      {
+        "title": "Resources",
+        "links": [
+          {
+            "label": "Clients",
+            "href": "clients"
+          },
+          {
+            "label": "Blog",
+            "href": "blog"
+          },
+          {
+            "label": "Information Security",
+            "href": "information-security"
+          },
+          {
+            "label": "Send an Enquiry",
+            "href": "enquiry"
+          }
+        ]
+      },
+      {
+        "title": "Legal",
+        "links": [
+          {
+            "label": "Privacy Policy",
+            "href": "privacy-policy"
+          },
+          {
+            "label": "Terms of Service",
+            "href": "terms-of-service"
+          },
+          {
+            "label": "Information Security",
+            "href": "information-security"
+          },
+          {
+            "label": "Cookie Policy",
+            "href": "cookie-policy"
+          }
+        ]
+      }
+    ]
+  }
+}

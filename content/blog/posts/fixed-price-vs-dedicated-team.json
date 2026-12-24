@@ -1,0 +1,62 @@
+{
+  "title": "Fixed Price vs Dedicated Team: Choosing the Right Engagement Model",
+  "slug": "fixed-price-vs-dedicated-team",
+  "metaTitle": "Fixed Price vs Dedicated Team: Which Model? | Intellisoft",
+  "metaDescription": "Fixed price, time and material or a dedicated team? Compare technology project engagement models on cost, flexibility, risk and control, and choose wisely.",
+  "excerpt": "Fixed price, time and material or a dedicated team? Compare technology project engagement models on cost, flexibility, risk and control, and choose wisely.",
+  "category": "Buying process",
+  "categorySlug": "buying-process",
+  "author": "Intellisoft Team",
+  "targetKeyword": "fixed price vs time and material",
+  "linksTo": [
+    "/blog/hire-dedicated-development-team-india/",
+    "/enquiry?service=custom-software-development",
+    "/services/custom-software-development/",
+    "/services/mobile-app-development/",
+    "/services/mvp-product-development/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-09-26T05:00:00.000Z",
+  "updatedAt": "2023-09-26T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>Fixed Price vs Dedicated Team: Choosing the Right Engagement Model</h1>\n<p>When you hire a technology company, how you work together matters as much as who you choose. The three most common engagement models are fixed price, time and material, and dedicated team. Each suits different projects.</p>\n<h2>Fixed price</h2>\n<p>You agree on a defined scope, timeline and price before work starts.</p>\n<p><strong>Best for:</strong> small to medium projects with clear, stable requirements, such as a business website or a well-defined app.</p>\n<p><strong>Pros:</strong> predictable cost, clear deliverables, less management needed from you.</p>\n<p><strong>Cons:</strong> changes need new estimates, scope must be detailed upfront, less flexibility.</p>\n<h2>Time and material</h2>\n<p>You pay for the actual time and resources used, usually billed monthly against an estimate.</p>\n<p><strong>Best for:</strong> projects where requirements will change or are not fully known, such as new products and MVPs.</p>\n<p><strong>Pros:</strong> flexible, easy to adjust priorities, pay for actual work.</p>\n<p><strong>Cons:</strong> final cost is less certain, needs active involvement from you.</p>\n<h2>Dedicated team</h2>\n<p>A full-time team works only on your project, billed monthly. Read <a href=\"/blog/hire-dedicated-development-team-india/\">How to hire a dedicated development team in India</a>.</p>\n<p><strong>Best for:</strong> long-term products and ongoing development.</p>\n<p><strong>Pros:</strong> maximum control and continuity, team learns your product deeply, easy to scale.</p>\n<p><strong>Cons:</strong> you manage priorities closely, monthly commitment.</p>\n<h2>Side-by-side comparison</h2>\n<table>\n<thead>\n<tr>\n<th>Factor</th>\n<th>Fixed price</th>\n<th>Time and material</th>\n<th>Dedicated team</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Scope</td>\n<td>Defined upfront</td>\n<td>Evolves</td>\n<td>Ongoing roadmap</td>\n</tr>\n<tr>\n<td>Cost certainty</td>\n<td>High</td>\n<td>Medium</td>\n<td>Predictable monthly</td>\n</tr>\n<tr>\n<td>Flexibility</td>\n<td>Low</td>\n<td>High</td>\n<td>High</td>\n</tr>\n<tr>\n<td>Your involvement</td>\n<td>Lower</td>\n<td>Higher</td>\n<td>Highest</td>\n</tr>\n<tr>\n<td>Best for</td>\n<td>Clear, smaller projects</td>\n<td>New products, MVPs</td>\n<td>Long-term products</td>\n</tr>\n<tr>\n<td>Risk of change</td>\n<td>Change requests</td>\n<td>Budget drift</td>\n<td>Underused capacity</td>\n</tr>\n</tbody></table>\n<h2>How to choose</h2>\n<ul>\n<li><strong>Clear requirements and a fixed budget?</strong> Fixed price.</li>\n<li><strong>Building something new and learning as you go?</strong> Time and material, often for an <a href=\"/services/mvp-product-development/\">MVP</a>.</li>\n<li><strong>A product you will develop for years?</strong> Dedicated team.</li>\n</ul>\n<p>Many projects combine models: a fixed-price discovery phase, then time and material or a dedicated team for development.</p>\n<h2>Tips for any model</h2>\n<ul>\n<li>Write clear goals and priorities.</li>\n<li>Agree how changes are handled.</li>\n<li>Ask for regular demos of working software.</li>\n<li>Make sure your company owns the code and accounts.</li>\n</ul>\n<h2>How Intellisoft works</h2>\n<p>At Intellisoft, we offer fixed price, time and material and dedicated team models for <a href=\"/services/custom-software-development/\">custom software</a>, web and <a href=\"/services/mobile-app-development/\">mobile app</a> projects, and help you choose the model that fits your project and budget.</p>\n<p><strong>Not sure which model fits?</strong> Describe your project in our <a href=\"/enquiry?service=custom-software-development\">Project Enquiry form</a>.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Is fixed price always cheaper?</strong>\nNot necessarily. Fixed-price quotes often include a buffer for risk, and changes add cost.</p>\n<p><strong>Can we switch models mid-project?</strong>\nOften, yes, by agreement. For example, moving from fixed price to a dedicated team after launch.</p>\n<p><strong>Which model is best for an MVP?</strong>\nTime and material is common, because MVP requirements change as you learn.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/fixed-price-vs-dedicated-team-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/fixed-price-vs-dedicated-team-card.webp",
+    "card_jpg": "/assets/images/blog/fixed-price-vs-dedicated-team-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/fixed-price-vs-dedicated-team-og.webp",
+    "hero_jpg": "/assets/images/blog/fixed-price-vs-dedicated-team-og.jpg",
+    "alt": "Blog cover: Fixed Price vs Dedicated Team: Choosing the Right Engagement Model"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/fixed-price-vs-dedicated-team-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/fixed-price-vs-dedicated-team-og.jpg\" alt=\"Blog cover: Fixed Price vs Dedicated Team: Choosing the Right Engagement Model\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/fixed-price-vs-dedicated-team-card.webp",
+    "jpg": "/assets/images/blog/fixed-price-vs-dedicated-team-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: Fixed Price vs Dedicated Team: Choosing the Right Engagement Model"
+  },
+  "faqs": [
+    {
+      "question": "Is fixed price always cheaper?",
+      "answer": "Not necessarily. Fixed-price quotes often include a buffer for risk, and changes add cost."
+    },
+    {
+      "question": "Can we switch models mid-project?",
+      "answer": "Often, yes, by agreement. For example, moving from fixed price to a dedicated team after launch."
+    },
+    {
+      "question": "Which model is best for an MVP?",
+      "answer": "Time and material is common, because MVP requirements change as you learn."
+    }
+  ],
+  "canonicalPath": "/blog/fixed-price-vs-dedicated-team/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/fixed-price-vs-dedicated-team-og.jpg",
+  "sourceFile": "79-fixed-price-vs-dedicated-team.md",
+  "missingLinks": []
+}

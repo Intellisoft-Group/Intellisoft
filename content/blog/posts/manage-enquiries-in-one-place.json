@@ -1,0 +1,61 @@
+{
+  "title": "How to Manage Enquiries from WhatsApp, Calls and Your Website in One Place",
+  "slug": "manage-enquiries-in-one-place",
+  "metaTitle": "Manage All Enquiries in One Place | Intellisoft",
+  "metaDescription": "Stop losing leads across WhatsApp, calls, website forms and ads. Learn how to bring every enquiry into one system, follow up faster and track results.",
+  "excerpt": "Stop losing leads across WhatsApp, calls, website forms and ads. Learn how to bring every enquiry into one system, follow up faster and track results.",
+  "category": "Business problems",
+  "categorySlug": "business-problems",
+  "author": "Intellisoft Team",
+  "targetKeyword": "lead management system",
+  "linksTo": [
+    "/enquiry?service=crm-erp-development",
+    "/services/ai-chatbot-agent-development/",
+    "/services/api-integration/",
+    "/services/crm-erp-development/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-09-28T05:00:00.000Z",
+  "updatedAt": "2023-09-28T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>How to Manage Enquiries from WhatsApp, Calls and Your Website in One Place</h1>\n<p>Enquiries arrive from everywhere: website forms, WhatsApp, phone calls, Instagram, Google Ads, portals and walk-ins. When each one lives in a different inbox or phone, leads get missed, follow-ups are forgotten and nobody knows which channel actually brings customers.</p>\n<p>The fix is a single lead management system that collects every enquiry in one place.</p>\n<h2>The cost of scattered enquiries</h2>\n<ul>\n<li>Leads go unanswered because nobody saw them.</li>\n<li>Two staff call the same person, or nobody does.</li>\n<li>Follow-ups depend on memory.</li>\n<li>You cannot tell which marketing works.</li>\n<li>When a salesperson leaves, their leads leave with them.</li>\n</ul>\n<h2>What a lead management system does</h2>\n<table>\n<thead>\n<tr>\n<th>Capability</th>\n<th>What it means</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Capture from every channel</td>\n<td>Website, WhatsApp, calls, social, ads, portals</td>\n</tr>\n<tr>\n<td>Instant assignment</td>\n<td>Each lead goes to the right person automatically</td>\n</tr>\n<tr>\n<td>Fast first response</td>\n<td>Auto-replies and alerts to the team</td>\n</tr>\n<tr>\n<td>Follow-up reminders</td>\n<td>Nobody forgets the next step</td>\n</tr>\n<tr>\n<td>Conversation history</td>\n<td>Calls, messages and notes in one timeline</td>\n</tr>\n<tr>\n<td>Status tracking</td>\n<td>New, contacted, qualified, won, lost</td>\n</tr>\n<tr>\n<td>Source reports</td>\n<td>See which channels bring customers</td>\n</tr>\n</tbody></table>\n<h2>How to bring every channel together</h2>\n<h3>Website forms</h3>\n<p>Send form submissions straight into the CRM, not just to an email inbox.</p>\n<h3>WhatsApp</h3>\n<p>Use the WhatsApp Business Platform with a shared inbox, so conversations are logged against each lead. A <a href=\"/services/ai-chatbot-agent-development/\">chatbot</a> can collect details out of hours.</p>\n<h3>Phone calls</h3>\n<p>Use a cloud phone system or call tracking that logs calls and links them to leads.</p>\n<h3>Social media and ads</h3>\n<p>Connect lead forms from Meta and Google Ads directly to your CRM.</p>\n<h3>Portals and marketplaces</h3>\n<p>Import leads automatically where possible, or via email parsing.</p>\n<p>All of these connections are built through <a href=\"/services/api-integration/\">API integration</a>.</p>\n<h2>A simple process to follow</h2>\n<ol>\n<li>Every enquiry lands in the CRM automatically.</li>\n<li>It is assigned within minutes.</li>\n<li>The first reply goes out quickly.</li>\n<li>Follow-ups are scheduled until a clear outcome.</li>\n<li>Outcomes are recorded, and reports reviewed weekly.</li>\n</ol>\n<h2>Choosing the right system</h2>\n<p>Ready-made CRMs suit many businesses. A <a href=\"/services/crm-erp-development/\">custom CRM</a> makes sense when your process, channels or integrations are unique.</p>\n<h2>How Intellisoft helps</h2>\n<p>At Intellisoft, we set up lead management systems that capture enquiries from every channel, assign them instantly and show you which sources bring real customers.</p>\n<p><strong>Losing leads across channels?</strong> Tell us where your enquiries come from in our <a href=\"/enquiry?service=crm-erp-development\">Project Enquiry form</a>.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Can WhatsApp chats be saved in a CRM?</strong>\nYes, with the WhatsApp Business Platform and a connected inbox or CRM.</p>\n<p><strong>Do small businesses need a CRM?</strong>\nIf you get more enquiries than one person can track in their head, yes.</p>\n<p><strong>How quickly should we reply to a new enquiry?</strong>\nAs fast as possible. Quick replies win more customers than slow ones.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/manage-enquiries-in-one-place-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/manage-enquiries-in-one-place-card.webp",
+    "card_jpg": "/assets/images/blog/manage-enquiries-in-one-place-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/manage-enquiries-in-one-place-og.webp",
+    "hero_jpg": "/assets/images/blog/manage-enquiries-in-one-place-og.jpg",
+    "alt": "Blog cover: How to Manage Enquiries from WhatsApp, Calls and Your Website in One Place"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/manage-enquiries-in-one-place-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/manage-enquiries-in-one-place-og.jpg\" alt=\"Blog cover: How to Manage Enquiries from WhatsApp, Calls and Your Website in One Place\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/manage-enquiries-in-one-place-card.webp",
+    "jpg": "/assets/images/blog/manage-enquiries-in-one-place-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: How to Manage Enquiries from WhatsApp, Calls and Your Website in One Place"
+  },
+  "faqs": [
+    {
+      "question": "Can WhatsApp chats be saved in a CRM?",
+      "answer": "Yes, with the WhatsApp Business Platform and a connected inbox or CRM."
+    },
+    {
+      "question": "Do small businesses need a CRM?",
+      "answer": "If you get more enquiries than one person can track in their head, yes."
+    },
+    {
+      "question": "How quickly should we reply to a new enquiry?",
+      "answer": "As fast as possible. Quick replies win more customers than slow ones."
+    }
+  ],
+  "canonicalPath": "/blog/manage-enquiries-in-one-place/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/manage-enquiries-in-one-place-og.jpg",
+  "sourceFile": "81-manage-enquiries-in-one-place.md",
+  "missingLinks": []
+}

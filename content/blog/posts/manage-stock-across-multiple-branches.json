@@ -1,0 +1,62 @@
+{
+  "title": "How to Manage Stock Across Multiple Branches",
+  "slug": "manage-stock-across-multiple-branches",
+  "metaTitle": "How to Manage Stock Across Multiple Branches | Intellisoft",
+  "metaDescription": "Running several shops or warehouses? Keep stock accurate across branches with central visibility, transfers, reorder rules and the right software.",
+  "excerpt": "Running several shops or warehouses? Keep stock accurate across branches with central visibility, transfers, reorder rules and the right software.",
+  "category": "Business problems",
+  "categorySlug": "business-problems",
+  "author": "Intellisoft Team",
+  "targetKeyword": "multi branch inventory software",
+  "linksTo": [
+    "/blog/business-outgrown-spreadsheets/",
+    "/enquiry?service=custom-software-development",
+    "/services/custom-software-development/",
+    "/services/data-analytics-bi/",
+    "/services/mobile-app-development/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-10-01T05:00:00.000Z",
+  "updatedAt": "2023-10-01T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>How to Manage Stock Across Multiple Branches</h1>\n<p>Opening a second or third branch is a sign of growth. It also makes stock harder to control. One branch runs out while another has too much, transfers are not recorded, and nobody has a clear picture of total stock.</p>\n<h2>Common multi-branch stock problems</h2>\n<ul>\n<li>No real-time view of stock across branches.</li>\n<li>Stock transfers recorded late or not at all.</li>\n<li>Each branch orders separately, often too much or too little.</li>\n<li>Differences between system and shelf stock.</li>\n<li>Slow-moving stock stuck in one branch while another needs it.</li>\n<li>Manual consolidation of branch reports.</li>\n</ul>\n<h2>7 practices that keep stock under control</h2>\n<h3>1. Use one central system</h3>\n<p>All branches should use the same system, updating one shared stock database in real time.</p>\n<h3>2. Standardise item codes</h3>\n<p>The same product must have the same code and unit in every branch.</p>\n<h3>3. Record every movement</h3>\n<p>Purchases, sales, transfers, returns and damage, all recorded at the time they happen. Barcode or QR scanning makes this fast.</p>\n<h3>4. Manage transfers properly</h3>\n<p>Create a transfer request, dispatch it and confirm receipt, so stock is never &quot;lost in transit&quot;.</p>\n<h3>5. Set reorder levels per branch</h3>\n<p>Each branch has minimum and maximum levels based on its sales.</p>\n<h3>6. Centralise or coordinate purchasing</h3>\n<p>Combining orders often gets better prices and avoids duplicate buying.</p>\n<h3>7. Count regularly</h3>\n<p>Cycle counts of high-value or fast-moving items, plus periodic full counts.</p>\n<h2>Key software features for multi-branch stock</h2>\n<table>\n<thead>\n<tr>\n<th>Feature</th>\n<th>Why it matters</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Real-time stock by branch</td>\n<td>See what each branch has right now</td>\n</tr>\n<tr>\n<td>Inter-branch transfers</td>\n<td>Track stock in transit</td>\n</tr>\n<tr>\n<td>Branch-level reorder alerts</td>\n<td>Avoid stockouts and overstock</td>\n</tr>\n<tr>\n<td>Central purchasing</td>\n<td>Better prices, fewer duplicates</td>\n</tr>\n<tr>\n<td>Barcode scanning</td>\n<td>Fast, accurate updates</td>\n</tr>\n<tr>\n<td>Mobile app for staff</td>\n<td>Updates from the shop floor or warehouse</td>\n</tr>\n<tr>\n<td>Consolidated dashboards</td>\n<td>One view of the whole business</td>\n</tr>\n<tr>\n<td>Role-based access</td>\n<td>Each branch sees what it needs</td>\n</tr>\n</tbody></table>\n<p><a href=\"/services/mobile-app-development/\">Mobile apps</a> help staff update stock on the spot, and <a href=\"/services/data-analytics-bi/\">dashboards</a> show performance across branches.</p>\n<h2>Ready-made or custom?</h2>\n<p>Ready-made inventory software works for standard retail. Businesses with complex pricing, franchise models or unique workflows often benefit from <a href=\"/services/custom-software-development/\">custom software</a>. If you are still on spreadsheets, read <a href=\"/blog/business-outgrown-spreadsheets/\">Signs your business has outgrown spreadsheets</a>.</p>\n<h2>How Intellisoft helps</h2>\n<p>At Intellisoft, we build multi-branch inventory systems with real-time stock, transfers, reorder alerts, mobile scanning and consolidated dashboards, connected to your billing and accounting.</p>\n<p><strong>Struggling with stock across branches?</strong> Tell us about your setup in our <a href=\"/enquiry?service=custom-software-development\">Project Enquiry form</a>.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Can branches work if the internet goes down?</strong>\nSome systems support offline mode and sync later. Ask about this when choosing.</p>\n<p><strong>Should purchasing be central or per branch?</strong>\nMany businesses centralise purchasing for better prices, with branches raising requests.</p>\n<p><strong>How often should we count stock?</strong>\nCount fast-moving and high-value items frequently, and do full counts periodically.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/manage-stock-across-multiple-branches-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/manage-stock-across-multiple-branches-card.webp",
+    "card_jpg": "/assets/images/blog/manage-stock-across-multiple-branches-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/manage-stock-across-multiple-branches-og.webp",
+    "hero_jpg": "/assets/images/blog/manage-stock-across-multiple-branches-og.jpg",
+    "alt": "Blog cover: How to Manage Stock Across Multiple Branches"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/manage-stock-across-multiple-branches-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/manage-stock-across-multiple-branches-og.jpg\" alt=\"Blog cover: How to Manage Stock Across Multiple Branches\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/manage-stock-across-multiple-branches-card.webp",
+    "jpg": "/assets/images/blog/manage-stock-across-multiple-branches-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: How to Manage Stock Across Multiple Branches"
+  },
+  "faqs": [
+    {
+      "question": "Can branches work if the internet goes down?",
+      "answer": "Some systems support offline mode and sync later. Ask about this when choosing."
+    },
+    {
+      "question": "Should purchasing be central or per branch?",
+      "answer": "Many businesses centralise purchasing for better prices, with branches raising requests."
+    },
+    {
+      "question": "How often should we count stock?",
+      "answer": "Count fast-moving and high-value items frequently, and do full counts periodically."
+    }
+  ],
+  "canonicalPath": "/blog/manage-stock-across-multiple-branches/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/manage-stock-across-multiple-branches-og.jpg",
+  "sourceFile": "84-manage-stock-across-multiple-branches.md",
+  "missingLinks": []
+}

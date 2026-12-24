@@ -1,0 +1,1506 @@
+{
+  "industries": [
+    {
+      "id": "healthcare",
+      "name": "Healthcare",
+      "summary": "Secure, reliable platforms for hospitals, clinics, and patient-facing digital care.",
+      "lead": "Intellisoft builds healthcare websites, patient applications, and hospital software for organisations that need clear patient journeys, protected information, and dependable support after launch.",
+      "metaDescription": "Healthcare solutions from Intellisoft — hospital and clinic websites, appointment journeys, patient applications, and secure operations software for care organisations in India.",
+      "overview": [
+        "Patients and families often decide where to seek care after a short visit to a website. They look for departments, doctors, timings, location, and a simple way to book or ask a question. If that information is incomplete, trust drops before anyone reaches the front desk.",
+        "Inside the organisation, appointments, report queries, and departmental coordination still depend on calls, messages, and spreadsheets. Intellisoft designs the public experience and the staff workflow together, so the patient journey and the operating process support each other.",
+        "We work with hospitals, clinics, diagnostic centres, and multi-location care groups. Each engagement starts with the services you offer, the people who will use the system, and the information that must stay protected."
+      ],
+      "audiences": [
+        "Hospitals and multi-specialty centres",
+        "Clinics and outpatient practices",
+        "Diagnostic and healthcare service providers",
+        "Care groups operating more than one location"
+      ],
+      "capabilities": [
+        {
+          "title": "Hospital and clinic websites",
+          "text": "Service, department, doctor, and location pages that help patients understand care options and contact the right team on mobile."
+        },
+        {
+          "title": "Appointment and enquiry journeys",
+          "text": "Clear booking and enquiry paths, with confirmations and follow-up that front-desk teams can manage without scattered messages."
+        },
+        {
+          "title": "Patient applications",
+          "text": "Mobile or web applications for appointments, reminders, report access, and communication where the operating model needs them."
+        },
+        {
+          "title": "Operations software",
+          "text": "Internal tools for scheduling, coordination, and reporting, shaped around the roles that use the system every day."
+        },
+        {
+          "title": "Access and security foundations",
+          "text": "Role-based access, careful handling of sensitive information, and delivery practices suited to healthcare records and staff permissions."
+        },
+        {
+          "title": "Support after launch",
+          "text": "Content updates, maintenance, and performance care so public pages and staff tools remain reliable as services change."
+        }
+      ],
+      "focus": [
+        "Hospital websites and portals",
+        "Patient apps and appointments",
+        "Operations systems"
+      ],
+      "challenges": [
+        "Patients compare providers on a phone and leave if services, timings, or contact options are hard to find.",
+        "Appointment requests, report queries, and follow-up often sit across calls, messages, and spreadsheets.",
+        "Staff in different departments need the right information without being given access to everything.",
+        "Public pages and internal tools must stay available, current, and understandable for patients, families, and staff."
+      ],
+      "solutions": [
+        "Patient-facing websites and applications with clear appointment and enquiry journeys.",
+        "Secure web applications for hospital operations, coordination, and reporting.",
+        "Role-based access, documented delivery, and maintenance options after launch.",
+        "Content structures that clinical and administrative teams can keep accurate."
+      ],
+      "approach": [
+        {
+          "title": "Discovery",
+          "text": "We map patient journeys, staff roles, existing tools, and the information that must stay controlled."
+        },
+        {
+          "title": "Journey and workflow design",
+          "text": "Website structure, appointment paths, and internal screens are planned around real tasks, not generic templates."
+        },
+        {
+          "title": "Build and review",
+          "text": "We develop the system, test access rules, and review content with the people who will operate it."
+        },
+        {
+          "title": "Launch and support",
+          "text": "The release includes handover notes, then agreed updates, monitoring, and maintenance."
+        }
+      ],
+      "outcomes": [
+        "A clearer public presence for services, locations, and contact",
+        "Simpler appointment and enquiry handling for patients and front desks",
+        "Better visibility for staff workflows that previously depended on manual follow-up",
+        "A maintainable platform with access controls suited to sensitive information"
+      ],
+      "services": [
+        "website-development",
+        "mobile-app-development",
+        "custom-software-development",
+        "cybersecurity",
+        "application-maintenance-support"
+      ],
+      "image": "assets/images/content/photo-1576091160399-112ba8d25d1d.jpg"
+    },
+    {
+      "id": "real-estate",
+      "name": "Real Estate",
+      "summary": "Digital presence and sales tools for developers, brokers, and property brands.",
+      "lead": "Intellisoft helps real estate developers, brokers, and property brands launch project websites and enquiry systems that give buyers clear information and give sales teams a reliable follow-up path.",
+      "metaDescription": "Real estate solutions from Intellisoft — project websites, listings, lead capture, and sales enquiry systems for developers and property brands in India.",
+      "overview": [
+        "A property decision starts with search, photographs, location, pricing context, and a quick way to speak with sales. Buyers move between projects, and a slow or incomplete site loses the enquiry before a site visit is booked.",
+        "Sales teams need those enquiries in one place, with the project, unit interest, and contact details intact. Marketing teams need to publish a new launch without waiting on a full rebuild. Intellisoft plans the public site and the enquiry flow as one sales system.",
+        "We work with developers launching residential or commercial projects, brokers managing several listings, and property brands that need a consistent digital presence across locations."
+      ],
+      "audiences": [
+        "Residential and commercial developers",
+        "Brokers and channel partners",
+        "Property marketing teams",
+        "Real estate brands with several projects or locations"
+      ],
+      "capabilities": [
+        {
+          "title": "Project and corporate websites",
+          "text": "Launch sites and company sites that present location, amenities, plans, galleries, and a clear enquiry path."
+        },
+        {
+          "title": "Listing and project catalogues",
+          "text": "Structured pages for multiple projects or properties, so buyers can compare options without losing context."
+        },
+        {
+          "title": "Lead capture and follow-up",
+          "text": "Enquiry forms, click-to-call, and WhatsApp paths that pass project interest to the sales team in a usable format."
+        },
+        {
+          "title": "CRM-ready enquiry flows",
+          "text": "Forms and integrations that help sales teams record, assign, and follow up enquiries instead of collecting them in inboxes."
+        },
+        {
+          "title": "Local discovery foundations",
+          "text": "Page structure, metadata, and performance work that helps project pages load quickly and be understood by search."
+        },
+        {
+          "title": "Launch support",
+          "text": "Updates for new phases, offers, and availability so marketing teams can keep the site current during a sales cycle."
+        }
+      ],
+      "focus": [
+        "Project and listing websites",
+        "Lead capture and CRM",
+        "Brand experiences"
+      ],
+      "challenges": [
+        "Project launches need a mobile-ready site before paid and local campaigns begin.",
+        "Buyers expect photographs, location context, and a fast way to request a call or site visit.",
+        "Sales teams lose enquiries when forms, calls, and messages are not collected in one process.",
+        "Several projects and brands must stay consistent, current, and easy to find."
+      ],
+      "solutions": [
+        "Project and corporate websites built for launch speed and mobile browsing.",
+        "Lead forms, WhatsApp and call actions, and enquiry records that sales teams can follow up.",
+        "Search and performance foundations for local discovery.",
+        "Content structures that marketing teams can update as inventory and offers change."
+      ],
+      "approach": [
+        {
+          "title": "Sales context",
+          "text": "We review the project, buyer questions, launch timeline, and how the sales team currently handles enquiries."
+        },
+        {
+          "title": "Site and enquiry design",
+          "text": "Page structure, galleries, and contact paths are planned around the decision a buyer makes on a phone."
+        },
+        {
+          "title": "Build and publish",
+          "text": "We develop the site, connect enquiry capture, and check speed, forms, and tracking before launch."
+        },
+        {
+          "title": "Campaign support",
+          "text": "After launch we help keep project content, offers, and enquiry paths current through the sales period."
+        }
+      ],
+      "outcomes": [
+        "A launch-ready project presence that answers the first buyer questions",
+        "Enquiry paths that sales teams can act on quickly",
+        "A consistent presentation across projects and brand pages",
+        "A site that marketing can update without disrupting the sales journey"
+      ],
+      "services": [
+        "website-development",
+        "seo",
+        "digital-marketing",
+        "crm-erp-development",
+        "ui-ux-design"
+      ],
+      "image": "assets/images/content/photo-1560518883-ce09059eeffa.jpg"
+    },
+    {
+      "id": "hospitality",
+      "name": "Hospitality & Dining",
+      "summary": "Websites and digital journeys for hotels, restaurants, and guest-facing brands.",
+      "lead": "Intellisoft designs websites and digital journeys for hotels, restaurants, and hospitality brands that need guests to understand the offer, trust the experience, and enquire or book without friction.",
+      "metaDescription": "Hospitality solutions from Intellisoft — hotel and restaurant websites, booking and enquiry journeys, and brand presentation for hospitality businesses in India.",
+      "overview": [
+        "Guests choose a hotel or restaurant quickly. They look at rooms or menus, photographs, location, timings, and whether booking or a reservation request is easy on a phone. A dated or slow site sends them to another option.",
+        "Hospitality content also changes often. Menus, room types, seasonal offers, and event packages need updates without breaking the page. Enquiry and reservation paths must stay simple for the guest and usable for the team that responds.",
+        "We work with hotels, resorts, restaurants, cafes, and hospitality groups that want a credible brand presence and a practical path from interest to visit."
+      ],
+      "audiences": [
+        "Hotels, resorts, and serviced stays",
+        "Restaurants, cafes, and dining groups",
+        "Banquet and event venues",
+        "Hospitality brands managing more than one outlet"
+      ],
+      "capabilities": [
+        {
+          "title": "Hotel and restaurant websites",
+          "text": "Brand sites that present rooms, dining, amenities, galleries, location, and the reasons a guest should choose you."
+        },
+        {
+          "title": "Menus, rooms, and offers",
+          "text": "Clear content structures for menus, room types, packages, and seasonal offers that staff can keep current."
+        },
+        {
+          "title": "Booking and reservation journeys",
+          "text": "Enquiry, reservation, and booking actions that are easy to complete on mobile and easy for the team to confirm."
+        },
+        {
+          "title": "Event and banquet enquiries",
+          "text": "Dedicated paths for weddings, meetings, and group bookings, with the details the operations team needs."
+        },
+        {
+          "title": "Local discovery",
+          "text": "Page structure and search foundations that help guests find the property, outlet, and contact details."
+        },
+        {
+          "title": "Ongoing content care",
+          "text": "Maintenance for menus, photographs, offers, uptime, and performance through busy seasons."
+        }
+      ],
+      "focus": [
+        "Hotel and restaurant sites",
+        "Bookings and enquiries",
+        "Brand storytelling"
+      ],
+      "challenges": [
+        "Guests decide quickly on mobile, so the site must load fast and look credible.",
+        "Menus, rooms, photographs, and offers change often and need a simple update path.",
+        "Reservation and enquiry steps must be short enough to finish before the guest leaves.",
+        "Several outlets or a hotel with dining and events need one clear brand structure."
+      ],
+      "solutions": [
+        "Brand websites with clear menus, rooms, galleries, and location information.",
+        "Booking and enquiry actions that work on mobile and reach the right team.",
+        "Content structures for frequent updates to offers, menus, and packages.",
+        "Maintenance plans for content, uptime, and performance."
+      ],
+      "approach": [
+        {
+          "title": "Guest journey",
+          "text": "We review how guests discover the property, what they need to see, and how the team currently takes bookings."
+        },
+        {
+          "title": "Brand and page design",
+          "text": "Photography, menus, rooms, and calls to action are arranged so the offer is clear within a short visit."
+        },
+        {
+          "title": "Build and content",
+          "text": "We build the site, load the agreed content, and test reservation and enquiry paths on mobile."
+        },
+        {
+          "title": "Seasonal support",
+          "text": "After launch we support content changes, performance, and updates for offers and events."
+        }
+      ],
+      "outcomes": [
+        "A guest-facing site that presents the property or outlet with confidence",
+        "Shorter paths from interest to reservation or enquiry",
+        "Content that operations and marketing teams can keep current",
+        "A stable site through campaign periods and seasonal demand"
+      ],
+      "services": [
+        "website-development",
+        "ui-ux-design",
+        "seo",
+        "digital-marketing",
+        "application-maintenance-support"
+      ],
+      "image": "assets/images/content/photo-1556742049-0cfed4f6a45d.jpg"
+    },
+    {
+      "id": "e-commerce",
+      "name": "Retail & Consumer Brands",
+      "summary": "Commerce-ready websites and campaigns for retail, jewellery, and lifestyle brands.",
+      "lead": "Intellisoft supports retail and consumer brands with websites, e-commerce foundations, and digital campaigns that help customers understand the product, trust the brand, and take the next step.",
+      "metaDescription": "Retail and consumer brand solutions from Intellisoft — brand websites, e-commerce foundations, and digital marketing support for retail businesses in India.",
+      "overview": [
+        "Retail customers move between a store, a social post, a marketplace, and the brand website. The website has to carry the same standard as the product: clear photography, accurate information, and a simple way to buy or enquire.",
+        "Some brands need a full catalogue and checkout. Others need a premium presentation with assisted selling, store visits, or WhatsApp orders. Intellisoft shapes the digital journey around how the brand actually sells, rather than forcing every business into the same shop template.",
+        "We work with retail stores, jewellery and lifestyle brands, and consumer businesses that want a consistent presence across online and offline channels."
+      ],
+      "audiences": [
+        "Retail stores and multi-brand outlets",
+        "Jewellery, fashion, and lifestyle brands",
+        "Consumer product companies",
+        "Brands selling through stores, enquiries, and online orders"
+      ],
+      "capabilities": [
+        {
+          "title": "Brand websites",
+          "text": "Sites that present collections, brand story, store information, and a clear path to shop, visit, or enquire."
+        },
+        {
+          "title": "E-commerce foundations",
+          "text": "Catalogue, product, cart, and order journeys for brands that are ready to sell online with a controlled experience."
+        },
+        {
+          "title": "Assisted selling journeys",
+          "text": "Enquiry, appointment, and messaging paths for products that customers prefer to discuss before they buy."
+        },
+        {
+          "title": "Campaign landing pages",
+          "text": "Focused pages for launches, festivals, and collections, connected to the main brand site."
+        },
+        {
+          "title": "Discovery and performance",
+          "text": "Search structure, page speed, and mobile layouts that help customers browse without friction."
+        },
+        {
+          "title": "Channel consistency",
+          "text": "Content and visual standards that keep the website aligned with stores, catalogues, and campaigns."
+        }
+      ],
+      "focus": [
+        "Brand websites",
+        "E-commerce foundations",
+        "Digital marketing support"
+      ],
+      "challenges": [
+        "The brand must feel considered while remaining easy to shop, visit, or enquire.",
+        "Catalogue and campaign pages need speed and a clean mobile experience.",
+        "Product information, pricing context, and availability must stay accurate.",
+        "Online and offline channels should present the same brand and the same next step."
+      ],
+      "solutions": [
+        "Brand and commerce-ready websites with clear product journeys.",
+        "Search and performance foundations for discovery.",
+        "Campaign pages and enquiry paths for launches and assisted sales.",
+        "Content structures that retail teams can update as collections change."
+      ],
+      "approach": [
+        {
+          "title": "Sales model",
+          "text": "We clarify whether customers buy online, enquire first, visit a store, or use a mix of those paths."
+        },
+        {
+          "title": "Catalogue and journey design",
+          "text": "Product structure, photography, and calls to action are planned around how people actually choose."
+        },
+        {
+          "title": "Build and launch",
+          "text": "We build the site or store, load the agreed catalogue, and test browsing, enquiry, and checkout paths."
+        },
+        {
+          "title": "Campaign support",
+          "text": "After launch we support collection updates, campaign pages, and performance during busy periods."
+        }
+      ],
+      "outcomes": [
+        "A brand presence that matches the quality of the product",
+        "A clearer path from browsing to purchase, visit, or enquiry",
+        "Campaign pages that can launch without rebuilding the main site",
+        "A maintainable catalogue for changing collections and offers"
+      ],
+      "services": [
+        "ecommerce-development",
+        "website-development",
+        "digital-marketing",
+        "seo",
+        "branding-logo-design"
+      ],
+      "image": "assets/images/content/photo-1445205170230-053b83016050.jpg"
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "summary": "Learning and institution platforms that support enrollment, engagement, and growth.",
+      "lead": "Intellisoft builds education websites and digital platforms that help institutions present programmes clearly and guide students and parents through enquiry, counselling, and admission.",
+      "metaDescription": "Education solutions from Intellisoft — institution websites, programme pages, and admission enquiry platforms for schools, colleges, and training providers in India.",
+      "overview": [
+        "Students and parents compare institutions on programme details, faculty, campus life, fees context, placements or outcomes where they can be stated accurately, and a simple way to ask a question. An outdated site makes a strong institution look less organised than it is.",
+        "Admissions teams need those enquiries with the programme of interest, contact details, and a record of follow-up. Course pages, notices, and event information also change through the academic year and need a structure staff can maintain.",
+        "We work with schools, colleges, universities, coaching centres, and training providers that want a clear public presence and a dependable enquiry process."
+      ],
+      "audiences": [
+        "Schools and junior colleges",
+        "Colleges, universities, and institutes",
+        "Coaching and professional training providers",
+        "Education groups with several campuses or programmes"
+      ],
+      "capabilities": [
+        {
+          "title": "Institution websites",
+          "text": "Sites that present the institution, campuses, programmes, facilities, and the information families look for first."
+        },
+        {
+          "title": "Programme and course pages",
+          "text": "Structured pages for courses, eligibility, duration, and next steps, written for students and parents."
+        },
+        {
+          "title": "Admission enquiry journeys",
+          "text": "Forms and counselling requests that capture programme interest and give admissions teams a clear follow-up list."
+        },
+        {
+          "title": "Student engagement pages",
+          "text": "Notices, events, and campus information that keep current students and applicants informed."
+        },
+        {
+          "title": "Multi-campus structure",
+          "text": "Navigation and content models for institutions that present more than one campus, department, or programme family."
+        },
+        {
+          "title": "Content maintenance",
+          "text": "Update paths for admissions notices, faculty pages, and academic calendars through the year."
+        }
+      ],
+      "focus": [
+        "Education websites",
+        "Student engagement",
+        "Programme marketing"
+      ],
+      "challenges": [
+        "Applicants need clear programme information and credible institutional detail before they enquire.",
+        "Enquiry forms and counselling actions must be easy to find on a phone.",
+        "Admissions teams need organised follow-up during peak enquiry periods.",
+        "Course, campus, notice, and event content changes frequently and must stay accurate."
+      ],
+      "solutions": [
+        "Institution websites with programme pages and clear enquiry paths.",
+        "Student-facing pages for notices, events, and campus information.",
+        "Content structures that marketing and admissions teams can maintain.",
+        "Enquiry records that help counselling teams respond during admission cycles."
+      ],
+      "approach": [
+        {
+          "title": "Audience and programmes",
+          "text": "We map the programmes, the questions families ask, and how admissions currently receives and follows up enquiries."
+        },
+        {
+          "title": "Information architecture",
+          "text": "Campus, programme, and admission pages are organised so a visitor can reach the right next step quickly."
+        },
+        {
+          "title": "Build and content",
+          "text": "We build the site, structure the programme content, and test enquiry forms before the admission period."
+        },
+        {
+          "title": "Academic-year support",
+          "text": "After launch we support notices, programme updates, and maintenance through the year."
+        }
+      ],
+      "outcomes": [
+        "A public site that explains programmes and the institution with clarity",
+        "Enquiry paths that admissions teams can follow up",
+        "A content structure for notices, events, and programme changes",
+        "A consistent presentation across campuses and departments"
+      ],
+      "services": [
+        "website-development",
+        "seo",
+        "ui-ux-design",
+        "web-application-development",
+        "application-maintenance-support"
+      ],
+      "image": "assets/images/content/photo-1523240795612-9a054b0db644.jpg"
+    },
+    {
+      "id": "mobility",
+      "name": "Travel & Mobility",
+      "summary": "Booking and operations platforms for mobility and travel service providers.",
+      "lead": "Intellisoft builds booking experiences, operator portals, and mobility software for travel and transport businesses that need accurate availability, clear customer communication, and reliable day-to-day operations.",
+      "metaDescription": "Travel and mobility solutions from Intellisoft — booking journeys, operator portals, and operations software for travel and transport providers in India.",
+      "overview": [
+        "Travel and mobility customers expect to search, compare, pay or reserve, and receive a confirmation without calling the office. Operators need the same booking to appear correctly in schedules, manifests, and settlement records.",
+        "The difficult part is operational accuracy. Seats, vehicles, rooms, or slots must stay consistent when several customers book at once. Staff need a clear view of trips, passengers, and changes. Intellisoft designs the customer journey and the operator workflow as one system.",
+        "We work with travel operators, transport providers, fleet and rental businesses, and mobility services that need a dependable digital booking and operations setup."
+      ],
+      "audiences": [
+        "Travel and tour operators",
+        "Bus, cab, and transport providers",
+        "Fleet, rental, and mobility services",
+        "Hospitality-linked travel businesses"
+      ],
+      "capabilities": [
+        {
+          "title": "Service and booking websites",
+          "text": "Public sites where customers can understand routes, packages, or services and start a booking or enquiry."
+        },
+        {
+          "title": "Booking engines",
+          "text": "Search, selection, availability, and confirmation flows designed around the inventory the business actually sells."
+        },
+        {
+          "title": "Operator portals",
+          "text": "Internal tools for trips, passengers, assignments, and daily operating lists."
+        },
+        {
+          "title": "Availability and schedule control",
+          "text": "Inventory and schedule records that reduce double booking and keep customer-facing availability aligned with operations."
+        },
+        {
+          "title": "Payments and notifications",
+          "text": "Payment and confirmation flows, with messages for booking, change, and cancellation where the business needs them."
+        },
+        {
+          "title": "Reporting",
+          "text": "Operational reports for bookings, utilisation, and settlements that managers can review without reconstructing the day from messages."
+        }
+      ],
+      "focus": [
+        "Booking engines",
+        "Operator portals",
+        "Availability and schedules"
+      ],
+      "challenges": [
+        "Availability must stay accurate when several customers book the same schedule or slot.",
+        "Operators need clear manifests, assignments, and settlement records.",
+        "Customers expect fast search, confirmation, and updates when a trip changes.",
+        "Public booking and internal operations often live in separate tools that do not agree."
+      ],
+      "solutions": [
+        "Booking websites and applications with availability that operations can trust.",
+        "Operator portals for trips, passengers, and reporting.",
+        "Payment and notification flows for confirmations and changes.",
+        "A shared operating record between the customer journey and the back office."
+      ],
+      "approach": [
+        {
+          "title": "Operating model",
+          "text": "We document what is sold, how availability is held, and which staff roles manage bookings and exceptions."
+        },
+        {
+          "title": "Journey and portal design",
+          "text": "Customer booking steps and operator screens are designed together so both sides see the same record."
+        },
+        {
+          "title": "Build and scenario testing",
+          "text": "We build the flows and test concurrent booking, changes, cancellations, and confirmation messages."
+        },
+        {
+          "title": "Launch and operations support",
+          "text": "The release includes handover for operators, then support for fixes, monitoring, and agreed improvements."
+        }
+      ],
+      "outcomes": [
+        "A booking journey customers can complete without repeated calls",
+        "Operator visibility over schedules, passengers, and daily work",
+        "Fewer mismatches between what customers see and what operations can fulfil",
+        "Confirmation and reporting processes that support the working day"
+      ],
+      "services": [
+        "web-application-development",
+        "mobile-app-development",
+        "api-integration",
+        "custom-software-development",
+        "application-maintenance-support"
+      ],
+      "image": "assets/images/content/photo-1431540015161-0bf868a2d407.jpg"
+    },
+    {
+      "id": "news-media",
+      "name": "News & Media",
+      "summary": "Publishing platforms built for speed, editorial workflows, and audience growth.",
+      "lead": "Intellisoft builds news and media platforms with editorial workflows, fast delivery, and search foundations so publishers can publish confidently and readers can reach stories without delay.",
+      "metaDescription": "News and media solutions from Intellisoft — publishing websites, CMS workflows, content delivery, and SEO foundations for publishers in India.",
+      "overview": [
+        "A newsroom is judged by how quickly a story reaches readers and how reliably the site holds up when traffic rises. Editors need a publishing process that does not fight the website. Readers need fast pages, clear sections, and stories that share correctly.",
+        "Publishing also depends on structure: categories, authors, metadata, images, and archives. Without that structure, search visibility suffers and the newsroom spends time repairing pages instead of reporting. Intellisoft builds the public site and the editorial workflow together.",
+        "We work with news publishers, digital magazines, and media groups. Published work includes the Repute Today news platform, the Infacts short-news mobile app, and the Repute Media Group corporate website."
+      ],
+      "audiences": [
+        "Digital news publishers",
+        "Magazines and editorial brands",
+        "Media groups with several properties",
+        "News products that publish on web and mobile"
+      ],
+      "capabilities": [
+        {
+          "title": "News websites",
+          "text": "Public publishing sites with sections, article pages, archives, and a reading experience that holds up on mobile."
+        },
+        {
+          "title": "Editorial CMS workflows",
+          "text": "Authoring, scheduling, and publishing tools that editors can use without depending on developers for every story."
+        },
+        {
+          "title": "Breaking news and alerts",
+          "text": "Homepage priority, scheduled publish, and notification patterns for stories that cannot wait for a routine update."
+        },
+        {
+          "title": "Content delivery and caching",
+          "text": "Caching and delivery practices that keep article pages fast during ordinary traffic and sudden spikes."
+        },
+        {
+          "title": "Search and sharing foundations",
+          "text": "Metadata, sitemaps, and structured article information so stories can be found and shared with the correct title and image."
+        },
+        {
+          "title": "Mobile news products",
+          "text": "Applications and mobile reading experiences for publishers that need a dedicated reader product alongside the website."
+        }
+      ],
+      "focus": [
+        "CMS and editorial workflows",
+        "Content delivery",
+        "Search foundations"
+      ],
+      "challenges": [
+        "Editors need to publish quickly without slowing or breaking the public site.",
+        "Articles must carry correct metadata so they rank and share with the intended headline and image.",
+        "Traffic spikes require caching, resilient hosting, and a homepage that can highlight urgent stories.",
+        "Archives, authors, and categories need a structure readers and search engines can follow."
+      ],
+      "solutions": [
+        "Modern CMS setups with clear editorial workflows.",
+        "Caching and delivery strategies for fast article pages.",
+        "Search metadata, sitemaps, and structured content patterns.",
+        "Web and mobile publishing products shaped around the newsroom's daily process."
+      ],
+      "approach": [
+        {
+          "title": "Newsroom workflow",
+          "text": "We review how stories are written, edited, scheduled, and corrected, and where the current site slows that process."
+        },
+        {
+          "title": "Publishing architecture",
+          "text": "Article structure, sections, media handling, and delivery are planned before the public design is finalised."
+        },
+        {
+          "title": "Build and migration",
+          "text": "We build the platform, move agreed content, and test publishing, caching, and sharing behaviour."
+        },
+        {
+          "title": "Editorial launch support",
+          "text": "The newsroom receives a practical handover, then support for performance, fixes, and publishing improvements."
+        }
+      ],
+      "outcomes": [
+        "A publishing site editors can update without technical delay",
+        "Faster article delivery for readers on mobile and desktop",
+        "Cleaner search and sharing presentation for published stories",
+        "A structure that supports archives, sections, and future news products"
+      ],
+      "services": [
+        "website-development",
+        "web-application-development",
+        "mobile-app-development",
+        "seo",
+        "performance-optimisation"
+      ],
+      "projects": [
+        "repute-today",
+        "infacts",
+        "repute-media-group"
+      ],
+      "image": "assets/images/content/photo-1504711434969-e33886168f5c.jpg"
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise & Technology",
+      "summary": "Custom software, integrations, and digital systems for growing technology-led businesses.",
+      "lead": "Intellisoft partners with growing organisations to design, build, and support custom applications, cloud systems, and integrations that stay maintainable as teams and operations expand.",
+      "metaDescription": "Enterprise technology solutions from Intellisoft — custom applications, cloud integrations, and managed support for growing businesses in India.",
+      "overview": [
+        "Growing organisations often run on a mix of spreadsheets, packaged tools, and older applications that no longer match the way teams work. The cost shows up as duplicate entry, delayed reporting, and systems that only one person knows how to change.",
+        "Enterprise work is less about a single screen and more about a dependable operating system for the business: clear ownership, documented interfaces, access control, and a delivery process stakeholders can follow. Intellisoft builds that foundation and stays accountable after launch.",
+        "We work with technology-led companies, operational businesses, and internal teams that need custom software, integrations, cloud hosting, or managed support."
+      ],
+      "audiences": [
+        "Growing companies replacing manual processes",
+        "Technology businesses building internal or customer products",
+        "Operations teams that need connected systems",
+        "Organisations that need managed support after launch"
+      ],
+      "capabilities": [
+        {
+          "title": "Custom applications",
+          "text": "Business applications designed around the roles, approvals, and records the organisation actually uses."
+        },
+        {
+          "title": "System integrations",
+          "text": "Connections between websites, CRMs, finance tools, and operational systems so information is entered once and reused."
+        },
+        {
+          "title": "Cloud and infrastructure",
+          "text": "Hosting, environments, and deployment practices that keep applications available and easier to maintain."
+        },
+        {
+          "title": "Access and security",
+          "text": "Role-based permissions, review of sensitive flows, and delivery practices that reduce avoidable operational risk."
+        },
+        {
+          "title": "Product and internal roadmaps",
+          "text": "Phased delivery with milestones, documentation, and a backlog the business can prioritise after the first release."
+        },
+        {
+          "title": "Managed support",
+          "text": "Monitoring, fixes, updates, and helpdesk support so the system remains usable after the project team steps back."
+        }
+      ],
+      "focus": [
+        "Custom applications",
+        "Cloud and integrations",
+        "Managed support"
+      ],
+      "challenges": [
+        "Internal tools and customer products must stay maintainable as teams and processes grow.",
+        "Integrations across systems create delivery, data, and security risk when they are informal.",
+        "Stakeholders need visible milestones, decisions, and documentation.",
+        "After launch, the organisation needs support that understands the system rather than a generic ticket queue."
+      ],
+      "solutions": [
+        "Custom software with clear architecture, testing, and documentation.",
+        "Cloud infrastructure and API integrations aligned to operations.",
+        "Access control and delivery practices suited to business-critical systems.",
+        "Managed support and iterative improvements after the first release."
+      ],
+      "approach": [
+        {
+          "title": "Discovery and scope",
+          "text": "We document users, processes, existing systems, and the decisions the first release must support."
+        },
+        {
+          "title": "Architecture and plan",
+          "text": "The application structure, integrations, environments, and milestones are agreed before build work expands."
+        },
+        {
+          "title": "Iterative delivery",
+          "text": "We build in reviewable stages, test the critical paths, and keep stakeholders informed of progress and changes."
+        },
+        {
+          "title": "Handover and support",
+          "text": "Documentation, access, and a support arrangement are put in place so the system can be operated and improved."
+        }
+      ],
+      "outcomes": [
+        "Software that matches the organisation's actual process",
+        "Fewer manual handoffs between disconnected tools",
+        "A delivery record stakeholders can follow",
+        "Support arrangements that keep the system maintainable after launch"
+      ],
+      "services": [
+        "custom-software-development",
+        "api-integration",
+        "cloud-migration",
+        "cybersecurity",
+        "managed-it-infrastructure"
+      ],
+      "image": "assets/images/content/photo-1556761175-5973dc0f32e7.jpg"
+    },
+    {
+      "id": "manufacturing",
+      "name": "Manufacturing",
+      "summary": "Websites, operations software, and digital systems for manufacturers and industrial businesses.",
+      "lead": "Intellisoft helps manufacturing companies present capabilities clearly and run inventory, production, dealer, and customer workflows with software that operations teams can use every day.",
+      "metaDescription": "Manufacturing solutions from Intellisoft — industrial websites, dealer enquiries, and operations software for inventory, production, and dispatch in India.",
+      "overview": [
+        "Industrial buyers look for capability, product range, quality process, plant information, and a serious way to enquire. A thin brochure site does not help a purchase team decide whether to start a conversation.",
+        "Inside the plant and the sales office, stock, jobs, dispatch, and dealer follow-up often live in separate sheets. As order volume grows, those gaps become delays and disputes. Intellisoft connects the public capability story with the operational records the business needs.",
+        "We work with manufacturers, industrial suppliers, and production businesses that need a credible market presence and practical operations software."
+      ],
+      "audiences": [
+        "Manufacturers and industrial suppliers",
+        "Plants selling through dealers or distributors",
+        "B2B businesses with technical product catalogues",
+        "Operations teams managing stock, jobs, and dispatch"
+      ],
+      "capabilities": [
+        {
+          "title": "Capability and product websites",
+          "text": "Industrial sites that present products, plant capability, quality process, and a clear enquiry path for buyers."
+        },
+        {
+          "title": "Dealer and customer portals",
+          "text": "Controlled access for dealers or customers to view relevant products, orders, or documents."
+        },
+        {
+          "title": "Inventory and job visibility",
+          "text": "Software for stock, work orders, and status so production, stores, and sales are not working from different numbers."
+        },
+        {
+          "title": "Enquiry and order follow-up",
+          "text": "Sales workflows that record buyer interest, quotations, and order progress."
+        },
+        {
+          "title": "Dispatch and reporting",
+          "text": "Records and reports for dispatch, pending orders, and management review."
+        },
+        {
+          "title": "Support for industrial teams",
+          "text": "Training notes, maintenance, and improvements as products, dealers, and processes change."
+        }
+      ],
+      "focus": [
+        "Industrial websites",
+        "Production and inventory systems",
+        "Dealer and customer portals"
+      ],
+      "challenges": [
+        "Buyers need clear product, capability, and plant information before they enquire.",
+        "Teams need accurate stock, job, and dispatch visibility across departments.",
+        "Dealer and customer follow-up must stay consistent as order volumes grow.",
+        "Technical catalogues and enquiry records are hard to maintain when they live in separate files."
+      ],
+      "solutions": [
+        "Capability websites with product, plant, and enquiry journeys.",
+        "Operations software for inventory, jobs, dispatch, and reporting.",
+        "Portals and enquiry flows that connect sales, dealers, and customers.",
+        "Content and data structures that industrial teams can keep current."
+      ],
+      "approach": [
+        {
+          "title": "Buyer and plant review",
+          "text": "We review what buyers need to see and how sales, stores, and production currently share information."
+        },
+        {
+          "title": "Site and workflow design",
+          "text": "Public pages and internal records are planned around the enquiry, order, and dispatch path."
+        },
+        {
+          "title": "Build and operational testing",
+          "text": "We build the agreed system and test it with the people who handle stock, jobs, and customer follow-up."
+        },
+        {
+          "title": "Rollout support",
+          "text": "Teams receive handover notes, then maintenance and improvements as the operation settles in."
+        }
+      ],
+      "outcomes": [
+        "A capability presence that supports serious buyer enquiries",
+        "Shared visibility of stock, jobs, and dispatch",
+        "Cleaner dealer and customer follow-up",
+        "Reports managers can use without rebuilding them from separate sheets"
+      ],
+      "services": [
+        "website-development",
+        "custom-software-development",
+        "crm-erp-development",
+        "web-application-development",
+        "application-maintenance-support"
+      ],
+      "image": "assets/images/content/photo-1513828583688-c52646db42da.jpg"
+    },
+    {
+      "id": "logistics",
+      "name": "Logistics & Supply Chain",
+      "summary": "Tracking, booking, and operations platforms for logistics, warehousing, and distribution teams.",
+      "lead": "Intellisoft builds websites and operations tools for logistics and distribution businesses that need clear service information, shipment visibility, and dependable updates for customers and branches.",
+      "metaDescription": "Logistics solutions from Intellisoft — service websites, shipment tracking, and warehouse operations tools for logistics and distribution businesses in India.",
+      "overview": [
+        "Customers choosing a logistics partner want to know coverage, service type, how to request a quote, and how they will see shipment status. If those answers are missing, the conversation starts late and support teams repeat the same information.",
+        "Inside the operation, warehouse, dispatch, and customer service need one view of orders and stock movement. Branches and partners need the same status the customer is being given. Intellisoft designs the public service presence and the operating tools around that shared record.",
+        "We work with logistics providers, warehouses, distributors, and supply-chain teams that need clearer customer communication and better operational visibility."
+      ],
+      "audiences": [
+        "Freight, courier, and logistics providers",
+        "Warehousing and fulfilment operations",
+        "Distributors and supply-chain teams",
+        "Businesses serving several branches or partners"
+      ],
+      "capabilities": [
+        {
+          "title": "Logistics service websites",
+          "text": "Sites that explain coverage, services, industries served, and how a customer requests a quote or pickup."
+        },
+        {
+          "title": "Quote and enquiry journeys",
+          "text": "Structured requests that capture origin, destination, cargo, and contact details for the operations team."
+        },
+        {
+          "title": "Shipment and order tracking",
+          "text": "Status views for customers and staff, so updates do not depend only on phone calls."
+        },
+        {
+          "title": "Warehouse operations tools",
+          "text": "Records for inbound, storage, picking, and dispatch that warehouse teams can follow during the day."
+        },
+        {
+          "title": "Branch and partner visibility",
+          "text": "Shared status and documents for branches or partners who need the same operating picture."
+        },
+        {
+          "title": "Operations reporting",
+          "text": "Reports for volumes, pending shipments, and exceptions that managers can review without manual compilation."
+        }
+      ],
+      "focus": [
+        "Logistics websites",
+        "Shipment and order tracking",
+        "Warehouse operations"
+      ],
+      "challenges": [
+        "Customers expect clear coverage, quote requests, and shipment status.",
+        "Warehouse and dispatch teams need one view of stock, orders, and exceptions.",
+        "Branches and partners need the same information customer service is giving.",
+        "Status updates become unreliable when they are passed only through calls and messages."
+      ],
+      "solutions": [
+        "Service websites with coverage, enquiry, and quote journeys.",
+        "Tracking and status updates for customers and operations teams.",
+        "Operations dashboards for orders, stock movement, and reporting.",
+        "A shared record that branches and customer service can both use."
+      ],
+      "approach": [
+        {
+          "title": "Service and flow review",
+          "text": "We document services, coverage, and the path a shipment takes from request to delivery update."
+        },
+        {
+          "title": "Customer and operations design",
+          "text": "Public pages, quote requests, and status screens are planned around the questions customers and staff ask."
+        },
+        {
+          "title": "Build and exception testing",
+          "text": "We build the agreed flows and test delays, partial updates, and handoffs between warehouse and dispatch."
+        },
+        {
+          "title": "Operations handover",
+          "text": "Teams receive a practical handover, then support for fixes, reporting, and process improvements."
+        }
+      ],
+      "outcomes": [
+        "A service presence that answers coverage and quote questions early",
+        "Shipment visibility for customers and customer-service teams",
+        "Clearer warehouse and dispatch coordination",
+        "Reporting that supports daily operational review"
+      ],
+      "services": [
+        "website-development",
+        "web-application-development",
+        "custom-software-development",
+        "data-analytics-bi",
+        "application-maintenance-support"
+      ],
+      "image": "assets/images/content/photo-1586528116311-ad8dd3c8310d.jpg"
+    },
+    {
+      "id": "agriculture",
+      "name": "Agriculture & Agribusiness",
+      "summary": "Digital presence and business tools for farms, agri input suppliers, feed businesses, and aquaculture operators.",
+      "lead": "Intellisoft supports agriculture and agribusiness teams with websites and software that present products clearly and keep dealer, distributor, and customer enquiries organised through seasonal demand.",
+      "metaDescription": "Agriculture and agribusiness solutions from Intellisoft — product websites, dealer enquiries, and order workflows for farms, feed businesses, and aquaculture suppliers in India.",
+      "overview": [
+        "Agri buyers, dealers, and distributors need accurate product information, usage context, pack sizes, and a reliable way to ask about availability. Seasonal demand makes that information more important, because a delayed answer becomes a lost order.",
+        "Sales teams often manage dealer relationships through calls and messages. Stock, orders, and follow-up then become difficult to see in one place. Intellisoft builds product presentation and enquiry workflows that sales and operations can both use.",
+        "We work with farms, agri-input suppliers, feed and fodder businesses, and aquaculture operators. Published work includes the Ethican Biologicals website for animal health, aquaculture feed, and related product distribution."
+      ],
+      "audiences": [
+        "Agri-input and seed businesses",
+        "Feed, fodder, and aquaculture suppliers",
+        "Farms and producer organisations",
+        "Dealers and distributors serving rural and regional markets"
+      ],
+      "capabilities": [
+        {
+          "title": "Product and company websites",
+          "text": "Sites that present product ranges, usage information, company background, and a clear path for dealer or buyer enquiries."
+        },
+        {
+          "title": "Dealer and distributor journeys",
+          "text": "Enquiry and contact paths that sales teams can assign and follow up, instead of leaving requests in personal messages."
+        },
+        {
+          "title": "Catalogue structures",
+          "text": "Organised product pages for seeds, inputs, feed, supplements, fodder, and related supplies."
+        },
+        {
+          "title": "Order and stock workflows",
+          "text": "Practical software for orders, stock visibility, and customer communication during seasonal peaks."
+        },
+        {
+          "title": "Regional discovery",
+          "text": "Page structure and search foundations that help dealers and buyers find products and contact details."
+        },
+        {
+          "title": "Seasonal content support",
+          "text": "Updates for availability, new products, and campaign information when demand changes quickly."
+        }
+      ],
+      "focus": [
+        "Agri product websites",
+        "Dealer and distributor enquiries",
+        "Order and stock workflows"
+      ],
+      "challenges": [
+        "Buyers and dealers need clear product, usage, and availability information.",
+        "Dealer and distributor enquiries need a simple path and a reliable follow-up.",
+        "Seasonal demand makes stock, orders, and communication harder to manage.",
+        "Product ranges are difficult to present when catalogues live only in printed sheets or chat messages."
+      ],
+      "solutions": [
+        "Product websites for seeds, inputs, feed, fodder, and related supplies.",
+        "Enquiry and dealer flows that sales teams can track.",
+        "Practical software for orders, stock, and customer communication.",
+        "Catalogue structures that can be updated as products and seasons change."
+      ],
+      "approach": [
+        {
+          "title": "Product and channel review",
+          "text": "We review the product range, the dealer or buyer journey, and how enquiries are handled today."
+        },
+        {
+          "title": "Catalogue and enquiry design",
+          "text": "Product pages and contact paths are planned so a dealer can find the right item and send a usable request."
+        },
+        {
+          "title": "Build and content",
+          "text": "We build the site or workflow, load the agreed catalogue, and test enquiry handling with the sales team."
+        },
+        {
+          "title": "Seasonal support",
+          "text": "After launch we support catalogue updates, enquiry process fixes, and maintenance through peak periods."
+        }
+      ],
+      "outcomes": [
+        "A product presence dealers and buyers can review before they call",
+        "Enquiry records that sales teams can follow up",
+        "Clearer order and stock communication during seasonal demand",
+        "A catalogue the business can update without rebuilding the site"
+      ],
+      "services": [
+        "website-development",
+        "custom-software-development",
+        "seo",
+        "crm-erp-development",
+        "application-maintenance-support"
+      ],
+      "projects": [
+        "ethican-biologicals"
+      ],
+      "image": "assets/images/content/photo-1500382017468-9049fed747ef.jpg"
+    },
+    {
+      "id": "pharmaceuticals",
+      "name": "Pharmaceuticals & Life Sciences",
+      "summary": "Websites and controlled business workflows for pharmaceutical, life sciences, and healthcare supply companies.",
+      "lead": "Intellisoft builds websites and business software for pharmaceutical and life sciences organisations that need a credible product presence and well-organised enquiry, documentation, and operations workflows.",
+      "metaDescription": "Pharmaceutical and life sciences solutions from Intellisoft — product websites, enquiry workflows, and operations software for life sciences businesses in India.",
+      "overview": [
+        "Partners, distributors, and institutional buyers review a life sciences company before they enquire. They look for product range, company credibility, documentation, and a professional contact path. An incomplete website slows that review.",
+        "Inside the business, enquiries, samples, stock, batch information, and dispatch need careful handling. Informal records make follow-up and traceability harder. Intellisoft designs public product presentation and internal workflows with that control in mind.",
+        "We work with pharmaceutical companies, life sciences suppliers, and healthcare distribution businesses. The public site presents the company, its product range, and a professional path for partner and buyer enquiries."
+      ],
+      "audiences": [
+        "Pharmaceutical and formulation companies",
+        "Life sciences and laboratory suppliers",
+        "Healthcare product distributors",
+        "Businesses managing partner, sample, and stock workflows"
+      ],
+      "capabilities": [
+        {
+          "title": "Product and company websites",
+          "text": "Professional sites that present the company, product range, and partner contact paths with care and clarity."
+        },
+        {
+          "title": "Product information structures",
+          "text": "Catalogue pages for products, categories, and supporting documents the business is ready to publish."
+        },
+        {
+          "title": "Enquiry and sample workflows",
+          "text": "Structured requests for product information, samples, and partner discussions, with a record sales teams can follow."
+        },
+        {
+          "title": "Documentation access",
+          "text": "Controlled pages or portals for documents that partners are permitted to view."
+        },
+        {
+          "title": "Stock and distribution support",
+          "text": "Operations software for stock visibility, orders, dispatch, and reporting."
+        },
+        {
+          "title": "Access and maintenance",
+          "text": "Role-based access and ongoing updates so published information and internal records stay controlled."
+        }
+      ],
+      "focus": [
+        "Product and company websites",
+        "Enquiry and documentation workflows",
+        "Stock and distribution support"
+      ],
+      "challenges": [
+        "Partners and buyers need accurate product and company information before they enquire.",
+        "Enquiries, samples, and follow-up must stay organised and traceable.",
+        "Stock, batch, and dispatch information needs careful handling.",
+        "Published documents and product details must be controlled, current, and limited to what the business intends to share."
+      ],
+      "solutions": [
+        "Professional websites for products, capabilities, and partner contact.",
+        "Structured enquiry and follow-up workflows for sales teams.",
+        "Operations software for stock visibility, orders, and reporting.",
+        "Access-controlled content and document journeys for partners."
+      ],
+      "approach": [
+        {
+          "title": "Information review",
+          "text": "We confirm which product, company, and document information may be published and who needs access internally."
+        },
+        {
+          "title": "Catalogue and workflow design",
+          "text": "Public pages and enquiry records are planned so partners can review the offer and the team can follow up."
+        },
+        {
+          "title": "Build and control checks",
+          "text": "We build the agreed system and review access, forms, and published content before launch."
+        },
+        {
+          "title": "Controlled support",
+          "text": "After launch we support content updates, fixes, and maintenance with the same care for published information."
+        }
+      ],
+      "outcomes": [
+        "A credible product and company presence for partners and buyers",
+        "Enquiry and sample requests that sales teams can trace",
+        "Better visibility of stock, orders, and dispatch",
+        "Published information that stays controlled and current"
+      ],
+      "services": [
+        "website-development",
+        "custom-software-development",
+        "cybersecurity",
+        "crm-erp-development",
+        "application-maintenance-support"
+      ],
+      "image": "assets/images/content/photo-1579154204601-01588f351e67.jpg"
+    },
+    {
+      "id": "finance",
+      "name": "Finance & Professional Services",
+      "summary": "Secure websites and client systems for finance, accounting, consulting, and professional service firms.",
+      "lead": "Intellisoft helps professional service firms present their expertise clearly and manage client enquiries, consultations, and documents with digital systems that respect confidentiality.",
+      "metaDescription": "Finance and professional services solutions from Intellisoft — firm websites, client enquiry systems, and secure workflows for professional practices in India.",
+      "overview": [
+        "Clients choose a professional firm quickly. They look for services, people, clarity of offer, and a discreet way to start a conversation. A generic or incomplete website makes a careful practice look less prepared than it is.",
+        "After the first enquiry, the work depends on organised intake, consultation scheduling, document exchange, and follow-up. Sensitive information should not travel only through personal inboxes. Intellisoft designs the public presence and the client workflow with that standard in mind.",
+        "We work with accounting and finance practices, consulting firms, legal and advisory practices, and other professional service businesses. The public site presents the practice, its services, and a confidential path to consultation."
+      ],
+      "audiences": [
+        "Accounting, tax, and finance practices",
+        "Consulting and advisory firms",
+        "Legal and professional practices",
+        "Firms that need confidential client intake"
+      ],
+      "capabilities": [
+        {
+          "title": "Firm websites",
+          "text": "Sites that present services, people, approach, and a clear consultation path without overstating credentials."
+        },
+        {
+          "title": "Service and insight pages",
+          "text": "Structured pages for practice areas, articles, and guidance that help prospective clients understand the firm."
+        },
+        {
+          "title": "Confidential enquiry journeys",
+          "text": "Consultation and intake forms that collect only the information needed to start a responsible conversation."
+        },
+        {
+          "title": "Client onboarding workflows",
+          "text": "Internal processes for new-client details, tasks, and follow-up after the first consultation."
+        },
+        {
+          "title": "Document workflows",
+          "text": "Access-controlled exchange and tracking for documents the firm and client need to share."
+        },
+        {
+          "title": "Ongoing firm support",
+          "text": "Content updates, security-minded maintenance, and improvements as services and teams change."
+        }
+      ],
+      "focus": [
+        "Firm websites",
+        "Client enquiry and onboarding",
+        "Secure document workflows"
+      ],
+      "challenges": [
+        "Clients judge credibility quickly from the website and the first response.",
+        "Enquiries and consultations need a clear and confidential path.",
+        "Teams need organised follow-up without exposing sensitive information.",
+        "Practice pages and insight content must stay accurate as services and people change."
+      ],
+      "solutions": [
+        "Credible firm websites with service pages and consultation actions.",
+        "Secure enquiry forms and client intake journeys.",
+        "Access-controlled workflows for documents, tasks, and follow-up.",
+        "Content structures the firm can maintain without weakening confidentiality."
+      ],
+      "approach": [
+        {
+          "title": "Practice and confidentiality review",
+          "text": "We review services, audiences, and what information may be collected or published."
+        },
+        {
+          "title": "Site and intake design",
+          "text": "Public pages and enquiry steps are planned so a prospective client can understand the firm and start discreetly."
+        },
+        {
+          "title": "Build and access review",
+          "text": "We build the site or workflow and review forms, permissions, and published content before launch."
+        },
+        {
+          "title": "Practice support",
+          "text": "After launch we support updates, maintenance, and agreed improvements to intake and content."
+        }
+      ],
+      "outcomes": [
+        "A firm presence that supports a serious first impression",
+        "Consultation requests that the practice can handle discreetly",
+        "Clearer client intake and follow-up",
+        "Document and task workflows with controlled access"
+      ],
+      "services": [
+        "website-development",
+        "cybersecurity",
+        "custom-software-development",
+        "seo",
+        "application-maintenance-support"
+      ],
+      "image": "assets/images/content/photo-1454165804606-c3d57bc86b40.jpg"
+    },
+    {
+      "id": "construction",
+      "name": "Construction & Infrastructure",
+      "summary": "Project websites and operations tools for contractors, builders, and infrastructure businesses.",
+      "lead": "Intellisoft builds websites and project tools for construction and infrastructure companies that need to showcase completed work and keep enquiries, tenders, sites, and updates organised.",
+      "metaDescription": "Construction and infrastructure solutions from Intellisoft — project websites, enquiry systems, and site reporting tools for builders and contractors in India.",
+      "overview": [
+        "Clients and consultants judge a construction business by completed work, capability, safety practice, and the clarity of the first response. A website that only lists a phone number does not help a serious enquiry move forward.",
+        "Business development teams also need to track enquiries and tenders. Site teams need a practical way to report progress, materials, and issues. When those records stay in separate messages, follow-up and internal updates slow down.",
+        "We work with builders, contractors, infrastructure companies, and project businesses that want a stronger project presence and more organised commercial and site communication."
+      ],
+      "audiences": [
+        "Builders and real-estate construction firms",
+        "Civil and infrastructure contractors",
+        "Specialist contractors and project companies",
+        "Business development and site teams"
+      ],
+      "capabilities": [
+        {
+          "title": "Company and project websites",
+          "text": "Sites that present capability, completed projects, sectors served, and a clear enquiry path."
+        },
+        {
+          "title": "Project galleries and case pages",
+          "text": "Structured project pages with photographs, scope, and context that clients can review before a meeting."
+        },
+        {
+          "title": "Enquiry and tender follow-up",
+          "text": "Records for incoming enquiries and tender activity so business development teams can respond on time."
+        },
+        {
+          "title": "Site progress reporting",
+          "text": "Practical tools for site updates, photographs, and internal status that managers can review without chasing messages."
+        },
+        {
+          "title": "Capability presentation",
+          "text": "Pages for services, equipment, safety practice, and sectors, written for clients and consultants."
+        },
+        {
+          "title": "Project content support",
+          "text": "Updates as projects complete and new work needs to be added to the public portfolio."
+        }
+      ],
+      "focus": [
+        "Project and company websites",
+        "Enquiry and tender follow-up",
+        "Site and project reporting"
+      ],
+      "challenges": [
+        "Clients want to see completed projects, capabilities, and working standards before they enquire.",
+        "Enquiries and tenders need timely and organised follow-up.",
+        "Site progress, materials, and updates are hard to track across teams and locations.",
+        "Project photographs and capability information often remain scattered and unused."
+      ],
+      "solutions": [
+        "Project websites with galleries, capabilities, and enquiry paths.",
+        "Lead and tender workflows for business development teams.",
+        "Practical reporting tools for site progress and internal updates.",
+        "A portfolio structure that can grow as projects are completed."
+      ],
+      "approach": [
+        {
+          "title": "Capability and project review",
+          "text": "We review completed work, target clients, and how enquiries and site updates are handled today."
+        },
+        {
+          "title": "Portfolio and workflow design",
+          "text": "Project pages, enquiry paths, and reporting screens are planned around the information clients and managers need."
+        },
+        {
+          "title": "Build and content",
+          "text": "We build the site or tool, organise the agreed project content, and test enquiry and reporting flows."
+        },
+        {
+          "title": "Project-cycle support",
+          "text": "After launch we support new project uploads, fixes, and maintenance as the portfolio grows."
+        }
+      ],
+      "outcomes": [
+        "A project presence that supports serious client conversations",
+        "Enquiry and tender follow-up the commercial team can track",
+        "Clearer site progress reporting for managers",
+        "A portfolio that can be updated as work is completed"
+      ],
+      "services": [
+        "website-development",
+        "custom-software-development",
+        "seo",
+        "ui-ux-design",
+        "application-maintenance-support"
+      ],
+      "image": "assets/images/content/photo-1541888946425-d81bb19240f5.jpg"
+    },
+    {
+      "id": "interior-design",
+      "name": "Interior Design & Architecture",
+      "summary": "Portfolio websites and enquiry journeys for interior design studios and architecture practices.",
+      "lead": "Intellisoft designs websites for interior design and architecture studios that need a refined portfolio, clear service presentation, and a simple path for project consultations.",
+      "metaDescription": "Interior design and architecture solutions from Intellisoft — studio websites, project portfolios, and consultation journeys for design practices in India.",
+      "overview": [
+        "A design studio is judged visually before a conversation begins. Prospective clients look at finished spaces, the range of work, the process, and whether the studio feels considered. The website has to meet that standard on a phone as well as a desktop.",
+        "Portfolios also need context. Photographs alone do not explain the brief, the space, or the services involved. Consultation requests should be easy to send and easy for the studio to follow up, without interrupting the visual experience.",
+        "We work with interior design studios, architecture practices, and turnkey design businesses. Published work includes the Teak & Terrazzo studio website."
+      ],
+      "audiences": [
+        "Interior design studios",
+        "Architecture practices",
+        "Turnkey design and execution firms",
+        "Studios presenting residential and commercial work"
+      ],
+      "capabilities": [
+        {
+          "title": "Studio portfolio websites",
+          "text": "Image-led sites that present selected projects, services, and the studio with the same care as the finished work."
+        },
+        {
+          "title": "Project storytelling",
+          "text": "Project pages with photographs, context, and scope so visitors understand the work, not only the gallery."
+        },
+        {
+          "title": "Service and process pages",
+          "text": "Clear pages for consultancy, space planning, interiors, and the path from first meeting to handover."
+        },
+        {
+          "title": "Consultation journeys",
+          "text": "Enquiry and WhatsApp paths that make it easy to start a project discussion from mobile."
+        },
+        {
+          "title": "Performance for image-heavy sites",
+          "text": "Image handling and page structure that keep portfolios fast enough for prospective clients to browse."
+        },
+        {
+          "title": "Portfolio updates",
+          "text": "A content structure the studio can extend as new projects are photographed and ready to publish."
+        }
+      ],
+      "focus": [
+        "Studio portfolio websites",
+        "Project storytelling",
+        "Consultation enquiries"
+      ],
+      "challenges": [
+        "The website must feel as considered as the studio's finished spaces.",
+        "Projects need strong imagery, context, and a clean mobile presentation.",
+        "Large photographs must not make the site slow to browse.",
+        "Consultation requests should be easy to send and follow up."
+      ],
+      "solutions": [
+        "Portfolio websites with project pages and studio storytelling.",
+        "Image-led layouts that stay fast and clear on mobile.",
+        "Consultation forms and enquiry paths for new project discussions.",
+        "A portfolio structure the studio can update as new work is completed."
+      ],
+      "approach": [
+        {
+          "title": "Studio and audience review",
+          "text": "We review the work the studio wants to show, the clients it wants to attract, and how consultations currently begin."
+        },
+        {
+          "title": "Portfolio design",
+          "text": "Project structure, imagery, and consultation actions are designed so the work remains the focus."
+        },
+        {
+          "title": "Build and image preparation",
+          "text": "We build the site, prepare the agreed project content, and test browsing and enquiry on mobile."
+        },
+        {
+          "title": "Portfolio support",
+          "text": "After launch we support new project pages, performance, and maintenance."
+        }
+      ],
+      "outcomes": [
+        "A portfolio that presents the studio with the care clients expect",
+        "Project pages that give photographs the context they need",
+        "A simple consultation path from mobile and desktop",
+        "A site the studio can extend as new work is ready"
+      ],
+      "services": [
+        "website-development",
+        "ui-ux-design",
+        "seo",
+        "branding-logo-design",
+        "application-maintenance-support"
+      ],
+      "projects": [
+        "teak-and-terrazzo"
+      ],
+      "image": "assets/images/content/photo-1618221195710-dd6b41faaea6.jpg"
+    },
+    {
+      "id": "pet-care",
+      "name": "Pet Care & Veterinary",
+      "summary": "Websites and booking journeys for pet care businesses, clinics, and veterinary service providers.",
+      "lead": "Intellisoft builds websites for pet care and veterinary businesses that need to present services clearly and make appointments, enquiries, and follow-up easy for pet owners.",
+      "metaDescription": "Pet care and veterinary solutions from Intellisoft — clinic and service websites, appointment enquiries, and customer journeys for pet businesses in India.",
+      "overview": [
+        "Pet owners look for trusted services, location, timings, and a quick way to call, message, or request an appointment. They usually do this on a phone, often when they need help soon. A thin or outdated site makes a caring business harder to choose.",
+        "Clinics, grooming studios, boarding facilities, and pet stores each need a slightly different journey. Some need appointment requests. Others need service and product pages with a clear visit or enquiry path. Intellisoft shapes the site around that operating model.",
+        "We work with veterinary clinics, pet care providers, grooming and boarding businesses, and pet retail brands. Published work includes the Sai Pet Palace website."
+      ],
+      "audiences": [
+        "Veterinary clinics and pet hospitals",
+        "Grooming, boarding, and pet care providers",
+        "Pet stores and product businesses",
+        "Local pet brands serving nearby communities"
+      ],
+      "capabilities": [
+        {
+          "title": "Clinic and service websites",
+          "text": "Sites that present services, facilities, location, timings, and the reasons pet owners can contact the business with confidence."
+        },
+        {
+          "title": "Appointment and enquiry journeys",
+          "text": "Call, message, and appointment actions that are easy to use on mobile and easy for the team to confirm."
+        },
+        {
+          "title": "Service and product pages",
+          "text": "Clear pages for consultations, grooming, boarding, products, and care information."
+        },
+        {
+          "title": "Local discovery",
+          "text": "Page structure and search foundations that help nearby pet owners find the business and its contact details."
+        },
+        {
+          "title": "Trust and care content",
+          "text": "About, facility, and service information that answers the questions owners ask before they visit."
+        },
+        {
+          "title": "Ongoing updates",
+          "text": "Maintenance for services, timings, offers, and content as the business changes."
+        }
+      ],
+      "focus": [
+        "Clinic and service websites",
+        "Appointments and enquiries",
+        "Service and product presentation"
+      ],
+      "challenges": [
+        "Pet owners look for trusted services, location, and easy contact on mobile.",
+        "Appointments and service enquiries need a simple booking path.",
+        "Clinics and stores need clear pages for services, products, and care information.",
+        "Local discovery depends on accurate contact details and a site that loads quickly."
+      ],
+      "solutions": [
+        "Service websites with clear offerings, location, and contact details.",
+        "Appointment and enquiry actions that work well on mobile.",
+        "Content structures for services, products, and customer updates.",
+        "Local search foundations that support nearby discovery."
+      ],
+      "approach": [
+        {
+          "title": "Service and customer review",
+          "text": "We review the services offered, the questions pet owners ask, and how appointments or visits are currently arranged."
+        },
+        {
+          "title": "Site and contact design",
+          "text": "Service pages and contact actions are planned so an owner can understand the offer and reach the business quickly."
+        },
+        {
+          "title": "Build and local checks",
+          "text": "We build the site, load the agreed content, and test contact, appointment, and mobile journeys."
+        },
+        {
+          "title": "Local business support",
+          "text": "After launch we support content updates, local information changes, and maintenance."
+        }
+      ],
+      "outcomes": [
+        "A service presence pet owners can trust before they visit",
+        "Easier appointment and enquiry paths on mobile",
+        "Clear pages for services, products, and care information",
+        "Contact details and local information that stay accurate"
+      ],
+      "services": [
+        "website-development",
+        "seo",
+        "digital-marketing",
+        "ui-ux-design",
+        "application-maintenance-support"
+      ],
+      "projects": [
+        "sai-pet-palace"
+      ],
+      "image": "assets/images/content/photo-1516734212186-a967f81ad0d7.jpg"
+    }
+  ]
+}

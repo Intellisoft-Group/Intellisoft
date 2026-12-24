@@ -1,0 +1,235 @@
+{
+  "projects": [
+    {
+      "id": "repute-media-group",
+      "brand": "Repute Media Group",
+      "title": "Corporate Media Group Website",
+      "industry": "Media Group",
+      "website": "https://www.reputemediagroup.com/",
+      "summary": "Intellisoft designed and developed the Repute Media Group corporate website — presenting media brands, services, and group capabilities with a clear path for partnership and business inquiries.",
+      "outcome": "A clear group website that presents brands and services and brings in new enquiries.",
+      "tags": [
+        "Brand Website",
+        "Corporate Site",
+        "SEO"
+      ],
+      "image": "assets/images/projects/repute-media-group.jpg",
+      "featured": true,
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Schema.org SEO",
+        "Open Graph",
+        "Cloudflare CDN"
+      ],
+      "architecture": "A content-led corporate marketing site with clear sections for group overview, brands, services, and contact. Built with semantic HTML, Schema.org and Open Graph metadata, and Cloudflare CDN for performance and search-friendly delivery.",
+      "features": [
+        "Group brand storytelling and capability overview",
+        "Services and media offering presentation",
+        "Clear inquiry and contact CTAs",
+        "Mobile-first responsive layout",
+        "Foundational on-page SEO"
+      ],
+      "deliverables": [
+        "Corporate marketing website",
+        "Responsive UI",
+        "Services and brand sections",
+        "Contact and lead CTAs"
+      ]
+    },
+    {
+      "id": "repute-today",
+      "tags": [
+        "Brand Website",
+        "CMS",
+        "CDN"
+      ],
+      "brand": "Repute Today",
+      "image": "assets/images/projects/repute-today.jpg",
+      "stack": [
+        "Next.js",
+        "Strapi",
+        "PostgreSQL",
+        "Redis",
+        "Cloudflare",
+        "AWS S3"
+      ],
+      "title": "News Publishing & CMS Platform",
+      "outcome": "Faster news pages and an easier publishing process for editors every day.",
+      "summary": "Intellisoft built and scaled the Repute Today news platform — a high-traffic publishing site with CMS workflows, CDN caching, and breaking-news delivery for editors and readers.",
+      "website": "https://www.reputetoday.com/",
+      "featured": true,
+      "features": [
+        "Public news website with category, tag, and author archives",
+        "Rich-text editor with embed support (Twitter, YouTube)",
+        "Breaking news banner with scheduled publish",
+        "SEO metadata and Open Graph auto-generation",
+        "Image auto-resize and WebP conversion on upload"
+      ],
+      "industry": "News Media",
+      "architecture": "Strapi headless CMS serves content via REST APIs. Next.js generates static and ISR pages for articles. Cloudflare caches HTML at the edge. Redis caches API responses for category listing pages. AWS S3 stores optimized WebP images.",
+      "deliverables": [
+        "Public news site",
+        "Editor CMS",
+        "CDN configuration",
+        "Migration tooling"
+      ]
+    },
+    {
+      "id": "teak-and-terrazzo",
+      "tags": [
+        "Brand Website",
+        "Interior Design",
+        "SEO"
+      ],
+      "brand": "Teak & Terrazzo",
+      "image": "assets/images/projects/teak-and-terrazzo.jpg",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "WhatsApp Click-to-Chat",
+        "Technical SEO",
+        "Cloudflare CDN"
+      ],
+      "title": "Interior Design Studio Website",
+      "outcome": "A polished mobile-friendly site that showcases projects and makes it easy to book a consultation.",
+      "summary": "Intellisoft designed and built the marketing website for Teak & Terrazzo — a boutique interior design and turnkey execution studio in Hyderabad — covering services, selected projects, process, and clear inquiry paths.",
+      "website": "https://www.teakandterrazzo.com/",
+      "featured": true,
+      "features": [
+        "Hero-led brand storytelling for a boutique Hyderabad studio",
+        "Service pages covering consultancy, space planning, residential and commercial interiors",
+        "Selected project highlights with residential case imagery",
+        "Clear process narrative from consultation to handover",
+        "Contact, WhatsApp, and location details for lead conversion",
+        "Mobile-first layout and foundational on-page SEO"
+      ],
+      "industry": "Interior Design",
+      "architecture": "A fast, content-led marketing site with clear information architecture for services, project showcase, process, and contact. Includes WhatsApp click-to-chat CTAs, technical SEO foundations, and Cloudflare CDN for performance for a local Hyderabad interior design audience.",
+      "deliverables": [
+        "Marketing website",
+        "Responsive UI",
+        "Services and projects sections",
+        "Contact and lead CTAs"
+      ]
+    },
+    {
+      "id": "sai-pet-palace",
+      "tags": [
+        "Brand Website",
+        "Local Business",
+        "SEO"
+      ],
+      "brand": "Sai Pet Palace",
+      "image": "assets/images/projects/sai-pet-palace.jpg",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Local SEO",
+        "Google Business Profile",
+        "Cloudflare CDN"
+      ],
+      "title": "Pet Care Business Website",
+      "outcome": "A clean, conversion-focused site that showcases services and drives inquiries from pet owners.",
+      "summary": "Intellisoft built the Sai Pet Palace marketing website — presenting pet care services, facilities, and contact options so local pet owners can discover and reach the business with confidence.",
+      "website": "https://saipetpalace.com/",
+      "featured": true,
+      "features": [
+        "Service highlights for pet care offerings",
+        "Business introduction and trust-building content",
+        "Contact and inquiry paths for pet owners",
+        "Mobile-first responsive layout",
+        "Foundational on-page SEO for local discovery"
+      ],
+      "industry": "Pet Care",
+      "architecture": "A service-led local business website with clear information architecture for offerings, about, and contact. Optimized for mobile discovery, local SEO, Google Business Profile alignment, and Cloudflare CDN delivery.",
+      "deliverables": [
+        "Marketing website",
+        "Responsive UI",
+        "Services sections",
+        "Contact and lead CTAs"
+      ]
+    },
+    {
+      "id": "ethican-biologicals",
+      "tags": [
+        "Brand Website",
+        "B2B",
+        "Animal Health"
+      ],
+      "brand": "Ethican Biologicals",
+      "image": "assets/images/content/photo-1576091160399-112ba8d25d1d.jpg",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "B2B SEO",
+        "Schema.org",
+        "Secure contact forms"
+      ],
+      "title": "Animal Health and Aquaculture Website",
+      "outcome": "A clear B2B website that presents Ethican Biologicals’ animal health, aquaculture, and veterinary product range and gives partners and buyers a direct inquiry path.",
+      "summary": "Intellisoft delivered the Ethican Biologicals website for a company that trades and distributes animal and aquaculture feed supplements, feeds, and veterinary and pharmaceutical products. The site presents animal feed supplements, aqua and fish feed and supplements, fodder, and pharmaceutical medicines, including anthelmintics, along with related treatment and healthcare services.",
+      "website": "https://ethicanbiologicals.com/",
+      "featured": true,
+      "features": [
+        "Trade and distribution of animal and aquaculture feed supplements, feeds, and veterinary and pharmaceutical products",
+        "Animal feed supplements, aqua and fish feed and supplements, and fodder",
+        "Pharmaceutical medicines, including anthelmintics",
+        "Related treatment and healthcare services",
+        "Clear contact and inquiry CTAs for partners and buyers",
+        "Mobile-first responsive layout",
+        "Foundational on-page SEO"
+      ],
+      "industry": "Animal Health & Aquaculture",
+      "architecture": "A corporate marketing site structured around company overview, product offerings, and contact. Built with Schema.org markup, B2B SEO foundations, and secure contact forms so partners and buyers can review animal feed supplements, aqua and fish feed, fodder, and veterinary and pharmaceutical products.",
+      "deliverables": [
+        "Corporate marketing website",
+        "Responsive UI",
+        "Offerings and about sections",
+        "Contact and lead CTAs"
+      ]
+    },
+    {
+      "id": "infacts",
+      "tags": [
+        "Mobile App",
+        "News Media",
+        "CMS"
+      ],
+      "brand": "Infacts",
+      "image": "assets/images/projects/mobile.jpg",
+      "stack": [
+        "Flutter",
+        "Node.js",
+        "PostgreSQL",
+        "Redis",
+        "Firebase Cloud Messaging",
+        "AWS S3"
+      ],
+      "title": "Short News Mobile App",
+      "outcome": "A responsive mobile reading experience that lets readers stay updated in seconds while giving editors a streamlined publishing workflow.",
+      "summary": "Intellisoft designed and developed Infacts — a fast, bite-sized short news mobile app delivering crisp, verified stories with category feeds, real-time breaking alerts, and an editorial CMS.",
+      "website": "",
+      "featured": true,
+      "features": [
+        "Swipeable short-form news cards with crisp summaries",
+        "Category-based feeds and bookmarking for readers",
+        "Real-time breaking news push notifications",
+        "Editorial CMS for drafting, scheduling, and publishing stories",
+        "Fast image loading and offline-friendly reading cache"
+      ],
+      "industry": "News Media",
+      "architecture": "A cross-platform Flutter mobile app backed by Node.js REST APIs, PostgreSQL for structured stories and categories, Redis for low-latency feed caching, Firebase Cloud Messaging for breaking-news push alerts, and AWS S3 for optimized media delivery.",
+      "deliverables": [
+        "Cross-platform mobile app (Android & iOS)",
+        "Editorial CMS & publishing workflow",
+        "Backend API & push notification service",
+        "Cloud media storage and caching"
+      ]
+    }
+  ]
+}

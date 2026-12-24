@@ -1,0 +1,61 @@
+{
+  "title": "DPDP Act 2023: What Businesses Must Do to Protect Customer Data",
+  "slug": "dpdp-act-2023-what-businesses-must-do",
+  "metaTitle": "DPDP Act 2023: What Businesses Must Do | Intellisoft",
+  "metaDescription": "A plain-language guide to India's DPDP Act 2023 and DPDP Rules 2025: key terms, timelines, business duties and a practical checklist to prepare.",
+  "excerpt": "A plain-language guide to India's DPDP Act 2023 and DPDP Rules 2025: key terms, timelines, business duties and a practical checklist to prepare.",
+  "category": "Security and compliance",
+  "categorySlug": "security-and-compliance",
+  "author": "Intellisoft Team",
+  "targetKeyword": "dpdp act compliance",
+  "linksTo": [
+    "/enquiry?service=cybersecurity",
+    "/services/cybersecurity/",
+    "/services/it-infrastructure-audit/",
+    "/services/website-development/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-08-02T05:00:00.000Z",
+  "updatedAt": "2023-08-02T05:00:00.000Z",
+  "readingTimeMin": 5,
+  "bodyHtml": "<h1>DPDP Act 2023: What Businesses Must Do to Protect Customer Data</h1>\n<p>If your business collects names, phone numbers, email addresses or any other personal details, India&#39;s Digital Personal Data Protection Act, 2023 (DPDP Act) applies to you. That includes enquiry forms on your website, customer lists in your CRM, staff records and WhatsApp contacts.</p>\n<p>The Government notified the DPDP Rules, 2025 in November 2025, with obligations coming into force in phases. This guide explains the law in plain language and gives you a practical checklist to prepare.</p>\n<p><em>This article is general information, not legal advice. Speak to a legal professional about your business&#39;s specific obligations.</em></p>\n<h2>Key terms in plain language</h2>\n<ul>\n<li><strong>Personal data:</strong> any information about a person who can be identified from it, such as a name, phone number, email address or ID number.</li>\n<li><strong>Data Principal:</strong> the person the data belongs to, such as your customer, lead or employee.</li>\n<li><strong>Data Fiduciary:</strong> the business that decides why and how the data is used. If you collect customer data, this is you.</li>\n<li><strong>Data Processor:</strong> a company that handles data on your behalf, such as your CRM provider, hosting company or marketing agency.</li>\n<li><strong>Data Protection Board of India:</strong> the body that handles complaints and can impose penalties.</li>\n</ul>\n<h2>The timeline</h2>\n<p>The DPDP Rules, 2025 were notified in November 2025 and apply in three phases:</p>\n<table>\n<thead>\n<tr>\n<th>Phase</th>\n<th>What comes into force</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>November 2025</td>\n<td>The Data Protection Board of India and its procedures</td>\n</tr>\n<tr>\n<td>November 2026</td>\n<td>Rules for registered Consent Managers</td>\n</tr>\n<tr>\n<td>May 2027</td>\n<td>Most business obligations, including notices, security safeguards, breach reporting and data retention</td>\n</tr>\n</tbody></table>\n<p>Building the right processes and systems takes time, so businesses should start preparing now.</p>\n<h2>What businesses must do</h2>\n<h3>1. Give a clear notice</h3>\n<p>Before collecting personal data, tell people in simple language what data you collect, why you need it, and how they can withdraw consent or raise a complaint.</p>\n<h3>2. Get valid consent</h3>\n<p>Consent must be free, specific, informed and clear. Pre-ticked boxes and vague &quot;we may use your data for anything&quot; wording are not enough. Withdrawing consent should be as easy as giving it.</p>\n<h3>3. Use data only for the stated purpose</h3>\n<p>If someone shares their number to receive a quote, do not add them to unrelated marketing without their consent.</p>\n<h3>4. Keep data accurate and secure</h3>\n<p>Put reasonable security safeguards in place, such as access controls, encryption, logging and backups. Make sure your Data Processors protect the data too.</p>\n<h3>5. Report data breaches</h3>\n<p>If personal data is breached, you must inform the Data Protection Board and the affected people, following the process and timelines in the Rules.</p>\n<h3>6. Delete data you no longer need</h3>\n<p>Do not keep personal data forever. Delete it once the purpose is complete, unless a law requires you to keep it.</p>\n<h3>7. Respect people&#39;s rights</h3>\n<p>People can ask what data you hold about them, ask you to correct or erase it, and raise a grievance. You need a clear contact point and a process to respond.</p>\n<h3>8. Take extra care with children&#39;s data</h3>\n<p>Processing data of children under 18 needs verifiable consent from a parent or guardian, and some types of tracking and targeted advertising are restricted.</p>\n<h2>Penalties</h2>\n<p>The DPDP Act allows the Data Protection Board to impose significant financial penalties, up to ₹250 crore for some failures such as not taking reasonable security safeguards. Beyond penalties, a data breach can seriously damage customer trust.</p>\n<h2>Your DPDP preparation checklist</h2>\n<table>\n<thead>\n<tr>\n<th>Step</th>\n<th>Done?</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>List all the personal data you collect and where it is stored</td>\n<td></td>\n</tr>\n<tr>\n<td>Update website forms with clear notice and consent wording</td>\n<td></td>\n</tr>\n<tr>\n<td>Publish a clear privacy policy</td>\n<td></td>\n</tr>\n<tr>\n<td>Review contracts with vendors who handle your data</td>\n<td></td>\n</tr>\n<tr>\n<td>Limit access to personal data by role</td>\n<td></td>\n</tr>\n<tr>\n<td>Set up encryption, logging and backups</td>\n<td></td>\n</tr>\n<tr>\n<td>Write a data breach response plan</td>\n<td></td>\n</tr>\n<tr>\n<td>Set data retention and deletion rules</td>\n<td></td>\n</tr>\n<tr>\n<td>Set up a process for access, correction and deletion requests</td>\n<td></td>\n</tr>\n<tr>\n<td>Train staff on data handling</td>\n<td></td>\n</tr>\n</tbody></table>\n<h2>What this means for your website and apps</h2>\n<p>Your website and apps are where most personal data is collected. Review:</p>\n<ul>\n<li><strong>Enquiry and contact forms:</strong> clear consent checkbox (not pre-ticked) and a link to your privacy policy.</li>\n<li><strong>Cookies and tracking:</strong> tell visitors what you track and why.</li>\n<li><strong>Admin panels and CRMs:</strong> role-based access and activity logs.</li>\n<li><strong>Hosting and databases:</strong> encryption, secure backups and regular updates.</li>\n</ul>\n<h2>How Intellisoft helps you prepare</h2>\n<p>At Intellisoft, we help businesses put the technical side of data protection in place. Our <a href=\"/services/cybersecurity/\">cybersecurity services</a> cover access controls, encryption, logging and breach readiness, and our <a href=\"/services/website-development/\">website development</a> team builds forms and admin panels with consent and security built in. An <a href=\"/services/it-infrastructure-audit/\">IT infrastructure audit</a> is a good way to see where your data lives today.</p>\n<p><strong>Preparing for DPDP?</strong> Tell us about your systems in our <a href=\"/enquiry?service=cybersecurity\">Project Enquiry form</a> and we&#39;ll help you plan the technical changes.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Does the DPDP Act apply to small businesses?</strong>\nYes. It applies to any business that processes digital personal data, whatever its size. Some obligations are heavier for large &quot;Significant Data Fiduciaries&quot;.</p>\n<p><strong>Do I need consent for every enquiry form?</strong>\nYou need a lawful basis to process personal data, and for most marketing and enquiry forms that is consent with a clear notice. Take legal advice for your specific case.</p>\n<p><strong>When do most DPDP obligations start?</strong>\nMost business obligations under the DPDP Rules, 2025 apply from May 2027, 18 months after the Rules were notified in November 2025.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/dpdp-act-2023-what-businesses-must-do-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/dpdp-act-2023-what-businesses-must-do-card.webp",
+    "card_jpg": "/assets/images/blog/dpdp-act-2023-what-businesses-must-do-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/dpdp-act-2023-what-businesses-must-do-og.webp",
+    "hero_jpg": "/assets/images/blog/dpdp-act-2023-what-businesses-must-do-og.jpg",
+    "alt": "Blog cover: DPDP Act 2023: What Businesses Must Do to Protect Customer Data"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/dpdp-act-2023-what-businesses-must-do-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/dpdp-act-2023-what-businesses-must-do-og.jpg\" alt=\"Blog cover: DPDP Act 2023: What Businesses Must Do to Protect Customer Data\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/dpdp-act-2023-what-businesses-must-do-card.webp",
+    "jpg": "/assets/images/blog/dpdp-act-2023-what-businesses-must-do-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: DPDP Act 2023: What Businesses Must Do to Protect Customer Data"
+  },
+  "faqs": [
+    {
+      "question": "Does the DPDP Act apply to small businesses?",
+      "answer": "Yes. It applies to any business that processes digital personal data, whatever its size. Some obligations are heavier for large &quot;Significant Data Fiduciaries&quot;."
+    },
+    {
+      "question": "Do I need consent for every enquiry form?",
+      "answer": "You need a lawful basis to process personal data, and for most marketing and enquiry forms that is consent with a clear notice. Take legal advice for your specific case."
+    },
+    {
+      "question": "When do most DPDP obligations start?",
+      "answer": "Most business obligations under the DPDP Rules, 2025 apply from May 2027, 18 months after the Rules were notified in November 2025."
+    }
+  ],
+  "canonicalPath": "/blog/dpdp-act-2023-what-businesses-must-do/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/dpdp-act-2023-what-businesses-must-do-og.jpg",
+  "sourceFile": "24-dpdp-act-2023-what-businesses-must-do.md",
+  "missingLinks": []
+}

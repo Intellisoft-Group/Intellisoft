@@ -1,0 +1,61 @@
+{
+  "title": "Why Is My Website Slow? 12 Fixes That Improve Speed",
+  "slug": "why-is-my-website-slow",
+  "metaTitle": "Why Is My Website Slow? 12 Speed Fixes | Intellisoft",
+  "metaDescription": "A slow website loses visitors, enquiries and rankings. Learn how to test your speed, what Core Web Vitals mean, and 12 fixes that make websites faster.",
+  "excerpt": "A slow website loses visitors, enquiries and rankings. Learn how to test your speed, what Core Web Vitals mean, and 12 fixes that make websites faster.",
+  "category": "Support & Maintenance",
+  "categorySlug": "support-and-maintenance",
+  "author": "Intellisoft Team",
+  "targetKeyword": "how to improve website speed",
+  "linksTo": [
+    "/enquiry?service=performance-optimisation",
+    "/services/application-maintenance-support/",
+    "/services/performance-optimisation/",
+    "/services/website-development/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-08-07T05:00:00.000Z",
+  "updatedAt": "2023-08-07T05:00:00.000Z",
+  "readingTimeMin": 4,
+  "bodyHtml": "<h1>Why Is My Website Slow? 12 Fixes That Improve Speed</h1>\n<p>Visitors expect a website to load in a couple of seconds, especially on a phone. When it takes longer, many leave before they see what you offer. A slow website also affects your Google rankings, because Google uses page experience signals, including speed, in its ranking systems.</p>\n<p>The good news is that most speed problems have clear causes and practical fixes. This guide shows you how to test your website and the 12 fixes that make the biggest difference.</p>\n<h2>How to test your website speed</h2>\n<p>Use these free tools:</p>\n<ul>\n<li><strong>Google PageSpeed Insights:</strong> shows a score for mobile and desktop, real-user data and a list of issues.</li>\n<li><strong>Google Search Console:</strong> the Core Web Vitals report shows which pages need attention.</li>\n<li><strong>Your own phone on mobile data:</strong> the most honest test of what customers experience.</li>\n</ul>\n<p>Always check the mobile results first. Most visitors in India browse on phones.</p>\n<h2>Core Web Vitals in plain language</h2>\n<p>Google measures three things:</p>\n<table>\n<thead>\n<tr>\n<th>Measure</th>\n<th>What it means</th>\n<th>Good score</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Largest Contentful Paint (LCP)</td>\n<td>How quickly the main content appears</td>\n<td>2.5 seconds or less</td>\n</tr>\n<tr>\n<td>Interaction to Next Paint (INP)</td>\n<td>How quickly the page responds when someone taps or clicks</td>\n<td>200 milliseconds or less</td>\n</tr>\n<tr>\n<td>Cumulative Layout Shift (CLS)</td>\n<td>How much the page jumps around while loading</td>\n<td>0.1 or less</td>\n</tr>\n</tbody></table>\n<h2>12 fixes that make websites faster</h2>\n<h3>1. Compress and resize images</h3>\n<p>Large images are the most common cause of slow pages. Resize images to the size they are shown at and compress them.</p>\n<h3>2. Use modern image formats</h3>\n<p>WebP and AVIF images are much smaller than JPG and PNG at similar quality.</p>\n<h3>3. Lazy-load images below the fold</h3>\n<p>Load images further down the page only when the visitor scrolls near them. Do not lazy-load the main image at the top.</p>\n<h3>4. Set image and video sizes</h3>\n<p>Always set width and height on images, videos and embeds so the page does not jump while loading.</p>\n<h3>5. Upgrade slow hosting</h3>\n<p>Cheap shared hosting is often overloaded. Better hosting or a cloud server can cut server response time dramatically.</p>\n<h3>6. Use caching</h3>\n<p>Page caching and browser caching mean repeat visitors and repeat requests load much faster.</p>\n<h3>7. Use a CDN</h3>\n<p>A content delivery network serves your files from locations closer to your visitors, which speeds up loading across India and abroad.</p>\n<h3>8. Remove unused plugins and scripts</h3>\n<p>Every plugin, chat widget, tracking code and slider adds weight. Remove what you do not need.</p>\n<h3>9. Minify and combine CSS and JavaScript</h3>\n<p>Removing spaces and unused code makes files smaller and faster to load.</p>\n<h3>10. Delay non-essential scripts</h3>\n<p>Load chat widgets, social feeds and some tracking scripts after the main content.</p>\n<h3>11. Optimise fonts</h3>\n<p>Use only the font weights you need, host fonts efficiently and show text immediately while fonts load.</p>\n<h3>12. Keep the website updated and maintained</h3>\n<p>Outdated themes, plugins and code are often slower and less secure. Regular <a href=\"/services/application-maintenance-support/\">maintenance and support</a> keeps speed from slipping over time.</p>\n<h2>Quick wins vs deeper fixes</h2>\n<table>\n<thead>\n<tr>\n<th>Quick wins (hours to days)</th>\n<th>Deeper fixes (days to weeks)</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Compress and convert images</td>\n<td>Move to better hosting or cloud</td>\n</tr>\n<tr>\n<td>Remove unused plugins</td>\n<td>Rebuild heavy pages or themes</td>\n</tr>\n<tr>\n<td>Turn on caching</td>\n<td>Clean up and optimise code</td>\n</tr>\n<tr>\n<td>Add a CDN</td>\n<td>Optimise database and server setup</td>\n</tr>\n<tr>\n<td>Delay chat and social widgets</td>\n<td>Rebuild the website with performance in mind</td>\n</tr>\n</tbody></table>\n<h2>When a rebuild makes more sense</h2>\n<p>If your website is built on a heavy theme with dozens of plugins, fixes may only help so much. In that case, a fresh build with clean code can deliver much better speed, security and search performance. Our <a href=\"/services/website-development/\">website development</a> team builds websites with speed as a core requirement.</p>\n<h2>How Intellisoft makes websites faster</h2>\n<p>At Intellisoft, our <a href=\"/services/performance-optimisation/\">performance optimisation</a> service starts with a speed audit of your website, then fixes images, hosting, caching, code and Core Web Vitals issues in order of impact. You get before-and-after results so you can see the improvement.</p>\n<p><strong>Is your website slow?</strong> Share your website address in our <a href=\"/enquiry?service=performance-optimisation\">Project Enquiry form</a> and we&#39;ll check what is slowing it down.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Does website speed affect Google rankings?</strong>\nYes. Page experience, including Core Web Vitals, is one of the signals Google uses. Speed also affects how many visitors stay and contact you.</p>\n<p><strong>What is a good PageSpeed score?</strong>\nAim for the &quot;good&quot; range in Core Web Vitals for real users. The score is a useful guide, but real-user data and how the site feels on a phone matter most.</p>\n<p><strong>Why is my website slow only on mobile?</strong>\nPhones have slower processors and often slower connections. Heavy images, scripts and fonts affect mobile much more than desktop.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/why-is-my-website-slow-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/why-is-my-website-slow-card.webp",
+    "card_jpg": "/assets/images/blog/why-is-my-website-slow-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/why-is-my-website-slow-og.webp",
+    "hero_jpg": "/assets/images/blog/why-is-my-website-slow-og.jpg",
+    "alt": "Blog cover: Why Is My Website Slow? 12 Fixes That Improve Speed"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/why-is-my-website-slow-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/why-is-my-website-slow-og.jpg\" alt=\"Blog cover: Why Is My Website Slow? 12 Fixes That Improve Speed\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/why-is-my-website-slow-card.webp",
+    "jpg": "/assets/images/blog/why-is-my-website-slow-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: Why Is My Website Slow? 12 Fixes That Improve Speed"
+  },
+  "faqs": [
+    {
+      "question": "Does website speed affect Google rankings?",
+      "answer": "Yes. Page experience, including Core Web Vitals, is one of the signals Google uses. Speed also affects how many visitors stay and contact you."
+    },
+    {
+      "question": "What is a good PageSpeed score?",
+      "answer": "Aim for the &quot;good&quot; range in Core Web Vitals for real users. The score is a useful guide, but real-user data and how the site feels on a phone matter most."
+    },
+    {
+      "question": "Why is my website slow only on mobile?",
+      "answer": "Phones have slower processors and often slower connections. Heavy images, scripts and fonts affect mobile much more than desktop."
+    }
+  ],
+  "canonicalPath": "/blog/why-is-my-website-slow/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/why-is-my-website-slow-og.jpg",
+  "sourceFile": "29-why-is-my-website-slow.md",
+  "missingLinks": []
+}

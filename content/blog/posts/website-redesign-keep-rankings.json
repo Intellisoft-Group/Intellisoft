@@ -1,0 +1,61 @@
+{
+  "title": "Website Redesign: Signs It Is Time and How to Keep Your Rankings",
+  "slug": "website-redesign-keep-rankings",
+  "metaTitle": "Website Redesign Without Losing Rankings | Intellisoft",
+  "metaDescription": "Is your website due for a redesign? Learn the 8 signs it is time, and the steps to redesign without losing your Google rankings and traffic.",
+  "excerpt": "Is your website due for a redesign? Learn the 8 signs it is time, and the steps to redesign without losing your Google rankings and traffic.",
+  "category": "Software Solutions",
+  "categorySlug": "software-solutions",
+  "author": "Intellisoft Team",
+  "targetKeyword": "website redesign",
+  "linksTo": [
+    "/enquiry?service=website-development",
+    "/services/seo/",
+    "/services/ui-ux-design/",
+    "/services/website-development/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-08-21T05:00:00.000Z",
+  "updatedAt": "2023-08-21T05:00:00.000Z",
+  "readingTimeMin": 4,
+  "bodyHtml": "<h1>Website Redesign: Signs It Is Time and How to Keep Your Rankings</h1>\n<p>A website that looked modern a few years ago can quietly start costing you business. Visitors leave faster, enquiries drop and competitors look more professional. A redesign can fix this, but done carelessly, it can also wipe out the Google rankings you have built.</p>\n<p>This guide explains the signs that it is time to redesign, and the steps to do it without losing traffic.</p>\n<h2>8 signs it is time for a redesign</h2>\n<ol>\n<li><strong>It looks outdated</strong> next to your competitors.</li>\n<li><strong>It does not work well on phones,</strong> where most visitors are.</li>\n<li><strong>It loads slowly,</strong> even after basic fixes.</li>\n<li><strong>Enquiries have dropped</strong> even though traffic is steady.</li>\n<li><strong>It no longer reflects your business,</strong> such as new services, branding or markets.</li>\n<li><strong>Updating it is difficult,</strong> so content goes stale.</li>\n<li><strong>It has security problems</strong> or runs on outdated software.</li>\n<li><strong>It cannot support new needs,</strong> such as bookings, payments or integrations.</li>\n</ol>\n<h2>Redesign or refresh?</h2>\n<table>\n<thead>\n<tr>\n<th>Situation</th>\n<th>Better choice</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Good structure and content, but dated look</td>\n<td>Design refresh</td>\n</tr>\n<tr>\n<td>Slow, insecure or hard to update</td>\n<td>Rebuild on a better platform</td>\n</tr>\n<tr>\n<td>New services, branding or markets</td>\n<td>Full redesign with new structure</td>\n</tr>\n<tr>\n<td>Poor results but good platform</td>\n<td>Improve content, UX and SEO first</td>\n</tr>\n</tbody></table>\n<h2>How to redesign without losing rankings</h2>\n<h3>1. Record where you stand today</h3>\n<p>Note your current traffic, top pages, rankings and enquiries from Google Analytics and Search Console. You need a baseline to compare against.</p>\n<h3>2. List every existing URL</h3>\n<p>Export all pages, including blog posts and images that bring traffic. Nothing should disappear by accident.</p>\n<h3>3. Keep your best content</h3>\n<p>Pages that rank and bring enquiries should keep their key content, headings and topics, even if the design changes.</p>\n<h3>4. Map old URLs to new URLs</h3>\n<p>If any page address changes, set up a permanent (301) redirect from the old URL to the most relevant new page. This is the single most important step for protecting rankings.</p>\n<h3>5. Keep titles, descriptions and headings strong</h3>\n<p>Do not lose the page titles and descriptions that already work. Improve them carefully.</p>\n<h3>6. Build on a staging site</h3>\n<p>Design and test the new website on a private staging address, blocked from Google, so the live site is unaffected.</p>\n<h3>7. Test before launch</h3>\n<p>Check speed, mobile layout, forms, tracking, redirects and broken links. Remove the staging block when you go live.</p>\n<h3>8. Launch and monitor closely</h3>\n<p>Submit your new sitemap in Search Console. Watch traffic, rankings, errors and enquiries for several weeks and fix issues quickly.</p>\n<h2>Common redesign mistakes</h2>\n<ul>\n<li>Launching without redirects from old URLs.</li>\n<li>Deleting pages that bring traffic.</li>\n<li>Forgetting to remove the &quot;noindex&quot; setting from the staging site.</li>\n<li>Losing tracking codes, so results cannot be compared.</li>\n<li>Replacing helpful content with short, design-led pages.</li>\n</ul>\n<h2>How Intellisoft handles website redesigns</h2>\n<p>At Intellisoft, every redesign includes an SEO protection plan: a full URL inventory, redirect mapping, content preservation and post-launch monitoring. Our <a href=\"/services/website-development/\">website development</a> and <a href=\"/services/ui-ux-design/\">UI/UX design</a> teams create a fresh, fast website, while our <a href=\"/services/seo/\">SEO</a> team makes sure your rankings come with it.</p>\n<p><strong>Thinking about a redesign?</strong> Share your current website in our <a href=\"/enquiry?service=website-development\">Project Enquiry form</a> and we&#39;ll suggest whether to refresh or rebuild.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Will a redesign hurt my Google rankings?</strong>\nIt can if pages are removed or URLs change without redirects. With proper planning, rankings usually stay stable and often improve.</p>\n<p><strong>How often should a website be redesigned?</strong>\nThere is no fixed rule. Many businesses refresh every few years, but the signs above matter more than the calendar.</p>\n<p><strong>Should I change my URLs during a redesign?</strong>\nOnly if there is a clear benefit. If you do, set up 301 redirects from every old URL to its new equivalent.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/website-redesign-keep-rankings-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/website-redesign-keep-rankings-card.webp",
+    "card_jpg": "/assets/images/blog/website-redesign-keep-rankings-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/website-redesign-keep-rankings-og.webp",
+    "hero_jpg": "/assets/images/blog/website-redesign-keep-rankings-og.jpg",
+    "alt": "Blog cover: Website Redesign: Signs It Is Time and How to Keep Your Rankings"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/website-redesign-keep-rankings-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/website-redesign-keep-rankings-og.jpg\" alt=\"Blog cover: Website Redesign: Signs It Is Time and How to Keep Your Rankings\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/website-redesign-keep-rankings-card.webp",
+    "jpg": "/assets/images/blog/website-redesign-keep-rankings-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: Website Redesign: Signs It Is Time and How to Keep Your Rankings"
+  },
+  "faqs": [
+    {
+      "question": "Will a redesign hurt my Google rankings?",
+      "answer": "It can if pages are removed or URLs change without redirects. With proper planning, rankings usually stay stable and often improve."
+    },
+    {
+      "question": "How often should a website be redesigned?",
+      "answer": "There is no fixed rule. Many businesses refresh every few years, but the signs above matter more than the calendar."
+    },
+    {
+      "question": "Should I change my URLs during a redesign?",
+      "answer": "Only if there is a clear benefit. If you do, set up 301 redirects from every old URL to its new equivalent."
+    }
+  ],
+  "canonicalPath": "/blog/website-redesign-keep-rankings/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/website-redesign-keep-rankings-og.jpg",
+  "sourceFile": "43-website-redesign-keep-rankings.md",
+  "missingLinks": []
+}

@@ -1,0 +1,354 @@
+{
+  "pillars": [
+    {
+      "id": "experience",
+      "title": "Experience",
+      "summary": "Design and deliver clear, reliable digital products that work for your customers.",
+      "icon": "experience"
+    },
+    {
+      "id": "insight",
+      "title": "Insight",
+      "summary": "Turn data into decisions with analytics, BI, and intelligent automation.",
+      "icon": "insight"
+    },
+    {
+      "id": "innovate",
+      "title": "Innovate",
+      "summary": "Build modern products with AI, cloud, and modern engineering.",
+      "icon": "innovate"
+    },
+    {
+      "id": "accelerate",
+      "title": "Accelerate",
+      "summary": "Speed up transformation with DevOps, cloud migration, and agile delivery.",
+      "icon": "accelerate"
+    },
+    {
+      "id": "assure",
+      "title": "Assure",
+      "summary": "Protect and sustain systems with cybersecurity, QA, and managed support.",
+      "icon": "assure"
+    }
+  ],
+  "categories": [
+    {
+      "id": "software-solutions",
+      "title": "Software Solutions",
+      "href": "services/software-solutions",
+      "summary": "Software solutions built around your business",
+      "description": "Intellisoft designs and builds websites, web applications, mobile apps, custom software and SaaS products that fit the way your business works. Every solution is planned around your goals, tested thoroughly and supported after launch, so it keeps delivering value as your business grows.",
+      "homeTitle": "Software Solutions",
+      "homeSummary": "Custom websites, apps and software systems designed, built and maintained by our engineering team.",
+      "items": [
+        {
+          "label": "Website Design & Development",
+          "href": "services/website-development"
+        },
+        {
+          "label": "Web Application Development",
+          "href": "services/web-application-development"
+        },
+        {
+          "label": "E-commerce Development",
+          "href": "services/ecommerce-development"
+        },
+        {
+          "label": "Mobile App Development",
+          "href": "services/mobile-app-development"
+        },
+        {
+          "label": "Custom Software Development",
+          "href": "services/custom-software-development"
+        },
+        {
+          "label": "SaaS Application Development",
+          "href": "services/saas-development"
+        },
+        {
+          "label": "MVP & Product Development",
+          "href": "services/mvp-product-development"
+        },
+        {
+          "label": "CRM & ERP Development",
+          "href": "services/crm-erp-development"
+        },
+        {
+          "label": "UI/UX Design",
+          "href": "services/ui-ux-design"
+        },
+        {
+          "label": "Software Testing & QA",
+          "href": "services/software-testing-qa"
+        },
+        {
+          "label": "API & Enterprise Integration",
+          "href": "services/api-integration"
+        }
+      ],
+      "pages": [
+        {
+          "label": "Explore Software Solutions",
+          "href": "services/software-solutions"
+        }
+      ],
+      "quoteService": "Software Solutions"
+    },
+    {
+      "id": "digital-transformation",
+      "title": "Digital Transformation",
+      "href": "services/digital-transformation",
+      "summary": "Digital transformation that delivers real results",
+      "description": "Intellisoft helps businesses use technology to work smarter, serve customers better and grow faster. From strategy and AI to data analytics, cybersecurity and digital marketing, we focus on practical changes that deliver measurable results.",
+      "homeTitle": "AI & digital systems",
+      "homeSummary": "AI, data and security work that improves how your systems and operations run.",
+      "items": [
+        {
+          "label": "Digital Transformation Consulting",
+          "href": "services/digital-transformation-consulting"
+        },
+        {
+          "label": "AI & Machine Learning Solutions",
+          "href": "services/ai-ml-solutions"
+        },
+        {
+          "label": "AI Chatbot & Agent Development",
+          "href": "services/ai-chatbot-agent-development"
+        },
+        {
+          "label": "Data Analytics & BI",
+          "href": "services/data-analytics-bi"
+        },
+        {
+          "label": "Cybersecurity Services",
+          "href": "services/cybersecurity"
+        },
+        {
+          "label": "Digital Marketing Services",
+          "href": "services/digital-marketing"
+        },
+        {
+          "label": "SEO Services",
+          "href": "services/seo"
+        }
+      ],
+      "pages": [
+        {
+          "label": "Explore Digital Transformation",
+          "href": "services/digital-transformation"
+        }
+      ],
+      "quoteService": "Digital Transformation"
+    },
+    {
+      "id": "cloud-it-infrastructure",
+      "title": "Cloud & IT Infrastructure",
+      "href": "services/cloud-it-infrastructure",
+      "summary": "Cloud and IT infrastructure built for scale",
+      "description": "Intellisoft moves, sets up and manages systems on AWS, Microsoft Azure and Google Cloud, so your business runs faster, stays secure and grows without hardware limits. We handle migration, DevOps, domain and server management, and day-to-day infrastructure with clear reporting.",
+      "homeTitle": "Cloud & IT Infrastructure",
+      "homeSummary": "Cloud setup, migration and management on AWS, Azure and Google Cloud.",
+      "items": [
+        {
+          "label": "Cloud Migration",
+          "href": "services/cloud-migration"
+        },
+        {
+          "label": "DevOps & Automation",
+          "href": "services/devops-automation"
+        },
+        {
+          "label": "AWS Cloud Services",
+          "href": "services/aws"
+        },
+        {
+          "label": "Microsoft Azure Services",
+          "href": "services/microsoft-azure"
+        },
+        {
+          "label": "Google Cloud Services",
+          "href": "services/google-cloud"
+        },
+        {
+          "label": "Managed IT Infrastructure",
+          "href": "services/managed-it-infrastructure"
+        },
+        {
+          "label": "Domain Management",
+          "href": "services/domain-management"
+        },
+        {
+          "label": "Server Management",
+          "href": "services/server-management"
+        }
+      ],
+      "pages": [
+        {
+          "label": "Explore Cloud & IT Infrastructure",
+          "href": "services/cloud-it-infrastructure"
+        }
+      ],
+      "quoteService": "Cloud & IT Infrastructure"
+    },
+    {
+      "id": "support-maintenance",
+      "title": "Support & Maintenance",
+      "href": "services/support-maintenance",
+      "summary": "Support and maintenance that keeps your business running",
+      "description": "Intellisoft keeps your websites, apps and IT systems updated, secure and available. From annual maintenance contracts and helpdesk support to bug fixing, performance tuning, backups and audits, we give you one accountable team to call.",
+      "homeTitle": "IT support & maintenance",
+      "homeSummary": "Ongoing maintenance, monitoring and IT support for systems we run with you.",
+      "items": [
+        {
+          "label": "Application Maintenance & Support",
+          "href": "services/application-maintenance-support"
+        },
+        {
+          "label": "Annual Maintenance Contracts",
+          "href": "services/annual-maintenance-contract"
+        },
+        {
+          "label": "IT Helpdesk & Technical Support",
+          "href": "services/it-helpdesk-support"
+        },
+        {
+          "label": "Bug Fixing & Issue Resolution",
+          "href": "services/bug-fixing"
+        },
+        {
+          "label": "Website & App Performance Optimisation",
+          "href": "services/performance-optimisation"
+        },
+        {
+          "label": "Backup & Disaster Recovery",
+          "href": "services/backup-disaster-recovery"
+        },
+        {
+          "label": "IT Infrastructure Audit",
+          "href": "services/it-infrastructure-audit"
+        }
+      ],
+      "pages": [
+        {
+          "label": "Explore Support & Maintenance",
+          "href": "services/support-maintenance"
+        }
+      ],
+      "quoteService": "Support & Maintenance"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What technology services does Intellisoft offer?",
+      "a": "Intellisoft delivers software development, website and app engineering, digital marketing, cloud and IT infrastructure, and ongoing support and maintenance. We partner from discovery through launch and post-launch care so you have one accountable team across the lifecycle."
+    },
+    {
+      "q": "How do engagements typically start?",
+      "a": "Most work begins with a short discovery conversation and a written proposal covering scope, timeline, and commercial model. You can start via Send an Enquiry, email contact@intellisoft.in, or WhatsApp. We usually respond within one to two business days with clear next steps."
+    },
+    {
+      "q": "Which collaboration model should I choose?",
+      "a": "Choose full product development when you want end-to-end delivery; a dedicated team when you need ongoing capacity; fixed-price when scope is well defined; or consultation when you need an estimate and technical direction first. We will recommend a fit based on your goals, budget, and internal capacity."
+    },
+    {
+      "q": "Do you provide website, app, and software development under one roof?",
+      "a": "Yes. We build custom software, web applications, corporate and e-commerce websites, and iOS/Android apps (including React Native and Flutter). Related landing pages cover Website Development, App Development, and Software Development in more detail."
+    },
+    {
+      "q": "Can Intellisoft handle cloud migration and DevOps?",
+      "a": "Yes. We migrate workloads to AWS, Azure, and Google Cloud, set up CI/CD, infrastructure management, and ongoing monitoring so releases stay reliable and environments stay secure."
+    },
+    {
+      "q": "What does support and website maintenance include?",
+      "a": "Support covers technical helpdesk, bug fixes, upgrades and patching, performance tuning, backups, and AMCs. Website maintenance focuses on uptime, security, content updates, and speed for WordPress, Shopify, and custom platforms."
+    },
+    {
+      "q": "How are timelines and pricing estimated?",
+      "a": "After we understand requirements and constraints, we share a phased roadmap with milestones and a commercial estimate. Fixed-scope work has agreed deliverables; larger programs often ship in iterative releases so value reaches users earlier."
+    },
+    {
+      "q": "Will my intellectual property and data stay protected?",
+      "a": "Yes. We routinely execute NDAs, assign IP to clients as defined in contracts, and follow secure development practices with limited access for authorized team members. See our Information Security statement for how we protect confidentiality and integrity."
+    }
+  ],
+  "collaborationModels": [
+    {
+      "title": "Full product development",
+      "timeline": "Typically 3–12 months",
+      "bestFor": "Teams that want an end-to-end partner from discovery and design through launch and maintenance.",
+      "text": "Research, UX, engineering, QA, deployment, and post-launch support under one accountable team."
+    },
+    {
+      "title": "Dedicated development team",
+      "timeline": "Long-term engagement",
+      "bestFor": "Organizations that need focused capacity aligned to a roadmap, budget, and delivery cadence.",
+      "text": "Developers, designers, and QA embedded on your priorities with transparent sprint reporting."
+    },
+    {
+      "title": "Fixed-price projects",
+      "timeline": "Scoped timeline",
+      "bestFor": "Well-defined websites, apps, or feature sets with clear requirements and deliverables.",
+      "text": "Agreed scope, milestones, and pricing so you can plan spend and launch dates with confidence."
+    },
+    {
+      "title": "Consultation & estimate",
+      "timeline": "Flexible",
+      "bestFor": "Exploring options, budgets, and technical feasibility before committing to build.",
+      "text": "Discovery sessions and detailed estimates — start with our quote form or a direct conversation."
+    }
+  ],
+  "techStack": [
+    "React",
+    "Next.js",
+    "TypeScript",
+    "Node.js",
+    "Python",
+    "Java",
+    ".NET",
+    "PHP",
+    "Laravel",
+    "Flutter",
+    "React Native",
+    "PostgreSQL",
+    "MySQL",
+    "MongoDB",
+    "Redis",
+    "GraphQL",
+    "REST APIs",
+    "AWS",
+    "Azure",
+    "Google Cloud",
+    "Firebase",
+    "Docker",
+    "Kubernetes",
+    "Nginx",
+    "CI/CD",
+    "Terraform"
+  ],
+  "platforms": [
+    {
+      "id": "whatsmark",
+      "name": "WhatsMark",
+      "tagline": "WhatsApp marketing SaaS",
+      "description": "Intellisoft's cloud platform for WhatsApp marketing — run campaigns, broadcasts, and customer engagement at scale. Available as a subscription-based SaaS for businesses that want reach without building infrastructure in-house.",
+      "image": "assets/images/content/photo-1551288049-bebda4e38f71.jpg",
+      "href": "platforms/whatsmark"
+    },
+    {
+      "id": "nexus",
+      "name": "Intellisoft Nexus",
+      "tagline": "AI-ready digital platforms",
+      "description": "Adapt proven models and accelerators for your business, ensuring sustainable AI and automation programs tailored to your data and enterprise needs.",
+      "image": "assets/images/content/photo-1677442136019-21780ecad995.jpg",
+      "href": "platforms/nexus"
+    },
+    {
+      "id": "pulse",
+      "name": "Intellisoft Pulse",
+      "tagline": "Customer experience engine",
+      "description": "Empower marketers and product teams with AI-assisted tools to create clear, effective customer experiences.",
+      "image": "assets/images/content/photo-1551650975-87deedd944c3.jpg",
+      "href": "platforms/pulse"
+    }
+  ]
+}

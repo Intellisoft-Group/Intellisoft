@@ -1,0 +1,60 @@
+{
+  "title": "Business Email, Domain and Website: First Steps After Company Registration",
+  "slug": "first-steps-after-company-registration",
+  "metaTitle": "First Digital Steps After Company Registration | Intellisoft",
+  "metaDescription": "Just registered your company? Set up your domain, business email and website in the right order, avoid common mistakes and look professional from day one.",
+  "excerpt": "Just registered your company? Set up your domain, business email and website in the right order, avoid common mistakes and look professional from day one.",
+  "category": "Getting started",
+  "categorySlug": "getting-started",
+  "author": "Intellisoft Team",
+  "targetKeyword": "business email for new company",
+  "linksTo": [
+    "/enquiry?service=website-development",
+    "/services/managed-it-infrastructure/",
+    "/services/website-development/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-07-22T05:00:00.000Z",
+  "updatedAt": "2023-07-22T05:00:00.000Z",
+  "readingTimeMin": 5,
+  "bodyHtml": "<h1>Business Email, Domain and Website: First Steps After Company Registration</h1>\n<p>Your company is registered, the certificate is in hand, and now customers, banks and partners will start looking you up. The first thing most of them check is simple: do you have a proper website and a business email address?</p>\n<p>Getting these three basics right in the first few weeks saves you money, protects your brand and makes every conversation that follows easier. This guide explains what to set up, in what order, and the mistakes to avoid.</p>\n<h2>Why these three come first</h2>\n<p>Your domain, email and website work together. The domain is your address on the internet. Your email uses that domain, so messages come from <a href=\"mailto:name@yourcompany.com\">name@yourcompany.com</a> instead of a free address. Your website lives on the same domain and gives people a place to check who you are.</p>\n<p>A free email address on a quotation or a missing website makes buyers hesitate. Setting all three up early tells them you are a real, established business.</p>\n<h2>Step 1: Register your domain name</h2>\n<p>Do this first, before someone else takes the name.</p>\n<ul>\n<li><strong>Match your brand.</strong> Use your company or brand name, kept short and easy to spell.</li>\n<li><strong>Choose the right ending.</strong> A .com suits most businesses. A .in works well if you sell only in India. Many companies register both and point one to the other.</li>\n<li><strong>Register it in the company&#39;s name.</strong> Use a company email and a company card, not an employee&#39;s or agency&#39;s personal account. This is one of the most common problems we see: the person who registered the domain leaves, and the company loses control of it.</li>\n<li><strong>Turn on auto-renewal.</strong> An expired domain can take your website and email offline, and someone else can buy it.</li>\n</ul>\n<h2>Step 2: Set up professional business email</h2>\n<p>Once the domain is yours, connect it to a business email service such as Google Workspace or Microsoft 365.</p>\n<ul>\n<li><strong>Create role addresses</strong> such as info@, sales@ and accounts@, as well as personal ones for each team member.</li>\n<li><strong>Set up SPF, DKIM and DMARC records.</strong> These settings prove your emails are genuine. Without them, your messages are more likely to land in spam, and criminals can send fake emails that look like yours.</li>\n<li><strong>Use one admin account owned by the company,</strong> with two-step verification turned on.</li>\n<li><strong>Add a clear signature</strong> with your name, role, company name, phone number and website.</li>\n</ul>\n<h2>Step 3: Build a professional website</h2>\n<p>You do not need a large website on day one. You need a clear, fast, trustworthy one.</p>\n<p>A good starter website includes:</p>\n<ul>\n<li>A home page that explains what you do and who you serve within a few seconds.</li>\n<li>A page for each main service or product.</li>\n<li>An about page with your company story and registration details.</li>\n<li>A contact page with phone, WhatsApp, email and an enquiry form.</li>\n<li>A privacy policy, especially if your forms collect personal details.</li>\n</ul>\n<p>Make sure the website works well on phones, loads quickly and has an SSL certificate (the padlock in the browser). Build it on a platform you can update yourself or with a partner who supports you after launch.</p>\n<h2>Step 4: Connect everything together</h2>\n<p>Once the basics are live:</p>\n<ul>\n<li>Add your website and email to your visiting cards, letterhead, invoices and social media profiles.</li>\n<li>Make sure your company name, address and phone number are written the same way everywhere.</li>\n<li>Set up Google Search Console so Google can find and index your website.</li>\n<li>Connect your enquiry form to your business email or a simple CRM so no lead is missed.</li>\n</ul>\n<h2>Common mistakes to avoid</h2>\n<ul>\n<li><strong>Registering the domain in someone&#39;s personal account.</strong> Always keep ownership with the company.</li>\n<li><strong>Using a free email address for business.</strong> It looks less professional and is harder to control when staff change.</li>\n<li><strong>Skipping email security settings.</strong> Missing SPF, DKIM and DMARC records lead to spam problems and spoofing.</li>\n<li><strong>Launching a website with no clear contact options.</strong> Every page should make it easy to call, WhatsApp or send an enquiry.</li>\n<li><strong>Choosing the cheapest hosting without support.</strong> Slow or unreliable hosting costs you visitors and rankings.</li>\n</ul>\n<h2>A simple timeline for your first month</h2>\n<table>\n<thead>\n<tr>\n<th>When</th>\n<th>What to do</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Week 1</td>\n<td>Register the domain and set up business email with security settings</td>\n</tr>\n<tr>\n<td>Week 2</td>\n<td>Plan your website pages and collect content and photos</td>\n</tr>\n<tr>\n<td>Week 3</td>\n<td>Build and test the website on phones and computers</td>\n</tr>\n<tr>\n<td>Week 4</td>\n<td>Launch, connect Google Search Console and update all your profiles</td>\n</tr>\n</tbody></table>\n<h2>How Intellisoft helps newly registered companies</h2>\n<p>At Intellisoft, we help new businesses set up their digital foundation properly from the start. We can register and configure your domain in your company&#39;s name, set up business email with the right security settings, and design a professional <a href=\"/services/website-development/\">website</a> that is ready to bring in enquiries.</p>\n<p>After launch, our <a href=\"/services/managed-it-infrastructure/\">managed IT services</a> can look after your email, hosting and security so you can focus on running the business.</p>\n<p><strong>Just registered your company?</strong> Tell us what you need in our <a href=\"/enquiry?service=website-development\">Project Enquiry form</a> and we&#39;ll suggest a simple plan to get you online.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Should I choose a .com or a .in domain?</strong>\nA .com is a good default for most businesses, especially if you may sell outside India. A .in works well for India-focused businesses. If budget allows, register both and point one to the other.</p>\n<p><strong>Can I use Gmail for my business?</strong>\nYou can, but a business address on your own domain looks more professional and gives the company control over every mailbox. Google Workspace lets you keep the familiar Gmail experience with your own domain.</p>\n<p><strong>How quickly can a new company get online?</strong>\nDomain and email can be set up within a day or two. A simple, well-planned business website usually takes a few weeks, depending on the number of pages and how quickly content is ready.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/first-steps-after-company-registration-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/first-steps-after-company-registration-card.webp",
+    "card_jpg": "/assets/images/blog/first-steps-after-company-registration-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/first-steps-after-company-registration-og.webp",
+    "hero_jpg": "/assets/images/blog/first-steps-after-company-registration-og.jpg",
+    "alt": "Blog cover: Business Email, Domain and Website: First Steps After Company Registration"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/first-steps-after-company-registration-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/first-steps-after-company-registration-og.jpg\" alt=\"Blog cover: Business Email, Domain and Website: First Steps After Company Registration\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/first-steps-after-company-registration-card.webp",
+    "jpg": "/assets/images/blog/first-steps-after-company-registration-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: Business Email, Domain and Website: First Steps After Company Registration"
+  },
+  "faqs": [
+    {
+      "question": "Should I choose a .com or a .in domain?",
+      "answer": "A .com is a good default for most businesses, especially if you may sell outside India. A .in works well for India-focused businesses. If budget allows, register both and point one to the other."
+    },
+    {
+      "question": "Can I use Gmail for my business?",
+      "answer": "You can, but a business address on your own domain looks more professional and gives the company control over every mailbox. Google Workspace lets you keep the familiar Gmail experience with your own domain."
+    },
+    {
+      "question": "How quickly can a new company get online?",
+      "answer": "Domain and email can be set up within a day or two. A simple, well-planned business website usually takes a few weeks, depending on the number of pages and how quickly content is ready."
+    }
+  ],
+  "canonicalPath": "/blog/first-steps-after-company-registration/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/first-steps-after-company-registration-og.jpg",
+  "sourceFile": "13-first-steps-after-company-registration.md",
+  "missingLinks": []
+}

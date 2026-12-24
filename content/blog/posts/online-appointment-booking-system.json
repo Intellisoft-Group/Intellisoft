@@ -1,0 +1,61 @@
+{
+  "title": "How to Take Bookings and Appointments Online",
+  "slug": "online-appointment-booking-system",
+  "metaTitle": "How to Take Bookings and Appointments Online | Intellisoft",
+  "metaDescription": "Let customers book online 24/7. Learn the features of a good booking system, reminders that cut no-shows, payment options and how to set it up.",
+  "excerpt": "Let customers book online 24/7. Learn the features of a good booking system, reminders that cut no-shows, payment options and how to set it up.",
+  "category": "Business problems",
+  "categorySlug": "business-problems",
+  "author": "Intellisoft Team",
+  "targetKeyword": "online appointment booking system",
+  "linksTo": [
+    "/enquiry?service=web-application-development",
+    "/services/api-integration/",
+    "/services/mobile-app-development/",
+    "/services/web-application-development/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-10-04T05:00:00.000Z",
+  "updatedAt": "2023-10-04T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>How to Take Bookings and Appointments Online</h1>\n<p>Clinics, salons, consultants, coaching centres, repair services and many other businesses still take bookings by phone. That means missed calls, double bookings and staff time spent managing calendars. Online booking lets customers book any time, and your schedule stays organised automatically.</p>\n<h2>Benefits of online booking</h2>\n<ul>\n<li>Customers book 24/7, even when you are closed.</li>\n<li>Fewer phone calls and less admin work.</li>\n<li>No double bookings.</li>\n<li>Automatic reminders reduce no-shows.</li>\n<li>Deposits or full payments collected in advance.</li>\n<li>Clear data on busy times and popular services.</li>\n</ul>\n<h2>Features of a good booking system</h2>\n<table>\n<thead>\n<tr>\n<th>Feature</th>\n<th>Why it matters</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Real-time availability</td>\n<td>Customers see only free slots</td>\n</tr>\n<tr>\n<td>Services and staff selection</td>\n<td>Book the right service with the right person</td>\n</tr>\n<tr>\n<td>Mobile-friendly booking</td>\n<td>Most customers book on phones</td>\n</tr>\n<tr>\n<td>Confirmations and reminders</td>\n<td>Email, SMS or WhatsApp reduce no-shows</td>\n</tr>\n<tr>\n<td>Rescheduling and cancellation</td>\n<td>Easy for customers, within your rules</td>\n</tr>\n<tr>\n<td>Online payments or deposits</td>\n<td>Reduce no-shows and secure revenue</td>\n</tr>\n<tr>\n<td>Staff calendars</td>\n<td>Each staff member sees their schedule</td>\n</tr>\n<tr>\n<td>Multiple locations</td>\n<td>Bookings across branches</td>\n</tr>\n<tr>\n<td>Calendar sync</td>\n<td>Works with Google or Outlook calendars</td>\n</tr>\n<tr>\n<td>Reports</td>\n<td>Bookings, revenue, no-shows and busy times</td>\n</tr>\n</tbody></table>\n<h2>Where to offer booking</h2>\n<ul>\n<li><strong>On your website,</strong> with a &quot;Book now&quot; button on every page.</li>\n<li><strong>On WhatsApp,</strong> with a booking link or chatbot.</li>\n<li><strong>In a mobile app,</strong> for frequent customers.</li>\n<li><strong>On your Google listing and social profiles,</strong> with a booking link.</li>\n</ul>\n<h2>Reducing no-shows</h2>\n<ul>\n<li>Send reminders a day before and a few hours before.</li>\n<li>Make rescheduling easy.</li>\n<li>Take deposits for high-value services.</li>\n<li>Keep a short waitlist to fill cancellations.</li>\n</ul>\n<h2>Ready-made or custom?</h2>\n<p>Ready-made booking tools suit simple scheduling. A custom <a href=\"/services/web-application-development/\">web application</a> or <a href=\"/services/mobile-app-development/\">app</a> makes sense when you have complex rules, multiple branches, packages, or need to connect with your CRM, billing or other systems through <a href=\"/services/api-integration/\">API integration</a>.</p>\n<h2>How to set it up</h2>\n<ol>\n<li>List your services, durations, staff and working hours.</li>\n<li>Decide booking rules: notice period, cancellations, deposits.</li>\n<li>Choose or build the booking system.</li>\n<li>Add booking buttons to your website and WhatsApp.</li>\n<li>Set up reminders and payments.</li>\n<li>Train staff and test with real bookings.</li>\n</ol>\n<h2>How Intellisoft helps</h2>\n<p>At Intellisoft, we build online booking systems for websites and apps, with reminders, payments and staff calendars, connected to your existing tools.</p>\n<p><strong>Want customers to book online?</strong> Tell us about your services in our <a href=\"/enquiry?service=web-application-development\">Project Enquiry form</a>.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Can customers book through WhatsApp?</strong>\nYes, using a booking link or a WhatsApp chatbot connected to your booking system.</p>\n<p><strong>Should I take payment at booking?</strong>\nFor high-value or often-missed appointments, a deposit or full payment reduces no-shows.</p>\n<p><strong>Can staff still add phone bookings?</strong>\nYes. Staff can add bookings manually in the same system, so the calendar stays accurate.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/online-appointment-booking-system-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/online-appointment-booking-system-card.webp",
+    "card_jpg": "/assets/images/blog/online-appointment-booking-system-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/online-appointment-booking-system-og.webp",
+    "hero_jpg": "/assets/images/blog/online-appointment-booking-system-og.jpg",
+    "alt": "Blog cover: How to Take Bookings and Appointments Online"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/online-appointment-booking-system-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/online-appointment-booking-system-og.jpg\" alt=\"Blog cover: How to Take Bookings and Appointments Online\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/online-appointment-booking-system-card.webp",
+    "jpg": "/assets/images/blog/online-appointment-booking-system-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: How to Take Bookings and Appointments Online"
+  },
+  "faqs": [
+    {
+      "question": "Can customers book through WhatsApp?",
+      "answer": "Yes, using a booking link or a WhatsApp chatbot connected to your booking system."
+    },
+    {
+      "question": "Should I take payment at booking?",
+      "answer": "For high-value or often-missed appointments, a deposit or full payment reduces no-shows."
+    },
+    {
+      "question": "Can staff still add phone bookings?",
+      "answer": "Yes. Staff can add bookings manually in the same system, so the calendar stays accurate."
+    }
+  ],
+  "canonicalPath": "/blog/online-appointment-booking-system/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/online-appointment-booking-system-og.jpg",
+  "sourceFile": "87-online-appointment-booking-system.md",
+  "missingLinks": []
+}

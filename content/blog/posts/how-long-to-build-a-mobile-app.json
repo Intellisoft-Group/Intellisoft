@@ -1,0 +1,61 @@
+{
+  "title": "How Long Does It Take to Build a Mobile App? Every Stage Explained",
+  "slug": "how-long-to-build-a-mobile-app",
+  "metaTitle": "How Long Does It Take to Build an App? Stages | Intellisoft",
+  "metaDescription": "How long does app development take? See each stage from discovery to launch, typical timelines by app type, and what speeds up or slows down a project.",
+  "excerpt": "How long does app development take? See each stage from discovery to launch, typical timelines by app type, and what speeds up or slows down a project.",
+  "category": "Software Solutions",
+  "categorySlug": "software-solutions",
+  "author": "Intellisoft Team",
+  "targetKeyword": "how long does it take to build an app",
+  "linksTo": [
+    "/enquiry?service=mobile-app-development",
+    "/services/mobile-app-development/",
+    "/services/mvp-product-development/",
+    "/services/software-testing-qa/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-07-28T05:00:00.000Z",
+  "updatedAt": "2023-07-28T05:00:00.000Z",
+  "readingTimeMin": 4,
+  "bodyHtml": "<h1>How Long Does It Take to Build a Mobile App? Every Stage Explained</h1>\n<p>&quot;How long will my app take?&quot; is one of the first questions every business owner asks. The honest answer is that it depends on what the app needs to do. A simple app can launch in a couple of months, while a complex platform with several user types can take much longer.</p>\n<p>This guide explains each stage of app development, typical timelines and what you can do to keep your project on schedule.</p>\n<h2>The six stages of app development</h2>\n<h3>1. Discovery and planning</h3>\n<p>The team understands your goals, users and features, then turns them into a clear scope. This stage produces a feature list, user journeys and a project plan.</p>\n<p><strong>Typical time:</strong> 1 to 3 weeks.</p>\n<h3>2. UI/UX design</h3>\n<p>Designers create wireframes (simple layouts), then full designs for every screen. You review and approve them before development starts, which avoids expensive changes later.</p>\n<p><strong>Typical time:</strong> 2 to 5 weeks.</p>\n<h3>3. Development</h3>\n<p>Developers build the app screens, the backend (server and database) and the admin panel. Work usually happens in short cycles called sprints, with a working version to review every one or two weeks.</p>\n<p><strong>Typical time:</strong> 6 to 20 weeks or more, depending on features.</p>\n<h3>4. Testing</h3>\n<p>Testers check every feature on real Android and iOS devices, different screen sizes and network conditions. They also check security, performance and edge cases. Good <a href=\"/services/software-testing-qa/\">testing and QA</a> runs alongside development, not just at the end.</p>\n<p><strong>Typical time:</strong> 2 to 4 weeks of focused testing, plus testing during development.</p>\n<h3>5. App store submission and launch</h3>\n<p>The app is prepared for Google Play and the Apple App Store with screenshots, descriptions and privacy details. Apple and Google review new apps before they go live. Review times vary, and an app can be sent back for changes.</p>\n<p><strong>Typical time:</strong> 1 to 2 weeks.</p>\n<h3>6. Support and improvements</h3>\n<p>After launch, the team fixes issues, monitors performance and adds features based on real user feedback.</p>\n<p><strong>Ongoing.</strong></p>\n<h2>Typical timelines by type of app</h2>\n<table>\n<thead>\n<tr>\n<th>Type of app</th>\n<th>Examples</th>\n<th>Typical total timeline</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Simple app</td>\n<td>Information app, simple booking, basic catalogue</td>\n<td>2 to 3 months</td>\n</tr>\n<tr>\n<td>Medium complexity</td>\n<td>Ordering, customer portal, loyalty, field staff app</td>\n<td>3 to 6 months</td>\n</tr>\n<tr>\n<td>Complex app</td>\n<td>Marketplace, multiple user types, real-time tracking, payments</td>\n<td>6 to 9 months or more</td>\n</tr>\n<tr>\n<td>MVP</td>\n<td>First version with only core features</td>\n<td>8 to 14 weeks</td>\n</tr>\n</tbody></table>\n<p>These are general ranges. Your real timeline depends on your features, integrations and how quickly decisions are made.</p>\n<h2>What slows app projects down</h2>\n<ul>\n<li><strong>Unclear or changing requirements.</strong> Every new idea mid-project adds time.</li>\n<li><strong>Slow feedback and approvals.</strong> A week&#39;s delay in approving designs becomes a week&#39;s delay in launch.</li>\n<li><strong>Missing content.</strong> Text, images, product data and policies are often left until the end.</li>\n<li><strong>Third-party integrations.</strong> Payment gateways, maps, SMS and ERP connections need accounts, approvals and testing.</li>\n<li><strong>App store rejections.</strong> Missing privacy details or unclear features can lead to resubmission.</li>\n</ul>\n<h2>How to get your app to market faster</h2>\n<ul>\n<li><strong>Start with an MVP.</strong> Launch the core features first and add more based on real use. Read more about our <a href=\"/services/mvp-product-development/\">MVP and product development</a> approach.</li>\n<li><strong>Write a clear brief</strong> with your users, main features and must-haves.</li>\n<li><strong>Name one decision-maker</strong> who can approve designs and answer questions quickly.</li>\n<li><strong>Prepare content and accounts early,</strong> including Google Play and Apple developer accounts in your company&#39;s name.</li>\n<li><strong>Use cross-platform development</strong> for Android and iOS where it suits your app.</li>\n</ul>\n<h2>A sample timeline for a medium-complexity app</h2>\n<table>\n<thead>\n<tr>\n<th>Weeks</th>\n<th>Stage</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>1 to 2</td>\n<td>Discovery and planning</td>\n</tr>\n<tr>\n<td>3 to 6</td>\n<td>Design</td>\n</tr>\n<tr>\n<td>5 to 18</td>\n<td>Development in two-week sprints</td>\n</tr>\n<tr>\n<td>8 to 20</td>\n<td>Testing alongside development</td>\n</tr>\n<tr>\n<td>19 to 21</td>\n<td>Final testing, store submission and launch</td>\n</tr>\n<tr>\n<td>22 onwards</td>\n<td>Support and improvements</td>\n</tr>\n</tbody></table>\n<p>Design and development overlap because developers can start on the backend while screens are being finalised.</p>\n<h2>How Intellisoft plans app timelines</h2>\n<p>At Intellisoft, our <a href=\"/services/mobile-app-development/\">mobile app development</a> projects start with a discovery stage, so the timeline we share is based on your actual features. You see working builds regularly, so there are no surprises at the end.</p>\n<p><strong>Want a realistic timeline for your app?</strong> Share your idea in our <a href=\"/enquiry?service=mobile-app-development\">Project Enquiry form</a> and we&#39;ll send a stage-by-stage plan.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Can an app be built in one month?</strong>\nOnly very simple apps with ready designs and content. Most business apps need at least two to three months to plan, design, build, test and publish properly.</p>\n<p><strong>Does building for both Android and iOS double the time?</strong>\nNot with cross-platform frameworks such as Flutter or React Native, which share most of the code. Native development for both platforms takes longer.</p>\n<p><strong>How long does Apple and Google review take?</strong>\nIt varies. Many apps are reviewed within a few days, but plan for possible resubmissions, especially for your first release.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/how-long-to-build-a-mobile-app-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/how-long-to-build-a-mobile-app-card.webp",
+    "card_jpg": "/assets/images/blog/how-long-to-build-a-mobile-app-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/how-long-to-build-a-mobile-app-og.webp",
+    "hero_jpg": "/assets/images/blog/how-long-to-build-a-mobile-app-og.jpg",
+    "alt": "Blog cover: How Long Does It Take to Build a Mobile App? Every Stage Explained"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/how-long-to-build-a-mobile-app-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/how-long-to-build-a-mobile-app-og.jpg\" alt=\"Blog cover: How Long Does It Take to Build a Mobile App? Every Stage Explained\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/how-long-to-build-a-mobile-app-card.webp",
+    "jpg": "/assets/images/blog/how-long-to-build-a-mobile-app-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: How Long Does It Take to Build a Mobile App? Every Stage Explained"
+  },
+  "faqs": [
+    {
+      "question": "Can an app be built in one month?",
+      "answer": "Only very simple apps with ready designs and content. Most business apps need at least two to three months to plan, design, build, test and publish properly."
+    },
+    {
+      "question": "Does building for both Android and iOS double the time?",
+      "answer": "Not with cross-platform frameworks such as Flutter or React Native, which share most of the code. Native development for both platforms takes longer."
+    },
+    {
+      "question": "How long does Apple and Google review take?",
+      "answer": "It varies. Many apps are reviewed within a few days, but plan for possible resubmissions, especially for your first release."
+    }
+  ],
+  "canonicalPath": "/blog/how-long-to-build-a-mobile-app/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/how-long-to-build-a-mobile-app-og.jpg",
+  "sourceFile": "19-how-long-to-build-a-mobile-app.md",
+  "missingLinks": []
+}

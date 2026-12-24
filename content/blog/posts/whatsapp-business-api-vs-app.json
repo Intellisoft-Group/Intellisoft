@@ -1,0 +1,62 @@
+{
+  "title": "WhatsApp Business API vs WhatsApp Business App: Which Do You Need?",
+  "slug": "whatsapp-business-api-vs-app",
+  "metaTitle": "WhatsApp Business API vs App: Which to Use? | Intellisoft",
+  "metaDescription": "Compare the WhatsApp Business app and the WhatsApp Business Platform (API) on features, team use, automation and cost, and choose the right one for you.",
+  "excerpt": "Compare the WhatsApp Business app and the WhatsApp Business Platform (API) on features, team use, automation and cost, and choose the right one for you.",
+  "category": "Comparisons",
+  "categorySlug": "comparisons",
+  "author": "Intellisoft Team",
+  "targetKeyword": "whatsapp business api",
+  "linksTo": [
+    "/blog/whatsapp-marketing-rules-best-practices/",
+    "/enquiry?service=ai-chatbot-agent-development",
+    "/platforms/whatsmark/",
+    "/services/ai-chatbot-agent-development/",
+    "/services/api-integration/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-08-05T05:00:00.000Z",
+  "updatedAt": "2023-08-05T05:00:00.000Z",
+  "readingTimeMin": 4,
+  "bodyHtml": "<h1>WhatsApp Business API vs WhatsApp Business App: Which Do You Need?</h1>\n<p>Most businesses in India start with the free WhatsApp Business app. It works well for a while. Then messages grow, more staff need to reply, and customers expect instant answers at all hours. That is usually when the WhatsApp Business Platform, often called the WhatsApp Business API, comes up.</p>\n<p>This guide explains the difference in plain language and helps you decide which one your business needs.</p>\n<h2>What is the WhatsApp Business app?</h2>\n<p>The WhatsApp Business app is a free app for small businesses. You install it on a phone, create a business profile and chat with customers directly.</p>\n<p><strong>Key features</strong></p>\n<ul>\n<li>Business profile with address, hours, website and description.</li>\n<li>Catalogue of products or services.</li>\n<li>Quick replies, greeting messages and away messages.</li>\n<li>Labels to organise chats.</li>\n<li>Broadcast lists (messages reach only people who have saved your number).</li>\n<li>Linked devices so a few team members can use the same account.</li>\n</ul>\n<p><strong>Best for:</strong> small businesses with a manageable number of chats, where one person or a small team replies manually.</p>\n<h2>What is the WhatsApp Business Platform (API)?</h2>\n<p>The WhatsApp Business Platform is Meta&#39;s solution for medium and large businesses. It has no app of its own. Instead, you connect it to a platform or software that your team uses to send and receive messages.</p>\n<p><strong>Key features</strong></p>\n<ul>\n<li>Many team members can reply from one number through a shared inbox.</li>\n<li>Automation and AI chatbots that answer customers 24/7.</li>\n<li>Approved template messages to start conversations with opted-in customers, even if they have not saved your number.</li>\n<li>Integration with your CRM, website, e-commerce store, booking or order systems.</li>\n<li>Interactive messages with buttons and lists.</li>\n<li>Campaign reports with delivery and read rates.</li>\n</ul>\n<p><strong>Best for:</strong> businesses with high message volumes, several team members, automation needs or integrations.</p>\n<h2>Side-by-side comparison</h2>\n<table>\n<thead>\n<tr>\n<th>Factor</th>\n<th>WhatsApp Business app</th>\n<th>WhatsApp Business Platform (API)</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Cost</td>\n<td>Free</td>\n<td>Charges per message by category, plus platform fees</td>\n</tr>\n<tr>\n<td>Setup</td>\n<td>Install on a phone</td>\n<td>Set up through a platform or provider</td>\n</tr>\n<tr>\n<td>Team use</td>\n<td>A few linked devices</td>\n<td>Many agents in a shared inbox</td>\n</tr>\n<tr>\n<td>Chatbots and automation</td>\n<td>Basic quick and away replies</td>\n<td>Full chatbots and workflows</td>\n</tr>\n<tr>\n<td>Bulk messages</td>\n<td>Broadcast to people who saved your number</td>\n<td>Approved templates to opted-in customers</td>\n</tr>\n<tr>\n<td>Integrations</td>\n<td>Very limited</td>\n<td>CRM, website, store, booking and more</td>\n</tr>\n<tr>\n<td>Reports</td>\n<td>Basic</td>\n<td>Detailed campaign and conversation reports</td>\n</tr>\n<tr>\n<td>Best for</td>\n<td>Small teams, low volume</td>\n<td>Growing teams, high volume, automation</td>\n</tr>\n</tbody></table>\n<h2>Signs you need the API</h2>\n<ul>\n<li>Your team misses or delays messages because there are too many.</li>\n<li>Several people need to reply from the same number.</li>\n<li>Customers message outside office hours and wait until morning.</li>\n<li>You want to send order updates, reminders or offers to many opted-in customers.</li>\n<li>You want WhatsApp enquiries to go straight into your CRM.</li>\n<li>You want to track response times and campaign results.</li>\n</ul>\n<h2>Things to know before moving to the API</h2>\n<ul>\n<li><strong>Use a number dedicated to the API.</strong> A number used on the API generally cannot be used in the normal WhatsApp app at the same time, so plan which number to use.</li>\n<li><strong>Opt-in is required</strong> for business-started messages.</li>\n<li><strong>Templates need approval</strong> from Meta before you can use them.</li>\n<li><strong>Follow WhatsApp&#39;s policies,</strong> or your number&#39;s quality rating and limits may be affected. Read our guide on <a href=\"/blog/whatsapp-marketing-rules-best-practices/\">WhatsApp marketing rules and best practices</a>.</li>\n</ul>\n<h2>How Intellisoft helps</h2>\n<p>Intellisoft&#39;s WhatsApp platform, <a href=\"/platforms/whatsmark/\">WhatsMark</a>, lets your team use the WhatsApp Business Platform through a shared inbox, approved campaigns and automation. We also build <a href=\"/services/ai-chatbot-agent-development/\">AI chatbots</a> for WhatsApp and connect WhatsApp with your CRM and other systems through <a href=\"/services/api-integration/\">API integration</a>.</p>\n<p><strong>Not sure if you need the API?</strong> Tell us how you use WhatsApp today in our <a href=\"/enquiry?service=ai-chatbot-agent-development\">Project Enquiry form</a> and we&#39;ll recommend the right option.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Is the WhatsApp Business API free?</strong>\nNo. Meta charges for certain messages based on their category, and the platform you use may charge its own fees. The WhatsApp Business app is free.</p>\n<p><strong>Can I keep using the WhatsApp Business app on the same number?</strong>\nGenerally, a number connected to the WhatsApp Business Platform cannot be used in the regular app at the same time. Many businesses use a separate number for the API.</p>\n<p><strong>Do small businesses need the API?</strong>\nNot always. If one person can comfortably manage your chats, the free app is enough. Move to the API when volume, team size or automation needs grow.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/whatsapp-business-api-vs-app-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/whatsapp-business-api-vs-app-card.webp",
+    "card_jpg": "/assets/images/blog/whatsapp-business-api-vs-app-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/whatsapp-business-api-vs-app-og.webp",
+    "hero_jpg": "/assets/images/blog/whatsapp-business-api-vs-app-og.jpg",
+    "alt": "Blog cover: WhatsApp Business API vs WhatsApp Business App: Which Do You Need?"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/whatsapp-business-api-vs-app-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/whatsapp-business-api-vs-app-og.jpg\" alt=\"Blog cover: WhatsApp Business API vs WhatsApp Business App: Which Do You Need?\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/whatsapp-business-api-vs-app-card.webp",
+    "jpg": "/assets/images/blog/whatsapp-business-api-vs-app-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: WhatsApp Business API vs WhatsApp Business App: Which Do You Need?"
+  },
+  "faqs": [
+    {
+      "question": "Is the WhatsApp Business API free?",
+      "answer": "No. Meta charges for certain messages based on their category, and the platform you use may charge its own fees. The WhatsApp Business app is free."
+    },
+    {
+      "question": "Can I keep using the WhatsApp Business app on the same number?",
+      "answer": "Generally, a number connected to the WhatsApp Business Platform cannot be used in the regular app at the same time. Many businesses use a separate number for the API."
+    },
+    {
+      "question": "Do small businesses need the API?",
+      "answer": "Not always. If one person can comfortably manage your chats, the free app is enough. Move to the API when volume, team size or automation needs grow."
+    }
+  ],
+  "canonicalPath": "/blog/whatsapp-business-api-vs-app/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/whatsapp-business-api-vs-app-og.jpg",
+  "sourceFile": "27-whatsapp-business-api-vs-app.md",
+  "missingLinks": []
+}

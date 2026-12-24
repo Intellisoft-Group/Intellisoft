@@ -1,0 +1,61 @@
+{
+  "title": "Branding Basics for New Companies: Logo, Website and Social Media",
+  "slug": "branding-basics-new-companies",
+  "metaTitle": "Branding Basics for New Companies | Intellisoft",
+  "metaDescription": "Build a professional brand from day one. Learn the branding basics every new company needs: name, logo, colours, voice, website and social media.",
+  "excerpt": "Build a professional brand from day one. Learn the branding basics every new company needs: name, logo, colours, voice, website and social media.",
+  "category": "Getting started",
+  "categorySlug": "getting-started",
+  "author": "Intellisoft Team",
+  "targetKeyword": "branding for new business",
+  "linksTo": [
+    "/enquiry?service=digital-marketing",
+    "/services/digital-marketing/",
+    "/services/ui-ux-design/",
+    "/services/website-development/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-08-30T05:00:00.000Z",
+  "updatedAt": "2023-08-30T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>Branding Basics for New Companies: Logo, Website and Social Media</h1>\n<p>Your brand is how people recognise and remember your business. It is more than a logo. It is the look, words and experience customers meet every time they see your website, visiting card, social media post or invoice.</p>\n<p>New companies do not need an expensive branding exercise. They need a clear, consistent foundation. This guide covers the basics.</p>\n<h2>1. Know what you stand for</h2>\n<p>Before designing anything, write down:</p>\n<ul>\n<li><strong>Who you serve:</strong> your ideal customers.</li>\n<li><strong>What you do:</strong> in one simple sentence.</li>\n<li><strong>Why you are different:</strong> what customers get from you that they do not get elsewhere.</li>\n<li><strong>Your values:</strong> how you want customers to feel when working with you.</li>\n</ul>\n<p>This guides every design and writing decision that follows.</p>\n<h2>2. Create a simple, versatile logo</h2>\n<p>A good logo:</p>\n<ul>\n<li>Works in colour, black and white.</li>\n<li>Is readable at small sizes, such as a social media profile picture or app icon.</li>\n<li>Has a wide (horizontal) version and a square version.</li>\n<li>Is original and does not imitate another brand.</li>\n</ul>\n<h2>3. Choose your brand colours</h2>\n<p>Pick one main colour, one or two supporting colours and neutral colours for text and backgrounds. Write down the exact colour codes so everyone uses the same shades.</p>\n<h2>4. Choose your fonts</h2>\n<p>Use one font for headings and one for body text. Make sure both are easy to read on screens and in print.</p>\n<h2>5. Define your brand voice</h2>\n<p>Decide how your brand sounds: for example, friendly and simple, or formal and expert. Use the same tone on your website, social media, emails and proposals.</p>\n<h2>6. Build a professional website</h2>\n<p>Your website is often the first place customers check. It should reflect your brand clearly and make it easy to contact you. Our <a href=\"/services/website-development/\">website development</a> team builds websites that turn your brand into enquiries.</p>\n<h2>7. Set up consistent social profiles</h2>\n<p>Use the same name, logo, description and contact details on every platform you choose. Choose platforms where your customers spend time, rather than being everywhere.</p>\n<h2>8. Create a simple brand guide</h2>\n<p>Put your logo files, colours, fonts, voice and examples into one short document. Share it with your team, designers and agencies so everything stays consistent.</p>\n<h2>Your branding checklist</h2>\n<table>\n<thead>\n<tr>\n<th>Item</th>\n<th>Done?</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Brand purpose, audience and difference written down</td>\n<td></td>\n</tr>\n<tr>\n<td>Logo in wide and square versions, colour and mono</td>\n<td></td>\n</tr>\n<tr>\n<td>Brand colours with exact codes</td>\n<td></td>\n</tr>\n<tr>\n<td>Heading and body fonts</td>\n<td></td>\n</tr>\n<tr>\n<td>Brand voice described</td>\n<td></td>\n</tr>\n<tr>\n<td>Website reflecting the brand</td>\n<td></td>\n</tr>\n<tr>\n<td>Consistent social profiles</td>\n<td></td>\n</tr>\n<tr>\n<td>Short brand guide shared with the team</td>\n<td></td>\n</tr>\n</tbody></table>\n<h2>Common mistakes</h2>\n<ul>\n<li>Changing colours, fonts or logo versions from one post to the next.</li>\n<li>Copying a competitor&#39;s look.</li>\n<li>Logos that are unreadable at small sizes.</li>\n<li>Different business descriptions on different platforms.</li>\n</ul>\n<h2>How Intellisoft helps new brands</h2>\n<p>At Intellisoft, our <a href=\"/services/ui-ux-design/\">UI/UX design</a> team helps new companies create a clear visual identity for their website and apps, and our <a href=\"/services/digital-marketing/\">digital marketing</a> team keeps your brand consistent across social media and campaigns.</p>\n<p><strong>Building a new brand?</strong> Share your plans in our <a href=\"/enquiry?service=digital-marketing\">Project Enquiry form</a>.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Do I need a logo before launching my website?</strong>\nIt helps. Even a simple, professional logo makes your website and profiles look more trustworthy.</p>\n<p><strong>How much should a new company spend on branding?</strong>\nStart with the essentials: logo, colours, fonts and a brand guide. You can refine your brand as the business grows.</p>\n<p><strong>Should I trademark my brand name?</strong>\nIt is worth considering, especially if you plan to grow. Speak to a trademark professional about your options.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/branding-basics-new-companies-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/branding-basics-new-companies-card.webp",
+    "card_jpg": "/assets/images/blog/branding-basics-new-companies-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/branding-basics-new-companies-og.webp",
+    "hero_jpg": "/assets/images/blog/branding-basics-new-companies-og.jpg",
+    "alt": "Blog cover: Branding Basics for New Companies: Logo, Website and Social Media"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/branding-basics-new-companies-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/branding-basics-new-companies-og.jpg\" alt=\"Blog cover: Branding Basics for New Companies: Logo, Website and Social Media\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/branding-basics-new-companies-card.webp",
+    "jpg": "/assets/images/blog/branding-basics-new-companies-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: Branding Basics for New Companies: Logo, Website and Social Media"
+  },
+  "faqs": [
+    {
+      "question": "Do I need a logo before launching my website?",
+      "answer": "It helps. Even a simple, professional logo makes your website and profiles look more trustworthy."
+    },
+    {
+      "question": "How much should a new company spend on branding?",
+      "answer": "Start with the essentials: logo, colours, fonts and a brand guide. You can refine your brand as the business grows."
+    },
+    {
+      "question": "Should I trademark my brand name?",
+      "answer": "It is worth considering, especially if you plan to grow. Speak to a trademark professional about your options."
+    }
+  ],
+  "canonicalPath": "/blog/branding-basics-new-companies/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/branding-basics-new-companies-og.jpg",
+  "sourceFile": "52-branding-basics-new-companies.md",
+  "missingLinks": []
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Why Your Website Needs Regular Maintenance",
+  "slug": "why-website-needs-regular-maintenance",
+  "metaTitle": "Why Your Website Needs Regular Maintenance | Intellisoft",
+  "metaDescription": "A website is not a one-time project. Learn what website maintenance includes, what happens without it, and a simple weekly, monthly and yearly checklist.",
+  "excerpt": "A website is not a one-time project. Learn what website maintenance includes, what happens without it, and a simple weekly, monthly and yearly checklist.",
+  "category": "Support & Maintenance",
+  "categorySlug": "support-and-maintenance",
+  "author": "Intellisoft Team",
+  "targetKeyword": "website maintenance services",
+  "linksTo": [
+    "/enquiry?service=application-maintenance-support",
+    "/services/annual-maintenance-contract/",
+    "/services/application-maintenance-support/",
+    "/services/backup-disaster-recovery/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-08-27T05:00:00.000Z",
+  "updatedAt": "2023-08-27T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>Why Your Website Needs Regular Maintenance</h1>\n<p>Many businesses treat their website as a one-time project: build it, launch it and forget it. But a website is more like a vehicle. Without regular care, it slows down, breaks and becomes unsafe.</p>\n<p>This guide explains what website maintenance includes, what happens without it, and a simple checklist to keep your website healthy.</p>\n<h2>What happens without maintenance</h2>\n<ul>\n<li><strong>Security risks:</strong> outdated software, themes and plugins are a common way websites get hacked.</li>\n<li><strong>Broken features:</strong> forms stop sending, payments fail and links break.</li>\n<li><strong>Slower speed:</strong> images, plugins and databases build up over time.</li>\n<li><strong>Lost enquiries:</strong> if a form breaks, you may not notice for weeks.</li>\n<li><strong>Falling rankings:</strong> slow, broken or insecure websites perform worse in search.</li>\n<li><strong>Outdated content:</strong> old prices, services or contact details confuse customers.</li>\n</ul>\n<h2>What website maintenance includes</h2>\n<h3>Security</h3>\n<p>Software, theme and plugin updates, security monitoring, firewall rules and SSL certificate renewal.</p>\n<h3>Backups</h3>\n<p>Regular, automatic backups stored safely off the server, and tested restores. See our <a href=\"/services/backup-disaster-recovery/\">backup and disaster recovery</a> service.</p>\n<h3>Performance</h3>\n<p>Speed checks, image optimisation, caching and database clean-up.</p>\n<h3>Functionality</h3>\n<p>Testing forms, payments, bookings and integrations to make sure they work.</p>\n<h3>Content updates</h3>\n<p>Updating services, team details, prices, offers and contact information.</p>\n<h3>SEO health</h3>\n<p>Checking for broken links, indexing issues and errors in Google Search Console.</p>\n<h3>Uptime monitoring</h3>\n<p>Alerts when the website goes down, so problems are fixed quickly.</p>\n<h2>Maintenance checklist</h2>\n<table>\n<thead>\n<tr>\n<th>How often</th>\n<th>Tasks</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Weekly</td>\n<td>Check uptime, test key forms, review security alerts</td>\n</tr>\n<tr>\n<td>Monthly</td>\n<td>Apply updates, check backups, review speed, fix broken links, check Search Console</td>\n</tr>\n<tr>\n<td>Quarterly</td>\n<td>Test a backup restore, review content, check analytics and conversions</td>\n</tr>\n<tr>\n<td>Yearly</td>\n<td>Renew domain and SSL, review hosting, plan design and content improvements</td>\n</tr>\n</tbody></table>\n<h2>In-house or outsourced?</h2>\n<p>Some businesses have a team member handle content updates, while a technology partner handles security, updates, backups and technical fixes. An annual maintenance contract (AMC) gives you predictable support with agreed response times.</p>\n<h2>Signs your website needs attention now</h2>\n<ul>\n<li>It has not been updated in months.</li>\n<li>You are not sure when the last backup was taken.</li>\n<li>Forms have not been tested recently.</li>\n<li>The website feels slower than before.</li>\n<li>Google Search Console shows errors.</li>\n</ul>\n<h2>How Intellisoft keeps websites healthy</h2>\n<p>At Intellisoft, our <a href=\"/services/application-maintenance-support/\">maintenance and support</a> service covers security updates, backups, performance, uptime monitoring, testing and content changes. Our <a href=\"/services/annual-maintenance-contract/\">annual maintenance contracts</a> give you a clear scope and response times, so your website stays fast, secure and ready to bring enquiries.</p>\n<p><strong>Is your website looked after?</strong> Share your website in our <a href=\"/enquiry?service=application-maintenance-support\">Project Enquiry form</a> and we&#39;ll suggest a maintenance plan.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>How often should a website be updated?</strong>\nSecurity and software updates should be applied as soon as they are tested and available, typically checked at least monthly. Content should be reviewed regularly.</p>\n<p><strong>Can I maintain my website myself?</strong>\nYou can handle content updates if your website has an easy admin panel. Security, backups and technical updates are usually better handled by specialists.</p>\n<p><strong>What happens if my website gets hacked?</strong>\nAct quickly: restore from a clean backup, fix the weakness and change all passwords. Regular maintenance makes this far less likely.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/why-website-needs-regular-maintenance-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/why-website-needs-regular-maintenance-card.webp",
+    "card_jpg": "/assets/images/blog/why-website-needs-regular-maintenance-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/why-website-needs-regular-maintenance-og.webp",
+    "hero_jpg": "/assets/images/blog/why-website-needs-regular-maintenance-og.jpg",
+    "alt": "Blog cover: Why Your Website Needs Regular Maintenance"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/why-website-needs-regular-maintenance-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/why-website-needs-regular-maintenance-og.jpg\" alt=\"Blog cover: Why Your Website Needs Regular Maintenance\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/why-website-needs-regular-maintenance-card.webp",
+    "jpg": "/assets/images/blog/why-website-needs-regular-maintenance-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: Why Your Website Needs Regular Maintenance"
+  },
+  "faqs": [
+    {
+      "question": "How often should a website be updated?",
+      "answer": "Security and software updates should be applied as soon as they are tested and available, typically checked at least monthly. Content should be reviewed regularly."
+    },
+    {
+      "question": "Can I maintain my website myself?",
+      "answer": "You can handle content updates if your website has an easy admin panel. Security, backups and technical updates are usually better handled by specialists."
+    },
+    {
+      "question": "What happens if my website gets hacked?",
+      "answer": "Act quickly: restore from a clean backup, fix the weakness and change all passwords. Regular maintenance makes this far less likely."
+    }
+  ],
+  "canonicalPath": "/blog/why-website-needs-regular-maintenance/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/why-website-needs-regular-maintenance-og.jpg",
+  "sourceFile": "49-why-website-needs-regular-maintenance.md",
+  "missingLinks": []
+}

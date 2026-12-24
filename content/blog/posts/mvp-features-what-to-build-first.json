@@ -1,0 +1,62 @@
+{
+  "title": "MVP Features: What to Build First and What to Leave Out",
+  "slug": "mvp-features-what-to-build-first",
+  "metaTitle": "MVP Features: What to Build First | Intellisoft",
+  "metaDescription": "Choosing MVP features is hard. Use these simple methods to decide what to build first, what to leave out and how to launch a focused first version faster.",
+  "excerpt": "Choosing MVP features is hard. Use these simple methods to decide what to build first, what to leave out and how to launch a focused first version faster.",
+  "category": "Software Solutions",
+  "categorySlug": "software-solutions",
+  "author": "Intellisoft Team",
+  "targetKeyword": "mvp features",
+  "linksTo": [
+    "/blog/what-is-an-mvp-how-to-build-one/",
+    "/enquiry?service=mvp-product-development",
+    "/services/mobile-app-development/",
+    "/services/mvp-product-development/",
+    "/services/ui-ux-design/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-08-20T05:00:00.000Z",
+  "updatedAt": "2023-08-20T05:00:00.000Z",
+  "readingTimeMin": 4,
+  "bodyHtml": "<h1>MVP Features: What to Build First and What to Leave Out</h1>\n<p>The hardest part of building a minimum viable product (MVP) is not the code. It is deciding what not to build. Every founder has a long list of ideas, and every feature feels important. But an MVP with too many features takes longer, costs more and teaches you less.</p>\n<p>This guide gives you simple methods to choose the right features for your first version.</p>\n<h2>What an MVP is for</h2>\n<p>An MVP is the smallest version of your product that solves the core problem for real users, so you can learn whether people want it and how they use it. It is not a cheap or broken product. It is a focused one. For the basics, see <a href=\"/blog/what-is-an-mvp-how-to-build-one/\">What is an MVP and how to build one</a>.</p>\n<h2>Step 1: Write the core problem in one sentence</h2>\n<p>For example: &quot;Small clinics struggle to manage appointments and reminders.&quot; Every MVP feature must help solve this problem.</p>\n<h2>Step 2: Map the main user journey</h2>\n<p>List the steps a user must take to get value. For the clinic example:</p>\n<ol>\n<li>The patient chooses a doctor and time slot.</li>\n<li>The patient confirms with a phone number.</li>\n<li>The clinic sees the booking.</li>\n<li>The patient gets a reminder.</li>\n</ol>\n<p>Any feature that is not needed for this journey is a candidate to leave out.</p>\n<h2>Step 3: Sort features with MoSCoW</h2>\n<table>\n<thead>\n<tr>\n<th>Group</th>\n<th>Meaning</th>\n<th>Clinic example</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Must have</td>\n<td>Product does not work without it</td>\n<td>Booking, confirmation, clinic view, reminders</td>\n</tr>\n<tr>\n<td>Should have</td>\n<td>Important, but can follow soon</td>\n<td>Online payments, rescheduling</td>\n</tr>\n<tr>\n<td>Could have</td>\n<td>Nice to have</td>\n<td>Doctor ratings, health tips</td>\n</tr>\n<tr>\n<td>Won&#39;t have (yet)</td>\n<td>Not in this version</td>\n<td>Video consultations, multiple languages</td>\n</tr>\n</tbody></table>\n<p>Your MVP is the &quot;Must have&quot; list, plus at most one or two &quot;Should have&quot; features.</p>\n<h2>Step 4: Score by value and effort</h2>\n<p>For each feature, ask:</p>\n<ul>\n<li><strong>Value:</strong> How much does it help users get the core benefit?</li>\n<li><strong>Effort:</strong> How long will it take to design and build?</li>\n</ul>\n<p>Build high-value, low-effort features first. Question high-effort features carefully.</p>\n<h2>Features to usually leave out of an MVP</h2>\n<ul>\n<li>Complex dashboards and analytics.</li>\n<li>Many user roles and permissions.</li>\n<li>Multiple languages.</li>\n<li>Social features, such as comments and sharing.</li>\n<li>Advanced settings and customisation.</li>\n<li>Building for every platform at once.</li>\n<li>Automation that you can do manually at first.</li>\n</ul>\n<h2>Features you should not skip</h2>\n<ul>\n<li><strong>A smooth core journey.</strong> Users must be able to complete the main task easily.</li>\n<li><strong>Basic security,</strong> such as secure login and data protection.</li>\n<li><strong>A simple admin panel</strong> to manage users and data.</li>\n<li><strong>Analytics</strong> to see how people use the product.</li>\n<li><strong>A way to collect feedback.</strong></li>\n</ul>\n<h2>Do things manually first</h2>\n<p>Many successful products started with manual work behind the scenes. Instead of building automatic matching, billing or reporting, your team handles it by hand until you know exactly what to automate.</p>\n<h2>Signs your MVP scope is too big</h2>\n<ul>\n<li>The launch date keeps moving.</li>\n<li>You cannot explain the product in one sentence.</li>\n<li>Many features serve users you have not spoken to.</li>\n<li>You are building for &quot;what if&quot; scenarios.</li>\n</ul>\n<h2>After launch</h2>\n<p>Watch what users actually do. Features they ask for repeatedly, and steps where they get stuck, tell you what to build next. Plan your next release based on data, not guesses.</p>\n<h2>How Intellisoft helps you scope your MVP</h2>\n<p>At Intellisoft, our <a href=\"/services/mvp-product-development/\">MVP and product development</a> process starts with a scoping workshop where we map user journeys, sort features and agree on a focused first version. Our <a href=\"/services/ui-ux-design/\">UI/UX design</a> team creates prototypes you can test before development, and we build <a href=\"/services/mobile-app-development/\">mobile apps</a> and web products that are ready to grow.</p>\n<p><strong>Need help choosing your MVP features?</strong> Share your idea in our <a href=\"/enquiry?service=mvp-product-development\">Project Enquiry form</a> and we&#39;ll help you define the first version.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>How many features should an MVP have?</strong>\nThere is no fixed number. It should have only the features needed for users to complete the core journey and get real value.</p>\n<p><strong>Will a small MVP make my product look weak?</strong>\nNot if the core journey works well. Users value a product that solves their problem simply over one with many half-finished features.</p>\n<p><strong>When should I add more features?</strong>\nAfter real users have used the MVP and you have data on what they need most.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/mvp-features-what-to-build-first-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/mvp-features-what-to-build-first-card.webp",
+    "card_jpg": "/assets/images/blog/mvp-features-what-to-build-first-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/mvp-features-what-to-build-first-og.webp",
+    "hero_jpg": "/assets/images/blog/mvp-features-what-to-build-first-og.jpg",
+    "alt": "Blog cover: MVP Features: What to Build First and What to Leave Out"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/mvp-features-what-to-build-first-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/mvp-features-what-to-build-first-og.jpg\" alt=\"Blog cover: MVP Features: What to Build First and What to Leave Out\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/mvp-features-what-to-build-first-card.webp",
+    "jpg": "/assets/images/blog/mvp-features-what-to-build-first-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: MVP Features: What to Build First and What to Leave Out"
+  },
+  "faqs": [
+    {
+      "question": "How many features should an MVP have?",
+      "answer": "There is no fixed number. It should have only the features needed for users to complete the core journey and get real value."
+    },
+    {
+      "question": "Will a small MVP make my product look weak?",
+      "answer": "Not if the core journey works well. Users value a product that solves their problem simply over one with many half-finished features."
+    },
+    {
+      "question": "When should I add more features?",
+      "answer": "After real users have used the MVP and you have data on what they need most."
+    }
+  ],
+  "canonicalPath": "/blog/mvp-features-what-to-build-first/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/mvp-features-what-to-build-first-og.jpg",
+  "sourceFile": "42-mvp-features-what-to-build-first.md",
+  "missingLinks": []
+}

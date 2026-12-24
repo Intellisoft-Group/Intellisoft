@@ -1,0 +1,211 @@
+import fs from "node:fs";
+import path from "node:path";
+import { eq } from "drizzle-orm";
+import { getDb, schema } from "@/db";
+import { slugify } from "@/lib/blog";
+import { getSetting } from "@/lib/workspace-settings";
+
+const ROOT = process.cwd();
+const POSTS_DIR = path.join(ROOT, "content", "blog", "posts");
+const INDEX_PATH = path.join(ROOT, "content", "blog", "index.json");
+
+type SyncPost = {
+  id: number;
+  title: string;
+  slug: string;
+  excerpt: string | null;
+  bodyHtml: string;
+  readingTimeMin: number;
+  status: "draft" | "published";
+  seoTitle: string | null;
+  seoDescription: string | null;
+  coverPath: string | null;
+  publishedAt: Date | null;
+  updatedAt: Date;
+  categoryId: number | null;
+  authorName?: string | null;
+  categoryName?: string | null;
+  categorySlug?: string | null;
+  tagNames?: string[];
+};
+
+function ensureDirs() {
+  fs.mkdirSync(POSTS_DIR, { recursive: true });
+}
+
+function coverToImages(coverPath: string | null, title: string) {
+  if (!coverPath) return {};
+  const alt = `Blog cover: ${title}`;
+  return {
+    featuredImage: {
+      og_image: coverPath.startsWith("http") ? coverPath : `https://www.intellisoft.in${coverPath}`,
+      card_jpg: coverPath,
+      card_webp: coverPath.endsWith(".webp") ? coverPath : undefined,
+      hero_jpg: coverPath,
+      alt,
+    },
+    featuredHtml: `<picture><img src="${coverPath}" alt="${alt.replace(/"/g, "&quot;")}" width="1200" height="630" fetchpriority="high" decoding="async"></picture>`,
+    cardImage: {
+      jpg: coverPath,
+      webp: coverPath.endsWith(".webp") ? coverPath : undefined,
+      width: 800,
+      height: 500,
+      alt,
+    },
+    ogImage: coverPath,
+  };
+}
+
+export function writeBlogPostFile(post: SyncPost): void {
+  ensureDirs();
+  const category = post.categoryName || "Insights";
+  const categorySlug = post.categorySlug || slugify(category);
+  const publishedAt = (post.publishedAt || post.updatedAt).toISOString();
+  const images = coverToImages(post.coverPath, post.title);
+
+  const filePost = {
+    title: post.title,
+    slug: post.slug,
+    metaTitle: post.seoTitle || `${post.title} | Intellisoft`,
+    metaDescription: post.seoDescription || post.excerpt || "",
+    excerpt: post.excerpt || post.seoDescription || "",
+    category,
+    categorySlug,
+    author: post.authorName || "Intellisoft Team",
+    status: post.status,
+    noindex: false,
+    publishedAt,
+    updatedAt: post.updatedAt.toISOString(),
+    readingTimeMin: post.readingTimeMin || 1,
+    bodyHtml: post.bodyHtml,
+    tags: post.tagNames || [],
+    ...images,
+    canonicalPath: `blog/${post.slug}/`,
+  };
+
+  fs.writeFileSync(path.join(POSTS_DIR, `${post.slug}.json`), JSON.stringify(filePost, null, 2) + "\n", "utf8");
+}
+
+export function removeBlogPostFile(slug: string): void {
+  const file = path.join(POSTS_DIR, `${slug}.json`);
+  if (fs.existsSync(file)) fs.unlinkSync(file);
+}
+
+export function rebuildBlogIndexFromFiles(): void {
+  ensureDirs();
+  const files = fs.readdirSync(POSTS_DIR).filter((f) => f.endsWith(".json"));
+  const posts: Record<string, unknown>[] = [];
+  const catMap = new Map<string, string>();
+
+  for (const file of files) {
+    try {
+      const raw = JSON.parse(fs.readFileSync(path.join(POSTS_DIR, file), "utf8"));
+      if (!raw?.slug) continue;
+      const category = String(raw.category || "Insights");
+      const categorySlug = String(raw.categorySlug || slugify(category));
+      catMap.set(categorySlug, category);
+      posts.push({
+        slug: raw.slug,
+        title: raw.title,
+        metaTitle: raw.metaTitle,
+        metaDescription: raw.metaDescription,
+        excerpt: raw.excerpt,
+        category,
+        categorySlug,
+        author: raw.author || "Intellisoft Team",
+        status: raw.status === "published" ? "published" : "draft",
+        noindex: Boolean(raw.noindex),
+        publishedAt: raw.publishedAt,
+        readingTimeMin: raw.readingTimeMin || 1,
+        cardImage: raw.cardImage,
+        ogImage: raw.ogImage || raw.featuredImage?.og_image,
+        linksTo: raw.linksTo,
+        canonicalPath: raw.canonicalPath || `blog/${raw.slug}/`,
+      });
+    } catch {
+      /* skip bad file */
+    }
+  }
+
+  posts.sort((a, b) => {
+    const ta = new Date(String(a.publishedAt || 0)).getTime();
+    const tb = new Date(String(b.publishedAt || 0)).getTime();
+    return tb - ta;
+  });
+
+  const published = posts.filter((p) => p.status === "published").length;
+  const index = {
+    generatedAt: new Date().toISOString(),
+    author: "Intellisoft Team",
+    total: posts.length,
+    published,
+    drafts: posts.length - published,
+    categories: Array.from(catMap.entries())
+      .map(([slug, name]) => ({ slug, name }))
+      .sort((a, b) => a.name.localeCompare(b.name)),
+    posts,
+  };
+
+  fs.writeFileSync(INDEX_PATH, JSON.stringify(index, null, 2) + "\n", "utf8");
+}
+
+/** Load a workspace post with joins and sync to content/blog files. */
+export async function syncWorkspacePostToFiles(postId: number): Promise<void> {
+  const db = getDb();
+  if (!db) return;
+
+  const [row] = await db
+    .select({
+      id: schema.workspaceBlogPosts.id,
+      title: schema.workspaceBlogPosts.title,
+      slug: schema.workspaceBlogPosts.slug,
+      excerpt: schema.workspaceBlogPosts.excerpt,
+      bodyHtml: schema.workspaceBlogPosts.bodyHtml,
+      readingTimeMin: schema.workspaceBlogPosts.readingTimeMin,
+      status: schema.workspaceBlogPosts.status,
+      seoTitle: schema.workspaceBlogPosts.seoTitle,
+      seoDescription: schema.workspaceBlogPosts.seoDescription,
+      coverPath: schema.workspaceBlogPosts.coverPath,
+      publishedAt: schema.workspaceBlogPosts.publishedAt,
+      updatedAt: schema.workspaceBlogPosts.updatedAt,
+      categoryId: schema.workspaceBlogPosts.categoryId,
+      categoryName: schema.workspaceBlogCategories.name,
+      categorySlug: schema.workspaceBlogCategories.slug,
+      authorName: schema.workspaceUsers.name,
+    })
+    .from(schema.workspaceBlogPosts)
+    .leftJoin(
+      schema.workspaceBlogCategories,
+      eq(schema.workspaceBlogPosts.categoryId, schema.workspaceBlogCategories.id)
+    )
+    .leftJoin(schema.workspaceUsers, eq(schema.workspaceBlogPosts.authorId, schema.workspaceUsers.id))
+    .where(eq(schema.workspaceBlogPosts.id, postId))
+    .limit(1);
+
+  if (!row) return;
+
+  const tagRows = await db
+    .select({ name: schema.workspaceBlogTags.name })
+    .from(schema.workspaceBlogPostTags)
+    .innerJoin(schema.workspaceBlogTags, eq(schema.workspaceBlogPostTags.tagId, schema.workspaceBlogTags.id))
+    .where(eq(schema.workspaceBlogPostTags.postId, postId));
+
+  const defaultAuthor = (await getSetting("blog_default_author")).trim();
+  const authorName = row.authorName || defaultAuthor || "Intellisoft Team";
+
+  if (row.status === "published") {
+    writeBlogPostFile({
+      ...row,
+      authorName,
+      tagNames: tagRows.map((t) => t.name),
+    });
+  } else {
+    removeBlogPostFile(row.slug);
+  }
+  rebuildBlogIndexFromFiles();
+}
+
+export async function unsyncWorkspacePostFile(slug: string): Promise<void> {
+  removeBlogPostFile(slug);
+  rebuildBlogIndexFromFiles();
+}

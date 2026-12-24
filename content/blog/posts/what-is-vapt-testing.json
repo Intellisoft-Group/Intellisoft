@@ -1,0 +1,61 @@
+{
+  "title": "What Is VAPT Testing and Does Your Business Need It?",
+  "slug": "what-is-vapt-testing",
+  "metaTitle": "What Is VAPT Testing? | Intellisoft",
+  "metaDescription": "VAPT explained simply: what vulnerability assessment and penetration testing are, how they differ, when your business needs them and what a test includes.",
+  "excerpt": "VAPT explained simply: what vulnerability assessment and penetration testing are, how they differ, when your business needs them and what a test includes.",
+  "category": "Digital Transformation",
+  "categorySlug": "digital-transformation",
+  "author": "Intellisoft Team",
+  "targetKeyword": "vapt testing",
+  "linksTo": [
+    "/enquiry?service=cybersecurity",
+    "/services/cybersecurity/",
+    "/services/it-infrastructure-audit/",
+    "/services/software-testing-qa/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-09-08T05:00:00.000Z",
+  "updatedAt": "2023-09-08T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>What Is VAPT Testing and Does Your Business Need It?</h1>\n<p>VAPT stands for Vulnerability Assessment and Penetration Testing. It is a security check that finds weaknesses in your website, apps, servers and network before attackers do. Clients, partners and regulators increasingly ask for it, especially when you handle customer data or payments.</p>\n<h2>Vulnerability assessment vs penetration testing</h2>\n<table>\n<thead>\n<tr>\n<th>Factor</th>\n<th>Vulnerability assessment</th>\n<th>Penetration testing</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Goal</td>\n<td>Find and list known weaknesses</td>\n<td>Try to exploit weaknesses like a real attacker</td>\n</tr>\n<tr>\n<td>Method</td>\n<td>Mostly automated scanning, reviewed by experts</td>\n<td>Manual, expert-led testing</td>\n</tr>\n<tr>\n<td>Depth</td>\n<td>Broad</td>\n<td>Deep</td>\n</tr>\n<tr>\n<td>Output</td>\n<td>List of issues ranked by risk</td>\n<td>Proof of what an attacker could actually do</td>\n</tr>\n<tr>\n<td>Frequency</td>\n<td>Often regularly, such as quarterly</td>\n<td>Usually yearly or after major changes</td>\n</tr>\n</tbody></table>\n<p>Together, they show both what is weak and how serious it really is.</p>\n<h2>What a VAPT can cover</h2>\n<ul>\n<li><strong>Websites and web applications:</strong> login, forms, payments, admin panels.</li>\n<li><strong>Mobile apps:</strong> data storage, APIs, authentication.</li>\n<li><strong>APIs:</strong> access controls and data exposure.</li>\n<li><strong>Servers and cloud:</strong> configuration, open ports, outdated software.</li>\n<li><strong>Internal network:</strong> devices, Wi-Fi and access between systems.</li>\n</ul>\n<h2>When your business needs VAPT</h2>\n<ul>\n<li>Before launching a new website, app or portal that handles personal data or payments.</li>\n<li>After major changes to your systems.</li>\n<li>When a client, partner or tender asks for a security report.</li>\n<li>When regulations or industry standards require it.</li>\n<li>At least once a year for important systems.</li>\n</ul>\n<h2>How a VAPT works</h2>\n<ol>\n<li><strong>Scope:</strong> agree which systems are tested and how.</li>\n<li><strong>Information gathering:</strong> understand the systems and how they work.</li>\n<li><strong>Scanning:</strong> find known weaknesses.</li>\n<li><strong>Manual testing:</strong> try to exploit the most important weaknesses safely.</li>\n<li><strong>Report:</strong> list each issue with risk level, evidence and how to fix it.</li>\n<li><strong>Fix:</strong> your team or partner resolves the issues.</li>\n<li><strong>Retest:</strong> confirm the fixes work.</li>\n</ol>\n<h2>What to look for in a VAPT provider</h2>\n<ul>\n<li>Clear scope and written permission before testing.</li>\n<li>Experienced testers and a recognised methodology.</li>\n<li>A report your team can act on, not just a scanner dump.</li>\n<li>Retesting after fixes.</li>\n<li>Confidential handling of your data and findings.</li>\n</ul>\n<p>Some clients and government bodies may ask specifically for an audit by a CERT-In empanelled organisation, so check what your client or regulator requires.</p>\n<h2>How Intellisoft helps</h2>\n<p>At Intellisoft, our <a href=\"/services/cybersecurity/\">cybersecurity services</a> help businesses prepare for and act on security testing: reviewing systems, fixing weaknesses and strengthening security. An <a href=\"/services/it-infrastructure-audit/\">IT infrastructure audit</a> is a good first step, and our <a href=\"/services/software-testing-qa/\">testing and QA</a> team builds security checks into development.</p>\n<p><strong>Need to secure your systems?</strong> Tell us what you want tested in our <a href=\"/enquiry?service=cybersecurity\">Project Enquiry form</a>.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Is VAPT required by law in India?</strong>\nIt depends on your industry and clients. Some regulators, contracts and tenders require security audits. Check the rules that apply to your business.</p>\n<p><strong>Will VAPT disrupt my live website?</strong>\nGood testers plan carefully to avoid disruption, and some tests can run on a staging copy.</p>\n<p><strong>How often should we do VAPT?</strong>\nAt least yearly for important systems, and after major changes.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/what-is-vapt-testing-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/what-is-vapt-testing-card.webp",
+    "card_jpg": "/assets/images/blog/what-is-vapt-testing-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/what-is-vapt-testing-og.webp",
+    "hero_jpg": "/assets/images/blog/what-is-vapt-testing-og.jpg",
+    "alt": "Blog cover: What Is VAPT Testing and Does Your Business Need It?"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/what-is-vapt-testing-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/what-is-vapt-testing-og.jpg\" alt=\"Blog cover: What Is VAPT Testing and Does Your Business Need It?\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/what-is-vapt-testing-card.webp",
+    "jpg": "/assets/images/blog/what-is-vapt-testing-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: What Is VAPT Testing and Does Your Business Need It?"
+  },
+  "faqs": [
+    {
+      "question": "Is VAPT required by law in India?",
+      "answer": "It depends on your industry and clients. Some regulators, contracts and tenders require security audits. Check the rules that apply to your business."
+    },
+    {
+      "question": "Will VAPT disrupt my live website?",
+      "answer": "Good testers plan carefully to avoid disruption, and some tests can run on a staging copy."
+    },
+    {
+      "question": "How often should we do VAPT?",
+      "answer": "At least yearly for important systems, and after major changes."
+    }
+  ],
+  "canonicalPath": "/blog/what-is-vapt-testing/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/what-is-vapt-testing-og.jpg",
+  "sourceFile": "61-what-is-vapt-testing.md",
+  "missingLinks": []
+}

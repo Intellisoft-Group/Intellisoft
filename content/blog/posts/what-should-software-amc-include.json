@@ -1,0 +1,61 @@
+{
+  "title": "What Should a Software AMC Include? A Checklist",
+  "slug": "what-should-software-amc-include",
+  "metaTitle": "What Should a Software AMC Include? Checklist | Intellisoft",
+  "metaDescription": "Signing an annual maintenance contract for your website, app or software? See what an AMC should include and the questions to ask before signing.",
+  "excerpt": "Signing an annual maintenance contract for your website, app or software? See what an AMC should include and the questions to ask before signing.",
+  "category": "Support & Maintenance",
+  "categorySlug": "support-and-maintenance",
+  "author": "Intellisoft Team",
+  "targetKeyword": "software amc",
+  "linksTo": [
+    "/enquiry?service=annual-maintenance-contract",
+    "/services/annual-maintenance-contract/",
+    "/services/application-maintenance-support/",
+    "/services/bug-fixing/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-09-16T05:00:00.000Z",
+  "updatedAt": "2023-09-16T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>What Should a Software AMC Include? A Checklist</h1>\n<p>An annual maintenance contract (AMC) keeps your website, app or business software secure, working and up to date after launch. But AMCs vary widely. Some cover only bug fixes. Others include updates, monitoring, backups and small changes. Knowing what to look for avoids surprises.</p>\n<h2>What a good software AMC includes</h2>\n<h3>1. Bug fixing</h3>\n<p>Fixing errors and things that stop working, with clear priority levels. See our <a href=\"/services/bug-fixing/\">bug fixing</a> service.</p>\n<h3>2. Security updates</h3>\n<p>Updating frameworks, libraries, plugins and servers to fix known vulnerabilities.</p>\n<h3>3. Compatibility updates</h3>\n<p>Keeping the software working with new browser, Android and iOS versions, and with third-party services it depends on.</p>\n<h3>4. Monitoring</h3>\n<p>Uptime and error monitoring, with alerts when something goes wrong.</p>\n<h3>5. Backups</h3>\n<p>Regular backups, safe storage and tested restores.</p>\n<h3>6. Performance checks</h3>\n<p>Regular reviews of speed and server health.</p>\n<h3>7. Small changes</h3>\n<p>A set number of hours or tasks each month for content or minor feature changes.</p>\n<h3>8. Support channels and hours</h3>\n<p>How you raise issues (email, ticket, phone, WhatsApp) and when support is available.</p>\n<h3>9. Response and resolution times (SLA)</h3>\n<p>Clear targets based on issue priority, such as critical issues responded to within hours.</p>\n<h3>10. Reporting</h3>\n<p>Monthly reports of work done, issues fixed and recommendations.</p>\n<h2>AMC checklist</h2>\n<table>\n<thead>\n<tr>\n<th>Item</th>\n<th>Included?</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Bug fixing with priority levels</td>\n<td></td>\n</tr>\n<tr>\n<td>Security updates</td>\n<td></td>\n</tr>\n<tr>\n<td>Browser, Android and iOS compatibility</td>\n<td></td>\n</tr>\n<tr>\n<td>Uptime and error monitoring</td>\n<td></td>\n</tr>\n<tr>\n<td>Backups and tested restores</td>\n<td></td>\n</tr>\n<tr>\n<td>Performance checks</td>\n<td></td>\n</tr>\n<tr>\n<td>Hours for small changes</td>\n<td></td>\n</tr>\n<tr>\n<td>Support channels and hours</td>\n<td></td>\n</tr>\n<tr>\n<td>Response and resolution times (SLA)</td>\n<td></td>\n</tr>\n<tr>\n<td>Monthly reporting</td>\n<td></td>\n</tr>\n</tbody></table>\n<h2>What is usually not included</h2>\n<ul>\n<li>New features or major changes, which are usually quoted separately.</li>\n<li>Fixing problems caused by changes made by others.</li>\n<li>Third-party costs such as hosting, licences or app store fees, unless stated.</li>\n</ul>\n<h2>Questions to ask before signing</h2>\n<ul>\n<li>What exactly is covered, and what is extra?</li>\n<li>What are the response times for each priority level?</li>\n<li>How many hours of changes are included, and do unused hours carry forward?</li>\n<li>Who will work on our system?</li>\n<li>What happens at the end of the contract? Do we receive all code and access?</li>\n</ul>\n<h2>How Intellisoft structures AMCs</h2>\n<p>At Intellisoft, our <a href=\"/services/annual-maintenance-contract/\">annual maintenance contracts</a> set out a clear scope, response times and reporting, covering security, monitoring, backups, fixes and small changes. We support websites, apps and software we built and many built by others, through our <a href=\"/services/application-maintenance-support/\">maintenance and support</a> service.</p>\n<p><strong>Need an AMC?</strong> Tell us about your system in our <a href=\"/enquiry?service=annual-maintenance-contract\">Project Enquiry form</a>.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Can I get an AMC for software built by another company?</strong>\nOften, yes. The new provider usually reviews the code and setup first.</p>\n<p><strong>What is an SLA?</strong>\nA service level agreement sets the response and resolution times your provider commits to.</p>\n<p><strong>Is an AMC worth it for a small website?</strong>\nYes, if the website brings enquiries or sales. Regular updates and backups prevent costly problems.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/what-should-software-amc-include-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/what-should-software-amc-include-card.webp",
+    "card_jpg": "/assets/images/blog/what-should-software-amc-include-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/what-should-software-amc-include-og.webp",
+    "hero_jpg": "/assets/images/blog/what-should-software-amc-include-og.jpg",
+    "alt": "Blog cover: What Should a Software AMC Include? A Checklist"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/what-should-software-amc-include-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/what-should-software-amc-include-og.jpg\" alt=\"Blog cover: What Should a Software AMC Include? A Checklist\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/what-should-software-amc-include-card.webp",
+    "jpg": "/assets/images/blog/what-should-software-amc-include-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: What Should a Software AMC Include? A Checklist"
+  },
+  "faqs": [
+    {
+      "question": "Can I get an AMC for software built by another company?",
+      "answer": "Often, yes. The new provider usually reviews the code and setup first."
+    },
+    {
+      "question": "What is an SLA?",
+      "answer": "A service level agreement sets the response and resolution times your provider commits to."
+    },
+    {
+      "question": "Is an AMC worth it for a small website?",
+      "answer": "Yes, if the website brings enquiries or sales. Regular updates and backups prevent costly problems."
+    }
+  ],
+  "canonicalPath": "/blog/what-should-software-amc-include/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/what-should-software-amc-include-og.jpg",
+  "sourceFile": "69-what-should-software-amc-include.md",
+  "missingLinks": []
+}

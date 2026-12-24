@@ -1,0 +1,61 @@
+{
+  "title": "In-House Team vs Outsourcing Your Technology Projects",
+  "slug": "in-house-team-vs-outsourcing",
+  "metaTitle": "In-House Team vs Outsourcing Tech Projects | Intellisoft",
+  "metaDescription": "Should you build an in-house technology team or outsource development? Compare cost, speed, control, skills and risk, and see when a hybrid model fits.",
+  "excerpt": "Should you build an in-house technology team or outsource development? Compare cost, speed, control, skills and risk, and see when a hybrid model fits.",
+  "category": "Comparisons",
+  "categorySlug": "comparisons",
+  "author": "Intellisoft Team",
+  "targetKeyword": "in house vs outsourcing software development",
+  "linksTo": [
+    "/enquiry?service=custom-software-development",
+    "/services/application-maintenance-support/",
+    "/services/custom-software-development/",
+    "/services/mvp-product-development/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-10-09T05:00:00.000Z",
+  "updatedAt": "2023-10-09T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>In-House Team vs Outsourcing Your Technology Projects</h1>\n<p>When a business needs a website, app or software, one of the first decisions is who builds it: your own team, or an outside technology partner. Both can work well. The right choice depends on how central technology is to your business, your timeline and your budget.</p>\n<h2>Building an in-house team</h2>\n<p><strong>Strengths</strong></p>\n<ul>\n<li>Deep knowledge of your business and product.</li>\n<li>Full control over priorities.</li>\n<li>Long-term ownership of skills inside the company.</li>\n</ul>\n<p><strong>Limitations</strong></p>\n<ul>\n<li>Recruiting takes time, especially for experienced developers.</li>\n<li>Salaries, benefits, equipment and management costs.</li>\n<li>Hard to cover every skill, such as design, testing, DevOps and security.</li>\n<li>Risk when key people leave.</li>\n</ul>\n<h2>Outsourcing to a technology partner</h2>\n<p><strong>Strengths</strong></p>\n<ul>\n<li>Start quickly with a complete team.</li>\n<li>Access to many skills when you need them.</li>\n<li>Scale up or down with the project.</li>\n<li>Proven processes for planning, testing and delivery.</li>\n</ul>\n<p><strong>Limitations</strong></p>\n<ul>\n<li>Less day-to-day control, unless you use a dedicated team model.</li>\n<li>Needs clear communication and a trusted partner.</li>\n</ul>\n<h2>Side-by-side comparison</h2>\n<table>\n<thead>\n<tr>\n<th>Factor</th>\n<th>In-house team</th>\n<th>Outsourcing</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Time to start</td>\n<td>Months to hire</td>\n<td>Weeks</td>\n</tr>\n<tr>\n<td>Cost structure</td>\n<td>Fixed salaries and overheads</td>\n<td>Project or monthly fees</td>\n</tr>\n<tr>\n<td>Skills</td>\n<td>Limited to who you hire</td>\n<td>Broad team of specialists</td>\n</tr>\n<tr>\n<td>Control</td>\n<td>Highest</td>\n<td>High with good process</td>\n</tr>\n<tr>\n<td>Scalability</td>\n<td>Slow</td>\n<td>Fast</td>\n</tr>\n<tr>\n<td>Knowledge retention</td>\n<td>Inside the company</td>\n<td>Needs documentation and handover</td>\n</tr>\n<tr>\n<td>Best for</td>\n<td>Core, long-term technology</td>\n<td>Projects, speed, specialist skills</td>\n</tr>\n</tbody></table>\n<h2>When to keep it in-house</h2>\n<ul>\n<li>Technology is your core product and competitive advantage.</li>\n<li>You need continuous development for years.</li>\n<li>You can attract and retain strong technical leaders.</li>\n</ul>\n<h2>When to outsource</h2>\n<ul>\n<li>You need to launch quickly, such as an <a href=\"/services/mvp-product-development/\">MVP</a>.</li>\n<li>Technology supports your business rather than being the product.</li>\n<li>You need specialist skills for a limited time.</li>\n<li>Hiring is slow or expensive in your location.</li>\n</ul>\n<h2>The hybrid model</h2>\n<p>Many companies keep a small in-house team, such as a product owner or technical lead, and work with a partner for design, development, testing and <a href=\"/services/application-maintenance-support/\">ongoing support</a>. This gives control with flexibility.</p>\n<h2>Protect yourself when outsourcing</h2>\n<ul>\n<li>Choose a partner with relevant experience and references.</li>\n<li>Agree on scope, timelines and change processes in writing.</li>\n<li>Own your code, designs and accounts.</li>\n<li>Ask for documentation and regular demos.</li>\n</ul>\n<h2>How Intellisoft works with businesses</h2>\n<p>At Intellisoft, we work as an outsourced technology team for some clients and alongside in-house teams for others, on <a href=\"/services/custom-software-development/\">custom software</a>, web and mobile projects, with full code ownership for you.</p>\n<p><strong>Deciding how to build your project?</strong> Tell us about it in our <a href=\"/enquiry?service=custom-software-development\">Project Enquiry form</a>.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Is outsourcing cheaper than hiring?</strong>\nOften for projects and specialist work, especially when you include recruitment and overhead costs. For long-term core work, compare carefully.</p>\n<p><strong>Can we move work in-house later?</strong>\nYes, if you own the code and it is documented. Plan the handover in your contract.</p>\n<p><strong>How do we keep control when outsourcing?</strong>\nSet clear priorities, hold regular reviews, and ask for demos and access to the code repository.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/in-house-team-vs-outsourcing-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/in-house-team-vs-outsourcing-card.webp",
+    "card_jpg": "/assets/images/blog/in-house-team-vs-outsourcing-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/in-house-team-vs-outsourcing-og.webp",
+    "hero_jpg": "/assets/images/blog/in-house-team-vs-outsourcing-og.jpg",
+    "alt": "Blog cover: In-House Team vs Outsourcing Your Technology Projects"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/in-house-team-vs-outsourcing-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/in-house-team-vs-outsourcing-og.jpg\" alt=\"Blog cover: In-House Team vs Outsourcing Your Technology Projects\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/in-house-team-vs-outsourcing-card.webp",
+    "jpg": "/assets/images/blog/in-house-team-vs-outsourcing-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: In-House Team vs Outsourcing Your Technology Projects"
+  },
+  "faqs": [
+    {
+      "question": "Is outsourcing cheaper than hiring?",
+      "answer": "Often for projects and specialist work, especially when you include recruitment and overhead costs. For long-term core work, compare carefully."
+    },
+    {
+      "question": "Can we move work in-house later?",
+      "answer": "Yes, if you own the code and it is documented. Plan the handover in your contract."
+    },
+    {
+      "question": "How do we keep control when outsourcing?",
+      "answer": "Set clear priorities, hold regular reviews, and ask for demos and access to the code repository."
+    }
+  ],
+  "canonicalPath": "/blog/in-house-team-vs-outsourcing/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/in-house-team-vs-outsourcing-og.jpg",
+  "sourceFile": "92-in-house-team-vs-outsourcing.md",
+  "missingLinks": []
+}

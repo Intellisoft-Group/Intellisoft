@@ -1,0 +1,61 @@
+{
+  "title": "Cybersecurity Checklist for Small Businesses in India",
+  "slug": "cybersecurity-checklist-small-business-india",
+  "metaTitle": "Cybersecurity Checklist for Small Businesses | Intellisoft",
+  "metaDescription": "Protect your business from hacking, phishing and data loss. A practical cybersecurity checklist for small businesses in India covering 10 essential areas.",
+  "excerpt": "Protect your business from hacking, phishing and data loss. A practical cybersecurity checklist for small businesses in India covering 10 essential areas.",
+  "category": "Security and compliance",
+  "categorySlug": "security-and-compliance",
+  "author": "Intellisoft Team",
+  "targetKeyword": "cybersecurity for small business",
+  "linksTo": [
+    "/enquiry?service=cybersecurity",
+    "/services/backup-disaster-recovery/",
+    "/services/cybersecurity/",
+    "/services/it-infrastructure-audit/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-07-31T05:00:00.000Z",
+  "updatedAt": "2023-07-31T05:00:00.000Z",
+  "readingTimeMin": 5,
+  "bodyHtml": "<h1>Cybersecurity Checklist for Small Businesses in India</h1>\n<p>Many small business owners believe hackers only target large companies. In practice, small businesses are often easier targets because they have fewer protections in place. A single fake invoice email, a reused password or an unpatched website can lead to lost money, stolen data and damaged trust.</p>\n<p>The good news is that most attacks can be prevented with basic, affordable steps. Use this checklist to check how protected your business is today.</p>\n<h2>1. Use strong passwords and two-step verification</h2>\n<ul>\n<li>Use long, unique passwords for every account.</li>\n<li>Use a password manager so staff do not reuse or write down passwords.</li>\n<li>Turn on two-step verification for email, banking, cloud tools, social media and website admin accounts.</li>\n</ul>\n<p>This single step blocks a large share of account takeover attempts.</p>\n<h2>2. Control who has access to what</h2>\n<ul>\n<li>Give each person access only to what their job needs.</li>\n<li>Use separate accounts for each staff member. Avoid shared logins.</li>\n<li>Remove access immediately when someone leaves.</li>\n<li>Keep admin access with a small number of trusted people.</li>\n</ul>\n<h2>3. Train your team to spot phishing</h2>\n<p>Most attacks start with a message that tricks someone into clicking a link, sharing a password or paying a fake invoice. Teach your team to:</p>\n<ul>\n<li>Check the sender&#39;s email address carefully.</li>\n<li>Be suspicious of urgent payment requests or changed bank details.</li>\n<li>Confirm payment changes by calling a known number, not by replying to the email.</li>\n<li>Report suspicious messages instead of deleting them silently.</li>\n</ul>\n<h2>4. Keep software updated</h2>\n<p>Install updates for operating systems, browsers, office software, website platforms and plugins as soon as they are available. Many attacks use known weaknesses that updates have already fixed.</p>\n<h2>5. Protect devices</h2>\n<ul>\n<li>Use reputable antivirus or endpoint protection on all computers.</li>\n<li>Lock laptops and phones with a PIN or password.</li>\n<li>Turn on disk encryption on laptops.</li>\n<li>Have a plan for lost or stolen devices.</li>\n</ul>\n<h2>6. Back up your data</h2>\n<ul>\n<li>Follow the 3-2-1 rule: three copies of your data, on two different types of storage, with one copy kept off-site or in the cloud.</li>\n<li>Test that you can actually restore from backups.</li>\n<li>Keep at least one backup that ransomware cannot reach.</li>\n</ul>\n<p>Read more about our <a href=\"/services/backup-disaster-recovery/\">backup and disaster recovery</a> services.</p>\n<h2>7. Secure your website</h2>\n<ul>\n<li>Use an SSL certificate (HTTPS).</li>\n<li>Keep the website platform, themes and plugins updated.</li>\n<li>Use strong admin passwords and two-step verification.</li>\n<li>Add a web application firewall where possible.</li>\n<li>Take regular website backups.</li>\n</ul>\n<h2>8. Secure your email domain</h2>\n<p>Set up SPF, DKIM and DMARC records for your business domain. These help stop criminals from sending emails that pretend to come from your company, and help your genuine emails avoid spam folders.</p>\n<h2>9. Protect customer data</h2>\n<p>India&#39;s Digital Personal Data Protection Act, 2023 sets out duties for businesses that collect personal data. As a starting point:</p>\n<ul>\n<li>Collect only the data you need.</li>\n<li>Tell people why you collect it, in a clear privacy notice.</li>\n<li>Store it securely and limit who can see it.</li>\n<li>Delete it when it is no longer needed.</li>\n</ul>\n<p>Take advice from a legal professional on your specific obligations.</p>\n<h2>10. Have an incident response plan</h2>\n<p>Decide in advance what you will do if something goes wrong:</p>\n<ul>\n<li>Who to call first, internally and externally.</li>\n<li>How to isolate affected systems.</li>\n<li>How to restore from backups.</li>\n<li>How to inform customers if their data is affected.</li>\n<li>Your reporting obligations. CERT-In, India&#39;s national cybersecurity agency, requires certain types of cyber incidents to be reported within 6 hours of being noticed.</li>\n</ul>\n<h2>Your cybersecurity checklist at a glance</h2>\n<table>\n<thead>\n<tr>\n<th>Area</th>\n<th>In place?</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Strong passwords, password manager and two-step verification</td>\n<td></td>\n</tr>\n<tr>\n<td>Access limited by role and removed when staff leave</td>\n<td></td>\n</tr>\n<tr>\n<td>Team trained on phishing and fake invoices</td>\n<td></td>\n</tr>\n<tr>\n<td>Software and website updated regularly</td>\n<td></td>\n</tr>\n<tr>\n<td>Devices protected and encrypted</td>\n<td></td>\n</tr>\n<tr>\n<td>3-2-1 backups tested</td>\n<td></td>\n</tr>\n<tr>\n<td>Website secured with HTTPS and updates</td>\n<td></td>\n</tr>\n<tr>\n<td>SPF, DKIM and DMARC set up</td>\n<td></td>\n</tr>\n<tr>\n<td>Customer data handled under DPDP rules</td>\n<td></td>\n</tr>\n<tr>\n<td>Incident response plan written</td>\n<td></td>\n</tr>\n</tbody></table>\n<h2>How Intellisoft helps protect your business</h2>\n<p>At Intellisoft, we help small and growing businesses put practical security in place without complexity. Our <a href=\"/services/cybersecurity/\">cybersecurity services</a> include security reviews, website and cloud security, email protection and staff awareness. An <a href=\"/services/it-infrastructure-audit/\">IT infrastructure audit</a> is a good starting point to see where you stand today.</p>\n<p><strong>Not sure how secure your business is?</strong> Request a review through our <a href=\"/enquiry?service=cybersecurity\">Project Enquiry form</a> and we&#39;ll help you find and fix the gaps.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Are small businesses really at risk of cyber attacks?</strong>\nYes. Small businesses are frequent targets of phishing, fake invoices, account takeovers and ransomware, often because they have fewer protections in place.</p>\n<p><strong>What is the first thing I should do?</strong>\nTurn on two-step verification for email, banking and admin accounts, and make sure you have working backups. These two steps prevent or reduce the impact of many common attacks.</p>\n<p><strong>Do I need a full-time IT security person?</strong>\nMost small businesses do not. A clear checklist, regular reviews and support from a trusted technology partner are usually enough.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/cybersecurity-checklist-small-business-india-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/cybersecurity-checklist-small-business-india-card.webp",
+    "card_jpg": "/assets/images/blog/cybersecurity-checklist-small-business-india-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/cybersecurity-checklist-small-business-india-og.webp",
+    "hero_jpg": "/assets/images/blog/cybersecurity-checklist-small-business-india-og.jpg",
+    "alt": "Blog cover: Cybersecurity Checklist for Small Businesses in India"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/cybersecurity-checklist-small-business-india-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/cybersecurity-checklist-small-business-india-og.jpg\" alt=\"Blog cover: Cybersecurity Checklist for Small Businesses in India\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/cybersecurity-checklist-small-business-india-card.webp",
+    "jpg": "/assets/images/blog/cybersecurity-checklist-small-business-india-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: Cybersecurity Checklist for Small Businesses in India"
+  },
+  "faqs": [
+    {
+      "question": "Are small businesses really at risk of cyber attacks?",
+      "answer": "Yes. Small businesses are frequent targets of phishing, fake invoices, account takeovers and ransomware, often because they have fewer protections in place."
+    },
+    {
+      "question": "What is the first thing I should do?",
+      "answer": "Turn on two-step verification for email, banking and admin accounts, and make sure you have working backups. These two steps prevent or reduce the impact of many common attacks."
+    },
+    {
+      "question": "Do I need a full-time IT security person?",
+      "answer": "Most small businesses do not. A clear checklist, regular reviews and support from a trusted technology partner are usually enough."
+    }
+  ],
+  "canonicalPath": "/blog/cybersecurity-checklist-small-business-india/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/cybersecurity-checklist-small-business-india-og.jpg",
+  "sourceFile": "22-cybersecurity-checklist-small-business-india.md",
+  "missingLinks": []
+}

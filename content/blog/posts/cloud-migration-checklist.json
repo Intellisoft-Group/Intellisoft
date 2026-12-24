@@ -1,0 +1,63 @@
+{
+  "title": "Cloud Migration Checklist for Growing Businesses",
+  "slug": "cloud-migration-checklist",
+  "metaTitle": "Cloud Migration Checklist for Businesses | Intellisoft",
+  "metaDescription": "Moving to the cloud? Follow this step-by-step cloud migration checklist covering assessment, planning, security, testing, cutover and cost control.",
+  "excerpt": "Moving to the cloud? Follow this step-by-step cloud migration checklist covering assessment, planning, security, testing, cutover and cost control.",
+  "category": "Cloud & IT Infrastructure",
+  "categorySlug": "cloud-and-it-infrastructure",
+  "author": "Intellisoft Team",
+  "targetKeyword": "cloud migration checklist",
+  "linksTo": [
+    "/blog/aws-vs-azure-vs-google-cloud/",
+    "/enquiry?service=cloud-migration",
+    "/services/aws/",
+    "/services/cloud-migration/",
+    "/services/google-cloud/",
+    "/services/microsoft-azure/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-09-13T05:00:00.000Z",
+  "updatedAt": "2023-09-13T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>Cloud Migration Checklist for Growing Businesses</h1>\n<p>Moving systems to the cloud can reduce costs, improve reliability and make remote work easier. But a rushed migration can cause downtime, data loss or surprise bills. This checklist takes you through each stage.</p>\n<h2>Stage 1: Assess</h2>\n<ul>\n<li>List every application, database, file store and server.</li>\n<li>Note who uses each one and how critical it is.</li>\n<li>Record dependencies between systems.</li>\n<li>Check current performance, storage and usage.</li>\n<li>Identify licences that may change in the cloud.</li>\n</ul>\n<h2>Stage 2: Plan</h2>\n<ul>\n<li>Set clear goals, such as lower cost, better uptime or remote access.</li>\n<li>Choose a provider, such as <a href=\"/services/aws/\">AWS</a>, <a href=\"/services/microsoft-azure/\">Microsoft Azure</a> or <a href=\"/services/google-cloud/\">Google Cloud</a>. Read <a href=\"/blog/aws-vs-azure-vs-google-cloud/\">AWS vs Azure vs Google Cloud</a>.</li>\n<li>Choose the India region or regions you need.</li>\n<li>Decide the approach for each system: move as-is, adjust slightly, or rebuild.</li>\n<li>Plan the order: start with less critical systems.</li>\n<li>Estimate monthly costs.</li>\n</ul>\n<h2>Stage 3: Prepare security</h2>\n<ul>\n<li>Set up accounts, roles and access with least privilege.</li>\n<li>Turn on two-step verification for all admin users.</li>\n<li>Plan network security, encryption and logging.</li>\n<li>Set up backup and disaster recovery.</li>\n<li>Check data protection requirements, including India&#39;s Digital Personal Data Protection Act, 2023.</li>\n</ul>\n<h2>Stage 4: Migrate</h2>\n<ul>\n<li>Take full backups before starting.</li>\n<li>Move data and applications to the new environment.</li>\n<li>Keep the old systems running until the new ones are confirmed.</li>\n</ul>\n<h2>Stage 5: Test</h2>\n<ul>\n<li>Check that applications work as expected.</li>\n<li>Test performance, integrations, email and user access.</li>\n<li>Ask a few real users to test their daily tasks.</li>\n<li>Test restoring from backups.</li>\n</ul>\n<h2>Stage 6: Cut over</h2>\n<ul>\n<li>Choose a low-traffic time.</li>\n<li>Inform users in advance.</li>\n<li>Switch DNS and connections to the new environment.</li>\n<li>Monitor closely for the first days.</li>\n<li>Keep a rollback plan ready.</li>\n</ul>\n<h2>Stage 7: Optimise</h2>\n<ul>\n<li>Right-size servers based on real usage.</li>\n<li>Turn off resources that are not needed.</li>\n<li>Use reserved or committed pricing for steady workloads.</li>\n<li>Set budget alerts and review costs monthly.</li>\n<li>Retire old systems once everything is stable.</li>\n</ul>\n<h2>Checklist summary</h2>\n<table>\n<thead>\n<tr>\n<th>Stage</th>\n<th>Key outcome</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Assess</td>\n<td>Full inventory and priorities</td>\n</tr>\n<tr>\n<td>Plan</td>\n<td>Provider, approach, order and costs</td>\n</tr>\n<tr>\n<td>Security</td>\n<td>Access, encryption, backups ready</td>\n</tr>\n<tr>\n<td>Migrate</td>\n<td>Data and apps moved safely</td>\n</tr>\n<tr>\n<td>Test</td>\n<td>Everything works for real users</td>\n</tr>\n<tr>\n<td>Cut over</td>\n<td>Smooth switch with rollback plan</td>\n</tr>\n<tr>\n<td>Optimise</td>\n<td>Right-sized, cost-controlled setup</td>\n</tr>\n</tbody></table>\n<h2>How Intellisoft handles cloud migration</h2>\n<p>At Intellisoft, our <a href=\"/services/cloud-migration/\">cloud migration</a> service covers assessment, planning, secure setup, migration, testing and cost optimisation on AWS, Microsoft Azure and Google Cloud. We are part of the Microsoft Partner Network and a Google Cloud Partner.</p>\n<p><strong>Planning a move to the cloud?</strong> Share your current setup in our <a href=\"/enquiry?service=cloud-migration\">Project Enquiry form</a>.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>How long does a cloud migration take?</strong>\nSmall setups can move in weeks. Larger environments with many systems take longer and are usually done in phases.</p>\n<p><strong>Will there be downtime?</strong>\nGood planning keeps downtime minimal, often limited to a short cutover window.</p>\n<p><strong>How do we avoid surprise cloud bills?</strong>\nRight-size resources, set budget alerts and review costs monthly.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/cloud-migration-checklist-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/cloud-migration-checklist-card.webp",
+    "card_jpg": "/assets/images/blog/cloud-migration-checklist-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/cloud-migration-checklist-og.webp",
+    "hero_jpg": "/assets/images/blog/cloud-migration-checklist-og.jpg",
+    "alt": "Blog cover: Cloud Migration Checklist for Growing Businesses"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/cloud-migration-checklist-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/cloud-migration-checklist-og.jpg\" alt=\"Blog cover: Cloud Migration Checklist for Growing Businesses\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/cloud-migration-checklist-card.webp",
+    "jpg": "/assets/images/blog/cloud-migration-checklist-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: Cloud Migration Checklist for Growing Businesses"
+  },
+  "faqs": [
+    {
+      "question": "How long does a cloud migration take?",
+      "answer": "Small setups can move in weeks. Larger environments with many systems take longer and are usually done in phases."
+    },
+    {
+      "question": "Will there be downtime?",
+      "answer": "Good planning keeps downtime minimal, often limited to a short cutover window."
+    },
+    {
+      "question": "How do we avoid surprise cloud bills?",
+      "answer": "Right-size resources, set budget alerts and review costs monthly."
+    }
+  ],
+  "canonicalPath": "/blog/cloud-migration-checklist/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/cloud-migration-checklist-og.jpg",
+  "sourceFile": "66-cloud-migration-checklist.md",
+  "missingLinks": []
+}

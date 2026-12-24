@@ -1,0 +1,62 @@
+{
+  "title": "Websites for Doctors and Clinics: Features Patients Expect",
+  "slug": "websites-for-doctors-and-clinics",
+  "metaTitle": "Websites for Doctors and Clinics | Intellisoft",
+  "metaDescription": "What makes a good doctor or clinic website? The features patients expect, from doctor profiles and online booking to location, trust and data privacy.",
+  "excerpt": "What makes a good doctor or clinic website? The features patients expect, from doctor profiles and online booking to location, trust and data privacy.",
+  "category": "Industries",
+  "categorySlug": "industries",
+  "author": "Intellisoft Team",
+  "targetKeyword": "website for doctors",
+  "linksTo": [
+    "/blog/online-appointment-booking-system/",
+    "/enquiry?service=website-development",
+    "/services/seo/",
+    "/services/web-application-development/",
+    "/services/website-development/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-10-17T05:00:00.000Z",
+  "updatedAt": "2023-10-17T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>Websites for Doctors and Clinics: Features Patients Expect</h1>\n<p>Before choosing a doctor, many patients search online, compare clinics and look for reassurance. A clear, trustworthy website helps patients choose you, and makes booking easier for them and for your front desk.</p>\n<h2>Features patients expect</h2>\n<h3>1. Doctor profiles</h3>\n<p>Qualifications, specialisations, experience, languages spoken and a professional photo.</p>\n<h3>2. Services and treatments</h3>\n<p>A clear page for each speciality or treatment, explaining what it involves, in simple language.</p>\n<h3>3. Timings and availability</h3>\n<p>Consultation days and hours for each doctor.</p>\n<h3>4. Online appointment booking</h3>\n<p>Choose a doctor and time slot, confirm with a phone number and receive reminders. Read <a href=\"/blog/online-appointment-booking-system/\">How to take bookings and appointments online</a>.</p>\n<h3>5. Location and directions</h3>\n<p>Address, map link, parking and landmarks for each clinic.</p>\n<h3>6. Easy contact</h3>\n<p>Click-to-call, WhatsApp and a short enquiry form on every page.</p>\n<h3>7. Patient information</h3>\n<p>What to bring, payment options, insurance information and FAQs.</p>\n<h3>8. Trust signals</h3>\n<p>Genuine patient reviews (with consent), registrations, accreditations and photos of your real facility.</p>\n<h3>9. Mobile-friendly and fast</h3>\n<p>Most patients search on their phones.</p>\n<h3>10. Privacy and security</h3>\n<p>Clear privacy policy, secure forms with HTTPS and careful handling of health information.</p>\n<h2>Feature checklist</h2>\n<table>\n<thead>\n<tr>\n<th>Feature</th>\n<th>Included?</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Doctor profiles</td>\n<td></td>\n</tr>\n<tr>\n<td>A page for each speciality or treatment</td>\n<td></td>\n</tr>\n<tr>\n<td>Timings and availability</td>\n<td></td>\n</tr>\n<tr>\n<td>Online booking with reminders</td>\n<td></td>\n</tr>\n<tr>\n<td>Location and directions</td>\n<td></td>\n</tr>\n<tr>\n<td>Call, WhatsApp and enquiry form</td>\n<td></td>\n</tr>\n<tr>\n<td>Patient information and FAQs</td>\n<td></td>\n</tr>\n<tr>\n<td>Genuine reviews and accreditations</td>\n<td></td>\n</tr>\n<tr>\n<td>Fast and mobile-friendly</td>\n<td></td>\n</tr>\n<tr>\n<td>Privacy policy and secure forms</td>\n<td></td>\n</tr>\n</tbody></table>\n<h2>Getting found by local patients</h2>\n<p>Patients usually search for a speciality near them, such as &quot;dermatologist in Kukatpally&quot;. Separate speciality pages, clear location details and helpful health content support local search. See our <a href=\"/services/seo/\">SEO services</a>.</p>\n<h2>Write responsibly</h2>\n<p>Health content should be accurate, reviewed by a qualified doctor and free from exaggerated claims. Follow the applicable professional and advertising rules for doctors in India.</p>\n<h2>Going further</h2>\n<p>Larger clinics and hospitals can add patient portals for reports, bills and follow-ups through a <a href=\"/services/web-application-development/\">web application</a>.</p>\n<h2>How Intellisoft helps doctors and clinics</h2>\n<p>At Intellisoft, our <a href=\"/services/website-development/\">website development</a> team builds fast, trustworthy websites for doctors, clinics and diagnostic centres, with online booking, speciality pages and secure forms.</p>\n<p><strong>Want a better clinic website?</strong> Tell us about your practice in our <a href=\"/enquiry?service=website-development\">Project Enquiry form</a>.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Can patients book appointments on WhatsApp?</strong>\nYes, with a booking link or chatbot connected to your appointment system.</p>\n<p><strong>Should we show consultation fees?</strong>\nIt depends on your practice. Many clinics show fees to set expectations; others share them on enquiry.</p>\n<p><strong>Can we publish patient reviews?</strong>\nYes, with patients&#39; consent, and without sharing private health details.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/websites-for-doctors-and-clinics-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/websites-for-doctors-and-clinics-card.webp",
+    "card_jpg": "/assets/images/blog/websites-for-doctors-and-clinics-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/websites-for-doctors-and-clinics-og.webp",
+    "hero_jpg": "/assets/images/blog/websites-for-doctors-and-clinics-og.jpg",
+    "alt": "Blog cover: Websites for Doctors and Clinics: Features Patients Expect"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/websites-for-doctors-and-clinics-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/websites-for-doctors-and-clinics-og.jpg\" alt=\"Blog cover: Websites for Doctors and Clinics: Features Patients Expect\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/websites-for-doctors-and-clinics-card.webp",
+    "jpg": "/assets/images/blog/websites-for-doctors-and-clinics-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: Websites for Doctors and Clinics: Features Patients Expect"
+  },
+  "faqs": [
+    {
+      "question": "Can patients book appointments on WhatsApp?",
+      "answer": "Yes, with a booking link or chatbot connected to your appointment system."
+    },
+    {
+      "question": "Should we show consultation fees?",
+      "answer": "It depends on your practice. Many clinics show fees to set expectations; others share them on enquiry."
+    },
+    {
+      "question": "Can we publish patient reviews?",
+      "answer": "Yes, with patients&#39; consent, and without sharing private health details."
+    }
+  ],
+  "canonicalPath": "/blog/websites-for-doctors-and-clinics/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/websites-for-doctors-and-clinics-og.jpg",
+  "sourceFile": "100-websites-for-doctors-and-clinics.md",
+  "missingLinks": []
+}

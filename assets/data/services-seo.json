@@ -1,0 +1,581 @@
+{
+  "_readme": "Generated from intellisoft-service-pages.json for verify-seo coverage. Prefer intellisoft-service-pages.json as source of truth.",
+  "practices": [
+    {
+      "slug": "software-solutions",
+      "name": "Software Solutions",
+      "title": "Software Development Services in India | Intellisoft",
+      "description": "Custom software, websites, web and mobile apps, SaaS and UI/UX design built around your business. Intellisoft is a technology company in India. Get a quote.",
+      "h1": "Software solutions built around your business"
+    },
+    {
+      "slug": "digital-transformation",
+      "name": "Digital Transformation",
+      "title": "Digital Transformation & AI Services in India | Intellisoft",
+      "description": "Digital strategy, AI, chatbots, data analytics, cybersecurity, SEO and digital marketing to help your business work smarter and grow. Talk to Intellisoft.",
+      "h1": "Digital transformation that delivers real results"
+    },
+    {
+      "slug": "cloud-it-infrastructure",
+      "name": "Cloud & IT Infrastructure",
+      "title": "Cloud & IT Infrastructure Services in India | Intellisoft",
+      "description": "Cloud migration, DevOps, domain management, server management and managed infrastructure on AWS, Azure and Google Cloud. Fast, secure and ready to scale. Get a free consultation with Intellisoft.",
+      "h1": "Cloud and IT infrastructure built for scale"
+    },
+    {
+      "slug": "support-maintenance",
+      "name": "Support & Maintenance",
+      "title": "IT Support & Maintenance Services in India | Intellisoft",
+      "description": "Helpdesk, annual maintenance contracts, monitoring, bug fixing and backups that keep your systems secure and running. Talk to Intellisoft.",
+      "h1": "Support and maintenance that keeps your business running"
+    }
+  ],
+  "services": [
+    {
+      "slug": "website-development",
+      "practice": "software-solutions",
+      "name": "Website Design & Development",
+      "title": "Website Development Company in India | Intellisoft",
+      "description": "Intellisoft designs and builds fast, secure, mobile-friendly business websites that bring enquiries. Website development across India. Get a free quote.",
+      "h1": "Website design and development company in India",
+      "intro": "Your website is often the first place customers judge your business. Intellisoft designs and builds professional websites that load fast, work on every device, rank on Google and turn visitors into enquiries. From company websites and landing pages to multi-page corporate sites, our team handles design, development, content setup and launch, then keeps your site secure and up to date.",
+      "keywords": [
+        "website development company in india",
+        "website design company",
+        "business website development",
+        "corporate website design"
+      ],
+      "redirect_from": [
+        "/service/website-development/"
+      ]
+    },
+    {
+      "slug": "web-application-development",
+      "practice": "software-solutions",
+      "name": "Web Application Development",
+      "title": "Web Application Development Company | Intellisoft",
+      "description": "Intellisoft builds secure, scalable web applications, portals and dashboards that run in any browser. Web app development for growing businesses.",
+      "h1": "Web application development services",
+      "intro": "When a website isn't enough, you need a web application: a portal, dashboard or online platform that your customers or team use every day. Intellisoft builds secure, scalable web applications with modern technology such as React, Node.js and Python, designed around your workflows and ready to grow with your users.",
+      "keywords": [
+        "web app development company in india",
+        "web application development services",
+        "custom web portal development"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "ecommerce-development",
+      "practice": "software-solutions",
+      "name": "E-commerce Development",
+      "title": "E-commerce Website Development Company | Intellisoft",
+      "description": "Online stores and marketplaces with secure payments, inventory and fast checkout. Intellisoft builds e-commerce websites and apps that sell.",
+      "h1": "E-commerce website and app development",
+      "intro": "Intellisoft builds online stores that are easy to shop and easy to manage. We design product catalogues, fast checkout, Razorpay and UPI payments, order and inventory management, and shopping apps, on Shopify, WooCommerce or a custom platform. Whether you are launching your first store or moving an existing one to a faster platform, we help you sell more online.",
+      "keywords": [
+        "ecommerce website development company in india",
+        "online store development",
+        "ecommerce app development",
+        "shopify development"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "mobile-app-development",
+      "practice": "software-solutions",
+      "name": "Mobile App Development",
+      "title": "Mobile App Development Company in India | Intellisoft",
+      "description": "Android, iOS and Flutter apps your customers enjoy using. Intellisoft designs, builds, launches and supports mobile apps for businesses. Get a quote.",
+      "h1": "Mobile app development company in India",
+      "intro": "Intellisoft designs and builds Android and iOS apps that customers enjoy and businesses rely on. Using Flutter and React Native, we build one app for both platforms to save time and cost, then publish it on Google Play and the App Store and support it after launch. From booking and ordering apps to field-staff tools, we turn your idea into a working app.",
+      "keywords": [
+        "mobile app development company in india",
+        "android app development",
+        "ios app development",
+        "flutter app development company"
+      ],
+      "redirect_from": [
+        "/service/app-development/"
+      ]
+    },
+    {
+      "slug": "custom-software-development",
+      "practice": "software-solutions",
+      "name": "Custom Software Development",
+      "title": "Custom Software Development Company in India | Intellisoft",
+      "description": "Software built around your processes, customers and growth plans. Intellisoft designs, builds and supports custom software. Get a free consultation.",
+      "h1": "Custom software development company in India",
+      "intro": "Off-the-shelf software rarely fits the way your business really works. Intellisoft builds custom software around your processes, from internal tools and workflow automation to complete business systems. You get software that saves time, connects your teams and data, and belongs to you, with support from the same team after launch.",
+      "keywords": [
+        "custom software development company in india",
+        "custom software development services",
+        "bespoke software development"
+      ],
+      "redirect_from": [
+        "/service/software-development/"
+      ]
+    },
+    {
+      "slug": "saas-development",
+      "practice": "software-solutions",
+      "name": "SaaS Application Development",
+      "title": "SaaS Development Company in India | Intellisoft",
+      "description": "Build a subscription software product with user accounts, billing and dashboards, ready to scale. SaaS development by Intellisoft. Talk to us.",
+      "h1": "SaaS application development company",
+      "intro": "Intellisoft helps founders and businesses build software-as-a-service (SaaS) products that customers pay for by subscription. We build secure multi-user platforms with sign-up, subscription billing, admin dashboards and analytics on cloud infrastructure that scales as your user base grows. We also run our own SaaS platform, WhatsMark, so we know what it takes to launch and grow one.",
+      "keywords": [
+        "saas development company in india",
+        "saas application development services",
+        "saas product development"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "mvp-product-development",
+      "practice": "software-solutions",
+      "name": "MVP & Product Development",
+      "title": "MVP Development Company for Startups | Intellisoft",
+      "description": "Turn your idea into a working product fast. Intellisoft builds MVPs for startups and grows them into full products. Book a free consultation.",
+      "h1": "MVP and product development for startups",
+      "intro": "The fastest way to test a business idea is to put a working product in front of real users. Intellisoft builds a minimum viable product (MVP) with only the features that matter, usually in weeks, not months. Once users respond, we help you improve, scale and grow it into a full product, with one team from first idea to market.",
+      "keywords": [
+        "mvp development company in india",
+        "mvp development for startups",
+        "software product development company",
+        "product engineering services"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "crm-erp-development",
+      "practice": "software-solutions",
+      "name": "CRM & ERP Development",
+      "title": "CRM & ERP Software Development Company | Intellisoft",
+      "description": "Custom CRM, ERP, HRMS and inventory software that fits your business, not the other way round. Built and supported by Intellisoft.",
+      "h1": "CRM and ERP software development",
+      "intro": "Intellisoft builds custom CRM, ERP, HRMS and inventory software that brings sales, operations, finance and people onto one system. Instead of forcing your team into a generic tool, we build around how you work, connect it to your existing software, and add reports that show what is happening across the business.",
+      "keywords": [
+        "crm software development company in india",
+        "erp software development company",
+        "custom crm development",
+        "hrms software development"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "ui-ux-design",
+      "practice": "software-solutions",
+      "name": "UI/UX Design",
+      "title": "UI/UX Design Company in India | Intellisoft",
+      "description": "Simple, attractive and easy-to-use designs for websites and apps, based on how your users behave. UI/UX design services by Intellisoft.",
+      "h1": "UI/UX design services",
+      "intro": "Good design makes software easy to use, and easy-to-use software gets used. Intellisoft's designers research your users, map their journeys and design clean, consistent screens for websites, web applications and mobile apps. You see and approve every design before development starts, so the finished product looks and works the way you expect.",
+      "keywords": [
+        "ui ux design company in india",
+        "ui ux design services",
+        "app ui design",
+        "website ux design"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "software-testing-qa",
+      "practice": "software-solutions",
+      "name": "Software Testing & QA",
+      "title": "Software Testing & QA Services in India | Intellisoft",
+      "description": "Manual and automated testing that checks quality, speed and security before launch. Release with confidence. Software testing by Intellisoft.",
+      "h1": "Software testing and QA services",
+      "intro": "Bugs found by customers cost far more than bugs found before launch. Intellisoft's quality assurance team tests your websites, apps and software manually and with automated tests, checking features, speed, security and how they work across devices and browsers. We test software we build and software built by others.",
+      "keywords": [
+        "software testing services in india",
+        "qa testing company",
+        "automation testing services",
+        "mobile app testing services"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "api-integration",
+      "practice": "software-solutions",
+      "name": "API & Enterprise Integration",
+      "title": "API & Enterprise Integration Services | Intellisoft",
+      "description": "Connect your ERP, CRM, payment and business tools so data flows automatically. API and system integration services by Intellisoft.",
+      "h1": "API and enterprise integration services",
+      "intro": "When systems don't talk to each other, your team copies data by hand and mistakes creep in. Intellisoft connects your ERP, CRM, payment gateways, accounting and third-party tools through secure APIs, so information flows automatically between them. We also build APIs that let your partners and apps connect to your systems.",
+      "keywords": [
+        "api integration services in india",
+        "enterprise software integration",
+        "erp integration services",
+        "crm integration"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "digital-transformation-consulting",
+      "practice": "digital-transformation",
+      "name": "Digital Transformation Consulting",
+      "title": "Digital Transformation Consulting in India | Intellisoft",
+      "description": "A clear technology roadmap for your business goals, from assessment to rollout. Book a free digital transformation consultation with Intellisoft.",
+      "h1": "Digital transformation consulting",
+      "intro": "Digital transformation means using technology to change how your business runs and serves customers. Intellisoft's consultants review your current processes and systems, find where technology will make the biggest difference, and build a practical roadmap with costs, timelines and priorities. Then our delivery teams help you put it in place and measure the results.",
+      "keywords": [
+        "digital transformation consulting services",
+        "digital transformation company in india",
+        "it consulting company",
+        "technology consulting"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "ai-ml-solutions",
+      "practice": "digital-transformation",
+      "name": "AI & Machine Learning Solutions",
+      "title": "AI Development Company in India | Intellisoft",
+      "description": "Practical AI and machine learning that automates work, predicts trends and saves time. AI development services for businesses by Intellisoft.",
+      "h1": "AI and machine learning solutions",
+      "intro": "Intellisoft builds practical artificial intelligence (AI) that solves real business problems: automating repetitive work, reading documents, predicting demand, recommending products and finding patterns in your data. We start with the problem, not the technology, build on your own data, and make sure every AI solution is secure, measurable and easy for your team to use.",
+      "keywords": [
+        "ai development company in india",
+        "machine learning development services",
+        "generative ai development services",
+        "ai solutions for business"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "ai-chatbot-agent-development",
+      "practice": "digital-transformation",
+      "name": "AI Chatbot & Agent Development",
+      "title": "AI Chatbot & AI Agent Development Company | Intellisoft",
+      "description": "AI chatbots and agents for websites, WhatsApp and phone that answer customers, qualify leads and automate tasks around the clock. Built by Intellisoft.",
+      "h1": "AI chatbot and AI agent development",
+      "intro": "Intellisoft builds AI chatbots and AI agents that talk to your customers on your website, WhatsApp and phone, in English and Indian languages. They answer questions, book appointments, qualify leads and hand complex conversations to your team, 24 hours a day. Each agent is trained on your business information and connected to your CRM and tools.",
+      "keywords": [
+        "ai chatbot development company in india",
+        "ai agent development company",
+        "whatsapp chatbot development",
+        "ai voice agent"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "data-analytics-bi",
+      "practice": "digital-transformation",
+      "name": "Data Analytics & BI",
+      "title": "Data Analytics & Power BI Services | Intellisoft",
+      "description": "Dashboards and reports that turn your business data into clear decisions. Power BI and custom analytics services by Intellisoft. Get started today.",
+      "h1": "Data analytics and business intelligence",
+      "intro": "Most businesses have plenty of data but few clear answers. Intellisoft brings your sales, operations, marketing and finance data together and turns it into live dashboards and reports in Power BI or custom tools. You see what is working, what isn't and where to act, without waiting for spreadsheets.",
+      "keywords": [
+        "data analytics services in india",
+        "power bi consulting services",
+        "business intelligence dashboard development"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "cybersecurity",
+      "practice": "digital-transformation",
+      "name": "Cybersecurity Services",
+      "title": "Cybersecurity & VAPT Services in India | Intellisoft",
+      "description": "Security audits, VAPT testing and protection for your websites, apps and data. Find and fix risks before attackers do. Cybersecurity by Intellisoft.",
+      "h1": "Cybersecurity services for businesses",
+      "intro": "One security gap can expose your customers' data and your reputation. Intellisoft tests your websites, applications and networks for weaknesses through vulnerability assessment and penetration testing (VAPT), fixes what we find, and sets up monitoring and policies that keep your business protected. We explain every risk in plain language with a clear plan to fix it.",
+      "keywords": [
+        "cybersecurity services in india",
+        "vapt services",
+        "website security audit",
+        "cybersecurity for small business"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "digital-marketing",
+      "practice": "digital-transformation",
+      "name": "Digital Marketing Services",
+      "title": "Digital Marketing Agency Services in India | Intellisoft",
+      "description": "Social media, Google Ads, content and email marketing that bring real customers, with clear monthly reports. Grow online with Intellisoft.",
+      "h1": "Digital marketing services",
+      "intro": "Intellisoft helps businesses reach the right customers online and turn them into enquiries. Our team plans and runs social media marketing, Google and Meta ads, content and email campaigns, and WhatsApp marketing through our own platform, WhatsMark. Every campaign is tracked, and you receive a clear monthly report on leads, costs and results.",
+      "keywords": [
+        "digital marketing agency in india",
+        "digital marketing services",
+        "social media marketing services",
+        "google ads management services"
+      ],
+      "redirect_from": [
+        "/service/digital-marketing/"
+      ]
+    },
+    {
+      "slug": "seo",
+      "practice": "digital-transformation",
+      "name": "SEO Services",
+      "title": "SEO Services Company in India | Intellisoft",
+      "description": "Rank higher on Google and get more enquiries with technical SEO, content and local SEO. Transparent monthly reporting. SEO services by Intellisoft.",
+      "h1": "SEO services that bring customers from Google",
+      "intro": "Customers search before they buy. Intellisoft's search engine optimisation (SEO) team improves your website's technical health, content and authority so it ranks for the searches your customers use. We research keywords, optimise your pages, build quality links and track rankings, traffic and enquiries in a clear monthly report.",
+      "keywords": [
+        "seo services in india",
+        "seo company",
+        "local seo services",
+        "ecommerce seo services",
+        "seo agency"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "cloud-migration",
+      "practice": "cloud-it-infrastructure",
+      "name": "Cloud Migration",
+      "title": "Cloud Migration Services in India | Intellisoft",
+      "description": "Move your systems to AWS, Azure or Google Cloud safely, with no data loss and minimal downtime. Plan your cloud migration with Intellisoft.",
+      "h1": "Cloud migration services",
+      "intro": "Moving to the cloud cuts hardware costs, improves reliability and lets your systems grow with your business. Intellisoft plans and carries out the move step by step: assessing your current systems, choosing the right cloud platform, migrating applications and data safely, and testing everything before switching over, with minimal downtime for your users.",
+      "keywords": [
+        "cloud migration services in india",
+        "on premise to cloud migration",
+        "cloud consulting company"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "devops-automation",
+      "practice": "cloud-it-infrastructure",
+      "name": "DevOps & Automation",
+      "title": "DevOps Services & Consulting in India | Intellisoft",
+      "description": "Automated testing, deployment and monitoring so you release faster with fewer errors. DevOps setup, CI/CD and support by Intellisoft.",
+      "h1": "DevOps and automation services",
+      "intro": "Intellisoft's DevOps engineers automate how your software is built, tested and released, so updates go live in minutes instead of days, with fewer errors. We set up automated pipelines (CI/CD), containers with Docker and Kubernetes, infrastructure as code and monitoring, and train your team to use them.",
+      "keywords": [
+        "devops services company",
+        "devops consulting services in india",
+        "ci cd pipeline setup",
+        "kubernetes consulting services"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "aws",
+      "practice": "cloud-it-infrastructure",
+      "name": "AWS Cloud Services",
+      "title": "AWS Cloud Consulting & Services in India | Intellisoft",
+      "description": "AWS setup, migration, management and cost optimisation for growing businesses. Get more from Amazon Web Services with Intellisoft.",
+      "h1": "AWS cloud services",
+      "intro": "Intellisoft helps businesses set up, migrate to and run on Amazon Web Services (AWS). We design secure, well-structured AWS environments, move your applications and data, manage them day to day, and review your setup regularly to cut unnecessary cloud costs. One client cut infrastructure costs by 30% after our AWS migration and DevOps setup.",
+      "keywords": [
+        "aws consulting services in india",
+        "aws cloud services company",
+        "aws cost optimization services",
+        "aws migration"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "microsoft-azure",
+      "practice": "cloud-it-infrastructure",
+      "name": "Microsoft Azure Services",
+      "title": "Microsoft Azure Consulting Services | Intellisoft",
+      "description": "Azure setup, migration and management for secure, scalable business systems. Work with Intellisoft, a Microsoft Partner Network member.",
+      "h1": "Microsoft Azure cloud services",
+      "intro": "As a member of the Microsoft Partner Network, Intellisoft helps businesses build on and move to Microsoft Azure. We set up secure Azure environments, migrate applications and data, connect them with Microsoft 365, and manage performance and costs, so your systems stay reliable as your business grows.",
+      "keywords": [
+        "microsoft azure consulting services",
+        "azure migration services",
+        "azure cloud services india"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "google-cloud",
+      "practice": "cloud-it-infrastructure",
+      "name": "Google Cloud Services",
+      "title": "Google Cloud Consulting Services | Intellisoft",
+      "description": "Google Cloud setup, migration and data solutions for businesses that want speed and scale. Work with Intellisoft, a Google Cloud Partner.",
+      "h1": "Google Cloud Platform services",
+      "intro": "As a Google Cloud Partner, Intellisoft helps businesses use Google Cloud Platform (GCP) for applications, data and AI. We plan and carry out migrations, set up secure and scalable environments, build data and analytics solutions, and manage your Google Cloud costs and performance.",
+      "keywords": [
+        "google cloud consulting services",
+        "gcp migration services",
+        "google cloud partner india"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "managed-it-infrastructure",
+      "practice": "cloud-it-infrastructure",
+      "name": "Managed IT Infrastructure",
+      "title": "Managed IT Infrastructure Services in India | Intellisoft",
+      "description": "Servers, networks and cloud managed and monitored by experts, so your systems stay fast, secure and available. Managed IT services by Intellisoft.",
+      "h1": "Managed IT infrastructure services",
+      "intro": "Intellisoft manages the technology your business runs on: servers, networks, cloud resources, firewalls and user access. We monitor your systems around the clock, apply updates, fix problems before they cause outages and keep everything documented, so you get the reliability of a full IT team without hiring one.",
+      "keywords": [
+        "managed it services in india",
+        "it infrastructure management services",
+        "network management services",
+        "managed it infrastructure"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "domain-management",
+      "practice": "cloud-it-infrastructure",
+      "name": "Domain Management",
+      "title": "Domain Management Services in India | Intellisoft",
+      "description": "DNS, renewals, transfers and email records managed for your business domain, kept in your company's name. Domain management by Intellisoft.",
+      "h1": "Domain management services",
+      "intro": "A domain is the address customers use to reach your website and business email. Intellisoft manages that address for you: reviewing ownership, keeping DNS records accurate, renewing before expiry, and handling transfers when you change provider. The domain and registrar account stay in your company's name, and each change is recorded so your website, email and SSL certificate keep working.",
+      "keywords": [
+        "domain management services in india",
+        "dns management services",
+        "domain renewal and transfer",
+        "business domain management"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "server-management",
+      "practice": "cloud-it-infrastructure",
+      "name": "Server Management",
+      "title": "Server Management Services in India | Intellisoft",
+      "description": "Monitoring, patching, access control and backups for office, hosted and cloud servers. Server management by Intellisoft.",
+      "h1": "Server management services",
+      "intro": "Servers run your websites, business applications, files and databases. Intellisoft manages those servers day to day: applying security updates, watching performance, controlling access, checking backups and fixing faults before they interrupt work. We support servers in your office, with a hosting provider, and on AWS, Microsoft Azure or Google Cloud. Administrator accounts stay in your company's name, and the work is reported in plain language.",
+      "keywords": [
+        "server management services in india",
+        "managed server services",
+        "linux server management",
+        "windows server management"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "application-maintenance-support",
+      "practice": "support-maintenance",
+      "name": "Application Maintenance & Support",
+      "title": "Software & App Maintenance Services | Intellisoft",
+      "description": "Updates, security patches, fixes and improvements that keep your software and apps secure after launch. Application maintenance by Intellisoft.",
+      "h1": "Application maintenance and support",
+      "intro": "Software needs care after launch to stay secure, fast and useful. Intellisoft maintains your websites, apps and business software: applying security patches and upgrades, fixing issues, updating content and adding small improvements. We support software we built and software built by other teams, after a short review.",
+      "keywords": [
+        "software maintenance and support services",
+        "application maintenance services",
+        "website maintenance services",
+        "app maintenance"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "annual-maintenance-contract",
+      "practice": "support-maintenance",
+      "name": "Annual Maintenance Contracts",
+      "title": "Software & IT AMC Services in India | Intellisoft",
+      "description": "Planned yearly maintenance for your software, website and IT systems at a predictable cost, with guaranteed response times. AMC plans from Intellisoft.",
+      "h1": "Annual maintenance contracts (AMC)",
+      "intro": "An annual maintenance contract gives you planned care for your technology at a fixed, predictable cost. Intellisoft's AMC plans cover regular updates, security patches, backups, monitoring, bug fixes and a monthly allowance of changes, with guaranteed response times when something goes wrong, and a monthly report on what we did.",
+      "keywords": [
+        "software amc services",
+        "website amc services",
+        "it amc services",
+        "annual maintenance contract for software"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "it-helpdesk-support",
+      "practice": "support-maintenance",
+      "name": "IT Helpdesk & Technical Support",
+      "title": "IT Helpdesk & Technical Support Services | Intellisoft",
+      "description": "A responsive IT helpdesk that solves your team's technical problems remotely, wherever they work. Outsourced IT support from Intellisoft.",
+      "h1": "IT helpdesk and technical support",
+      "intro": "When your team can't log in, print or use a key system, work stops. Intellisoft's helpdesk resolves technical problems quickly by phone, email and remote access, wherever your staff work. We handle user accounts, devices, software issues and access requests, and track every request so you can see response times and recurring problems.",
+      "keywords": [
+        "it support services for small business",
+        "it helpdesk outsourcing",
+        "remote it support services",
+        "technical support services"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "bug-fixing",
+      "practice": "support-maintenance",
+      "name": "Bug Fixing & Issue Resolution",
+      "title": "Website & App Bug Fixing Services | Intellisoft",
+      "description": "Fast diagnosis and fixes for website, app and software problems, including systems built by others. Get your issue solved by Intellisoft.",
+      "h1": "Bug fixing and issue resolution",
+      "intro": "A broken checkout, a crashing app or a form that doesn't send costs you customers every hour. Intellisoft's engineers find the cause of website, app and software problems quickly, fix them properly and test the fix, including on systems built by other developers. We tell you what went wrong and how to stop it happening again.",
+      "keywords": [
+        "website bug fixing services",
+        "app bug fixing",
+        "fix website errors",
+        "software issue resolution"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "performance-optimisation",
+      "practice": "support-maintenance",
+      "name": "Website & App Performance Optimisation",
+      "title": "Website Speed & Performance Optimisation | Intellisoft",
+      "description": "Faster websites, apps and servers through monitoring and tuning. Better Google rankings and happier users. Performance optimisation by Intellisoft.",
+      "h1": "Website and app performance optimisation",
+      "intro": "Slow pages lose visitors and rank lower on Google. Intellisoft measures how fast your website, app and servers respond, finds what slows them down and fixes it, from images and code to databases and hosting. We then monitor performance so your systems stay fast as traffic grows.",
+      "keywords": [
+        "website speed optimization services",
+        "page speed optimization",
+        "application performance monitoring",
+        "core web vitals"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "backup-disaster-recovery",
+      "practice": "support-maintenance",
+      "name": "Backup & Disaster Recovery",
+      "title": "Data Backup & Disaster Recovery Services | Intellisoft",
+      "description": "Automatic backups and tested recovery plans that protect your business data and restore it fast. Protect your data with Intellisoft.",
+      "h1": "Backup and disaster recovery",
+      "intro": "Hardware fails, people make mistakes and ransomware attacks happen. Intellisoft sets up automatic, secure backups of your data and systems, keeps copies in separate locations, and tests restores regularly, so if something goes wrong your business is back up and running quickly.",
+      "keywords": [
+        "backup and disaster recovery services",
+        "data backup and disaster recovery services",
+        "cloud backup services for business"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "it-infrastructure-audit",
+      "practice": "support-maintenance",
+      "name": "IT Infrastructure Audit",
+      "title": "IT Infrastructure Audit Services | Intellisoft",
+      "description": "A full health check of your systems, security and IT costs, with a clear plan to fix what matters most. Book an IT audit with Intellisoft.",
+      "h1": "IT infrastructure audit",
+      "intro": "Not sure how secure, reliable or cost-effective your IT really is? Intellisoft's IT audit reviews your servers, networks, cloud accounts, software, backups and security, then gives you a clear report: what is working, what is at risk, and a prioritised plan with costs to fix it.",
+      "keywords": [
+        "it infrastructure audit services",
+        "it audit services for small business",
+        "it health check"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "branding-logo-design",
+      "practice": "digital-transformation",
+      "name": "Branding & Logo Design",
+      "title": "Logo Design & Branding Services in India | Intellisoft",
+      "description": "Logo design, brand identity, brand guidelines and stationery for new companies and growing brands across India. Editable files you fully own.",
+      "h1": "Logo design and branding services",
+      "intro": "Your brand is the first thing customers judge, often before they read a word about your business. Intellisoft designs logos and brand identities for newly registered companies, startups and established businesses across India, and gives you a complete, consistent system you can use on your website, documents, social media, packaging and signage.",
+      "keywords": [
+        "logo design company in India",
+        "branding company in India",
+        "brand identity design",
+        "logo design for new business",
+        "brand guidelines design",
+        "corporate identity design"
+      ],
+      "redirect_from": []
+    }
+  ]
+}

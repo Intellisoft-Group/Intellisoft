@@ -1,0 +1,61 @@
+{
+  "title": "UI vs UX Design: What Is the Difference and Why Both Matter",
+  "slug": "ui-vs-ux-design",
+  "metaTitle": "UI vs UX Design: What Is the Difference? | Intellisoft",
+  "metaDescription": "UI and UX are not the same. Learn the difference between user interface and user experience design, what each involves, and why your product needs both.",
+  "excerpt": "UI and UX are not the same. Learn the difference between user interface and user experience design, what each involves, and why your product needs both.",
+  "category": "Software Solutions",
+  "categorySlug": "software-solutions",
+  "author": "Intellisoft Team",
+  "targetKeyword": "ui vs ux",
+  "linksTo": [
+    "/enquiry?service=ui-ux-design",
+    "/services/mobile-app-development/",
+    "/services/ui-ux-design/",
+    "/services/website-development/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-09-03T05:00:00.000Z",
+  "updatedAt": "2023-09-03T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>UI vs UX Design: What Is the Difference and Why Both Matter</h1>\n<p>You may hear &quot;UI/UX design&quot; as if it were one thing. They are closely connected, but they are different. Understanding the difference helps you plan better websites and apps, and have clearer conversations with your design team.</p>\n<h2>What is UX design?</h2>\n<p>UX stands for user experience. It is about how easy and pleasant it is for someone to achieve their goal using your product.</p>\n<p>UX designers ask questions such as:</p>\n<ul>\n<li>Who are the users and what are they trying to do?</li>\n<li>What steps do they take?</li>\n<li>Where do they get confused or give up?</li>\n<li>How can we make it simpler?</li>\n</ul>\n<p><strong>UX work includes:</strong> user research, user journeys, information structure, wireframes, prototypes and usability testing.</p>\n<h2>What is UI design?</h2>\n<p>UI stands for user interface. It is about how the product looks and how each screen element behaves.</p>\n<p>UI designers decide:</p>\n<ul>\n<li>Layout, colours and typography.</li>\n<li>Buttons, icons, forms and menus.</li>\n<li>Spacing, visual hierarchy and consistency.</li>\n<li>How elements respond when tapped or clicked.</li>\n</ul>\n<p><strong>UI work includes:</strong> visual design, design systems, component libraries and interactive states.</p>\n<h2>Side-by-side comparison</h2>\n<table>\n<thead>\n<tr>\n<th>Factor</th>\n<th>UX design</th>\n<th>UI design</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Focus</td>\n<td>How it works</td>\n<td>How it looks and feels</td>\n</tr>\n<tr>\n<td>Main question</td>\n<td>Can users achieve their goal easily?</td>\n<td>Is each screen clear, attractive and consistent?</td>\n</tr>\n<tr>\n<td>Outputs</td>\n<td>Research, journeys, wireframes, prototypes</td>\n<td>Visual designs, style guides, components</td>\n</tr>\n<tr>\n<td>Measured by</td>\n<td>Task success, drop-offs, conversions</td>\n<td>Clarity, consistency, brand fit</td>\n</tr>\n<tr>\n<td>Analogy</td>\n<td>The layout and plumbing of a house</td>\n<td>The paint, furniture and fittings</td>\n</tr>\n</tbody></table>\n<h2>Why both matter</h2>\n<p>A beautiful app that is confusing loses users. An easy app that looks untrustworthy loses them too. Good products need both:</p>\n<ul>\n<li><strong>UX without UI:</strong> works, but feels unprofessional.</li>\n<li><strong>UI without UX:</strong> looks great, but people get stuck.</li>\n<li><strong>UX and UI together:</strong> easy to use and pleasant to look at, which builds trust and drives results.</li>\n</ul>\n<h2>How good design pays off</h2>\n<ul>\n<li>More enquiries and sales from the same traffic.</li>\n<li>Fewer support requests.</li>\n<li>Faster development, because decisions are made before coding.</li>\n<li>Higher customer satisfaction and loyalty.</li>\n</ul>\n<h2>The design process</h2>\n<ol>\n<li><strong>Understand users and goals.</strong></li>\n<li><strong>Map user journeys.</strong></li>\n<li><strong>Create wireframes</strong> to agree on structure.</li>\n<li><strong>Build clickable prototypes</strong> and test them.</li>\n<li><strong>Design the final UI</strong> with your brand.</li>\n<li><strong>Hand over to developers</strong> with clear specifications.</li>\n<li><strong>Measure and improve</strong> after launch.</li>\n</ol>\n<h2>How Intellisoft approaches design</h2>\n<p>At Intellisoft, our <a href=\"/services/ui-ux-design/\">UI/UX design</a> team combines research-led UX with clean, brand-consistent UI. Every <a href=\"/services/website-development/\">website</a> and <a href=\"/services/mobile-app-development/\">mobile app</a> we build goes through wireframes and prototypes before development, so you see and test the experience early.</p>\n<p><strong>Want a product that is easy to use?</strong> Share your project in our <a href=\"/enquiry?service=ui-ux-design\">Project Enquiry form</a>.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Can one designer do both UI and UX?</strong>\nYes. Many designers do both, especially on smaller projects. Larger projects may have specialists for each.</p>\n<p><strong>Do I need UX design for a simple website?</strong>\nYes, at a basic level. Even simple websites benefit from clear structure and easy paths to contact you.</p>\n<p><strong>What is a wireframe?</strong>\nA simple layout of a screen showing where content and buttons go, without final colours or images. It helps agree on structure before detailed design.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/ui-vs-ux-design-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/ui-vs-ux-design-card.webp",
+    "card_jpg": "/assets/images/blog/ui-vs-ux-design-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/ui-vs-ux-design-og.webp",
+    "hero_jpg": "/assets/images/blog/ui-vs-ux-design-og.jpg",
+    "alt": "Blog cover: UI vs UX Design: What Is the Difference and Why Both Matter"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/ui-vs-ux-design-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/ui-vs-ux-design-og.jpg\" alt=\"Blog cover: UI vs UX Design: What Is the Difference and Why Both Matter\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/ui-vs-ux-design-card.webp",
+    "jpg": "/assets/images/blog/ui-vs-ux-design-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: UI vs UX Design: What Is the Difference and Why Both Matter"
+  },
+  "faqs": [
+    {
+      "question": "Can one designer do both UI and UX?",
+      "answer": "Yes. Many designers do both, especially on smaller projects. Larger projects may have specialists for each."
+    },
+    {
+      "question": "Do I need UX design for a simple website?",
+      "answer": "Yes, at a basic level. Even simple websites benefit from clear structure and easy paths to contact you."
+    },
+    {
+      "question": "What is a wireframe?",
+      "answer": "A simple layout of a screen showing where content and buttons go, without final colours or images. It helps agree on structure before detailed design."
+    }
+  ],
+  "canonicalPath": "/blog/ui-vs-ux-design/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/ui-vs-ux-design-og.jpg",
+  "sourceFile": "56-ui-vs-ux-design.md",
+  "missingLinks": []
+}

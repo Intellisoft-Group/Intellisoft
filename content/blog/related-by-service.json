@@ -1,0 +1,1176 @@
+{
+  "/services/mobile-app-development/": [
+    {
+      "slug": "website-or-mobile-app-first",
+      "title": "Website or Mobile App: What Does Your Business Need First?",
+      "path": "/blog/website-or-mobile-app-first/",
+      "cardImage": {
+        "webp": "/assets/images/blog/website-or-mobile-app-first-card.webp",
+        "jpg": "/assets/images/blog/website-or-mobile-app-first-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Website or Mobile App: What Does Your Business Need First?"
+      }
+    },
+    {
+      "slug": "mobile-app-development-cost-factors-india",
+      "title": "What Affects the Cost of Mobile App Development in India",
+      "path": "/blog/mobile-app-development-cost-factors-india/",
+      "cardImage": {
+        "webp": "/assets/images/blog/mobile-app-development-cost-factors-india-card.webp",
+        "jpg": "/assets/images/blog/mobile-app-development-cost-factors-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: What Affects the Cost of Mobile App Development in India"
+      }
+    },
+    {
+      "slug": "what-is-an-mvp-how-to-build-one",
+      "title": "What Is an MVP and How to Build One for Your Startup",
+      "path": "/blog/what-is-an-mvp-how-to-build-one/",
+      "cardImage": {
+        "webp": "/assets/images/blog/what-is-an-mvp-how-to-build-one-card.webp",
+        "jpg": "/assets/images/blog/what-is-an-mvp-how-to-build-one-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: What Is an MVP and How to Build One for Your Startup"
+      }
+    }
+  ],
+  "/services/web-application-development/": [
+    {
+      "slug": "website-or-mobile-app-first",
+      "title": "Website or Mobile App: What Does Your Business Need First?",
+      "path": "/blog/website-or-mobile-app-first/",
+      "cardImage": {
+        "webp": "/assets/images/blog/website-or-mobile-app-first-card.webp",
+        "jpg": "/assets/images/blog/website-or-mobile-app-first-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Website or Mobile App: What Does Your Business Need First?"
+      }
+    },
+    {
+      "slug": "wordpress-vs-custom-website",
+      "title": "WordPress vs Custom Website: Which Is Better for Your Business?",
+      "path": "/blog/wordpress-vs-custom-website/",
+      "cardImage": {
+        "webp": "/assets/images/blog/wordpress-vs-custom-website-card.webp",
+        "jpg": "/assets/images/blog/wordpress-vs-custom-website-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: WordPress vs Custom Website: Which Is Better for Your Business?"
+      }
+    },
+    {
+      "slug": "native-vs-hybrid-vs-pwa",
+      "title": "Native App vs Hybrid App vs PWA: Which Should You Build?",
+      "path": "/blog/native-vs-hybrid-vs-pwa/",
+      "cardImage": {
+        "webp": "/assets/images/blog/native-vs-hybrid-vs-pwa-card.webp",
+        "jpg": "/assets/images/blog/native-vs-hybrid-vs-pwa-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Native App vs Hybrid App vs PWA: Which Should You Build?"
+      }
+    }
+  ],
+  "/services/website-development/": [
+    {
+      "slug": "website-or-mobile-app-first",
+      "title": "Website or Mobile App: What Does Your Business Need First?",
+      "path": "/blog/website-or-mobile-app-first/",
+      "cardImage": {
+        "webp": "/assets/images/blog/website-or-mobile-app-first-card.webp",
+        "jpg": "/assets/images/blog/website-or-mobile-app-first-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Website or Mobile App: What Does Your Business Need First?"
+      }
+    },
+    {
+      "slug": "digital-setup-checklist-new-company-india",
+      "title": "Digital Setup Checklist for a Newly Registered Company in India",
+      "path": "/blog/digital-setup-checklist-new-company-india/",
+      "cardImage": {
+        "webp": "/assets/images/blog/digital-setup-checklist-new-company-india-card.webp",
+        "jpg": "/assets/images/blog/digital-setup-checklist-new-company-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Digital Setup Checklist for a Newly Registered Company in India"
+      }
+    },
+    {
+      "slug": "website-not-getting-enquiries",
+      "title": "Why Is My Website Not Getting Enquiries? 10 Common Reasons",
+      "path": "/blog/website-not-getting-enquiries/",
+      "cardImage": {
+        "webp": "/assets/images/blog/website-not-getting-enquiries-card.webp",
+        "jpg": "/assets/images/blog/website-not-getting-enquiries-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Why Is My Website Not Getting Enquiries? 10 Common Reasons"
+      }
+    }
+  ],
+  "/services/digital-marketing/": [
+    {
+      "slug": "digital-setup-checklist-new-company-india",
+      "title": "Digital Setup Checklist for a Newly Registered Company in India",
+      "path": "/blog/digital-setup-checklist-new-company-india/",
+      "cardImage": {
+        "webp": "/assets/images/blog/digital-setup-checklist-new-company-india-card.webp",
+        "jpg": "/assets/images/blog/digital-setup-checklist-new-company-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Digital Setup Checklist for a Newly Registered Company in India"
+      }
+    },
+    {
+      "slug": "how-to-get-customers-for-new-business-india",
+      "title": "How to Get Customers for a New Business in India",
+      "path": "/blog/how-to-get-customers-for-new-business-india/",
+      "cardImage": {
+        "webp": "/assets/images/blog/how-to-get-customers-for-new-business-india-card.webp",
+        "jpg": "/assets/images/blog/how-to-get-customers-for-new-business-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Get Customers for a New Business in India"
+      }
+    },
+    {
+      "slug": "how-to-start-online-store-india",
+      "title": "How to Start an Online Store in India: A Complete Checklist",
+      "path": "/blog/how-to-start-online-store-india/",
+      "cardImage": {
+        "webp": "/assets/images/blog/how-to-start-online-store-india-card.webp",
+        "jpg": "/assets/images/blog/how-to-start-online-store-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Start an Online Store in India: A Complete Checklist"
+      }
+    }
+  ],
+  "/services/": [
+    {
+      "slug": "how-to-choose-a-technology-partner",
+      "title": "How to Choose a Technology Partner: 15 Things to Check",
+      "path": "/blog/how-to-choose-a-technology-partner/",
+      "cardImage": {
+        "webp": "/assets/images/blog/how-to-choose-a-technology-partner-card.webp",
+        "jpg": "/assets/images/blog/how-to-choose-a-technology-partner-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Choose a Technology Partner: 15 Things to Check"
+      }
+    }
+  ],
+  "/services/support-maintenance/": [
+    {
+      "slug": "how-to-choose-a-technology-partner",
+      "title": "How to Choose a Technology Partner: 15 Things to Check",
+      "path": "/blog/how-to-choose-a-technology-partner/",
+      "cardImage": {
+        "webp": "/assets/images/blog/how-to-choose-a-technology-partner-card.webp",
+        "jpg": "/assets/images/blog/how-to-choose-a-technology-partner-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Choose a Technology Partner: 15 Things to Check"
+      }
+    },
+    {
+      "slug": "freelancer-vs-agency-vs-technology-company",
+      "title": "Freelancer vs Agency vs Technology Company: Who Should Build Your Project?",
+      "path": "/blog/freelancer-vs-agency-vs-technology-company/",
+      "cardImage": {
+        "webp": "/assets/images/blog/freelancer-vs-agency-vs-technology-company-card.webp",
+        "jpg": "/assets/images/blog/freelancer-vs-agency-vs-technology-company-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Freelancer vs Agency vs Technology Company: Who Should Build Your Project?"
+      }
+    }
+  ],
+  "/services/api-integration/": [
+    {
+      "slug": "custom-software-vs-off-the-shelf",
+      "title": "Custom Software vs Off-the-Shelf Tools: How to Decide",
+      "path": "/blog/custom-software-vs-off-the-shelf/",
+      "cardImage": {
+        "webp": "/assets/images/blog/custom-software-vs-off-the-shelf-card.webp",
+        "jpg": "/assets/images/blog/custom-software-vs-off-the-shelf-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Custom Software vs Off-the-Shelf Tools: How to Decide"
+      }
+    },
+    {
+      "slug": "ai-chatbots-for-business",
+      "title": "AI Chatbots for Business: How They Work and What They Can Do",
+      "path": "/blog/ai-chatbots-for-business/",
+      "cardImage": {
+        "webp": "/assets/images/blog/ai-chatbots-for-business-card.webp",
+        "jpg": "/assets/images/blog/ai-chatbots-for-business-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: AI Chatbots for Business: How They Work and What They Can Do"
+      }
+    },
+    {
+      "slug": "whatsapp-business-api-vs-app",
+      "title": "WhatsApp Business API vs WhatsApp Business App: Which Do You Need?",
+      "path": "/blog/whatsapp-business-api-vs-app/",
+      "cardImage": {
+        "webp": "/assets/images/blog/whatsapp-business-api-vs-app-card.webp",
+        "jpg": "/assets/images/blog/whatsapp-business-api-vs-app-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: WhatsApp Business API vs WhatsApp Business App: Which Do You Need?"
+      }
+    }
+  ],
+  "/services/crm-erp-development/": [
+    {
+      "slug": "custom-software-vs-off-the-shelf",
+      "title": "Custom Software vs Off-the-Shelf Tools: How to Decide",
+      "path": "/blog/custom-software-vs-off-the-shelf/",
+      "cardImage": {
+        "webp": "/assets/images/blog/custom-software-vs-off-the-shelf-card.webp",
+        "jpg": "/assets/images/blog/custom-software-vs-off-the-shelf-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Custom Software vs Off-the-Shelf Tools: How to Decide"
+      }
+    },
+    {
+      "slug": "how-to-get-more-leads-small-business",
+      "title": "How to Get More Leads for a Small Business Online",
+      "path": "/blog/how-to-get-more-leads-small-business/",
+      "cardImage": {
+        "webp": "/assets/images/blog/how-to-get-more-leads-small-business-card.webp",
+        "jpg": "/assets/images/blog/how-to-get-more-leads-small-business-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Get More Leads for a Small Business Online"
+      }
+    },
+    {
+      "slug": "business-outgrown-spreadsheets",
+      "title": "Signs Your Business Has Outgrown Spreadsheets",
+      "path": "/blog/business-outgrown-spreadsheets/",
+      "cardImage": {
+        "webp": "/assets/images/blog/business-outgrown-spreadsheets-card.webp",
+        "jpg": "/assets/images/blog/business-outgrown-spreadsheets-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Signs Your Business Has Outgrown Spreadsheets"
+      }
+    }
+  ],
+  "/services/custom-software-development/": [
+    {
+      "slug": "custom-software-vs-off-the-shelf",
+      "title": "Custom Software vs Off-the-Shelf Tools: How to Decide",
+      "path": "/blog/custom-software-vs-off-the-shelf/",
+      "cardImage": {
+        "webp": "/assets/images/blog/custom-software-vs-off-the-shelf-card.webp",
+        "jpg": "/assets/images/blog/custom-software-vs-off-the-shelf-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Custom Software vs Off-the-Shelf Tools: How to Decide"
+      }
+    },
+    {
+      "slug": "freelancer-vs-agency-vs-technology-company",
+      "title": "Freelancer vs Agency vs Technology Company: Who Should Build Your Project?",
+      "path": "/blog/freelancer-vs-agency-vs-technology-company/",
+      "cardImage": {
+        "webp": "/assets/images/blog/freelancer-vs-agency-vs-technology-company-card.webp",
+        "jpg": "/assets/images/blog/freelancer-vs-agency-vs-technology-company-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Freelancer vs Agency vs Technology Company: Who Should Build Your Project?"
+      }
+    },
+    {
+      "slug": "choose-custom-software-company-india",
+      "title": "How to Choose a Custom Software Company in India: 12 Questions to Ask",
+      "path": "/blog/choose-custom-software-company-india/",
+      "cardImage": {
+        "webp": "/assets/images/blog/choose-custom-software-company-india-card.webp",
+        "jpg": "/assets/images/blog/choose-custom-software-company-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Choose a Custom Software Company in India: 12 Questions to Ask"
+      }
+    }
+  ],
+  "/services/performance-optimisation/": [
+    {
+      "slug": "website-not-getting-enquiries",
+      "title": "Why Is My Website Not Getting Enquiries? 10 Common Reasons",
+      "path": "/blog/website-not-getting-enquiries/",
+      "cardImage": {
+        "webp": "/assets/images/blog/website-not-getting-enquiries-card.webp",
+        "jpg": "/assets/images/blog/website-not-getting-enquiries-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Why Is My Website Not Getting Enquiries? 10 Common Reasons"
+      }
+    },
+    {
+      "slug": "why-is-my-website-slow",
+      "title": "Why Is My Website Slow? 12 Fixes That Improve Speed",
+      "path": "/blog/why-is-my-website-slow/",
+      "cardImage": {
+        "webp": "/assets/images/blog/why-is-my-website-slow-card.webp",
+        "jpg": "/assets/images/blog/why-is-my-website-slow-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Why Is My Website Slow? 12 Fixes That Improve Speed"
+      }
+    },
+    {
+      "slug": "how-long-does-seo-take",
+      "title": "How Long Does SEO Take to Show Results?",
+      "path": "/blog/how-long-does-seo-take/",
+      "cardImage": {
+        "webp": "/assets/images/blog/how-long-does-seo-take-card.webp",
+        "jpg": "/assets/images/blog/how-long-does-seo-take-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How Long Does SEO Take to Show Results?"
+      }
+    }
+  ],
+  "/services/seo/": [
+    {
+      "slug": "website-not-getting-enquiries",
+      "title": "Why Is My Website Not Getting Enquiries? 10 Common Reasons",
+      "path": "/blog/website-not-getting-enquiries/",
+      "cardImage": {
+        "webp": "/assets/images/blog/website-not-getting-enquiries-card.webp",
+        "jpg": "/assets/images/blog/website-not-getting-enquiries-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Why Is My Website Not Getting Enquiries? 10 Common Reasons"
+      }
+    },
+    {
+      "slug": "how-to-get-customers-for-new-business-india",
+      "title": "How to Get Customers for a New Business in India",
+      "path": "/blog/how-to-get-customers-for-new-business-india/",
+      "cardImage": {
+        "webp": "/assets/images/blog/how-to-get-customers-for-new-business-india-card.webp",
+        "jpg": "/assets/images/blog/how-to-get-customers-for-new-business-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Get Customers for a New Business in India"
+      }
+    },
+    {
+      "slug": "seo-for-new-businesses",
+      "title": "SEO for New Businesses: A Beginner's Guide",
+      "path": "/blog/seo-for-new-businesses/",
+      "cardImage": {
+        "webp": "/assets/images/blog/seo-for-new-businesses-card.webp",
+        "jpg": "/assets/images/blog/seo-for-new-businesses-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: SEO for New Businesses: A Beginner's Guide"
+      }
+    }
+  ],
+  "/services/mvp-product-development/": [
+    {
+      "slug": "mobile-app-development-cost-factors-india",
+      "title": "What Affects the Cost of Mobile App Development in India",
+      "path": "/blog/mobile-app-development-cost-factors-india/",
+      "cardImage": {
+        "webp": "/assets/images/blog/mobile-app-development-cost-factors-india-card.webp",
+        "jpg": "/assets/images/blog/mobile-app-development-cost-factors-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: What Affects the Cost of Mobile App Development in India"
+      }
+    },
+    {
+      "slug": "what-is-an-mvp-how-to-build-one",
+      "title": "What Is an MVP and How to Build One for Your Startup",
+      "path": "/blog/what-is-an-mvp-how-to-build-one/",
+      "cardImage": {
+        "webp": "/assets/images/blog/what-is-an-mvp-how-to-build-one-card.webp",
+        "jpg": "/assets/images/blog/what-is-an-mvp-how-to-build-one-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: What Is an MVP and How to Build One for Your Startup"
+      }
+    },
+    {
+      "slug": "flutter-vs-react-native",
+      "title": "Flutter vs React Native: Choosing the Right Framework for Your App",
+      "path": "/blog/flutter-vs-react-native/",
+      "cardImage": {
+        "webp": "/assets/images/blog/flutter-vs-react-native-card.webp",
+        "jpg": "/assets/images/blog/flutter-vs-react-native-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Flutter vs React Native: Choosing the Right Framework for Your App"
+      }
+    }
+  ],
+  "/platforms/whatsmark/": [
+    {
+      "slug": "whatsapp-chatbot-for-business",
+      "title": "WhatsApp Chatbot for Business: Setup, Uses and Benefits",
+      "path": "/blog/whatsapp-chatbot-for-business/",
+      "cardImage": {
+        "webp": "/assets/images/blog/whatsapp-chatbot-for-business-card.webp",
+        "jpg": "/assets/images/blog/whatsapp-chatbot-for-business-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: WhatsApp Chatbot for Business: Setup, Uses and Benefits"
+      }
+    },
+    {
+      "slug": "whatsapp-marketing-rules-best-practices",
+      "title": "WhatsApp Marketing for Businesses: Rules and Best Practices",
+      "path": "/blog/whatsapp-marketing-rules-best-practices/",
+      "cardImage": {
+        "webp": "/assets/images/blog/whatsapp-marketing-rules-best-practices-card.webp",
+        "jpg": "/assets/images/blog/whatsapp-marketing-rules-best-practices-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: WhatsApp Marketing for Businesses: Rules and Best Practices"
+      }
+    },
+    {
+      "slug": "whatsapp-business-api-vs-app",
+      "title": "WhatsApp Business API vs WhatsApp Business App: Which Do You Need?",
+      "path": "/blog/whatsapp-business-api-vs-app/",
+      "cardImage": {
+        "webp": "/assets/images/blog/whatsapp-business-api-vs-app-card.webp",
+        "jpg": "/assets/images/blog/whatsapp-business-api-vs-app-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: WhatsApp Business API vs WhatsApp Business App: Which Do You Need?"
+      }
+    }
+  ],
+  "/services/ai-chatbot-agent-development/": [
+    {
+      "slug": "whatsapp-chatbot-for-business",
+      "title": "WhatsApp Chatbot for Business: Setup, Uses and Benefits",
+      "path": "/blog/whatsapp-chatbot-for-business/",
+      "cardImage": {
+        "webp": "/assets/images/blog/whatsapp-chatbot-for-business-card.webp",
+        "jpg": "/assets/images/blog/whatsapp-chatbot-for-business-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: WhatsApp Chatbot for Business: Setup, Uses and Benefits"
+      }
+    },
+    {
+      "slug": "ways-small-businesses-can-use-ai",
+      "title": "10 Practical Ways Small Businesses in India Can Use AI",
+      "path": "/blog/ways-small-businesses-can-use-ai/",
+      "cardImage": {
+        "webp": "/assets/images/blog/ways-small-businesses-can-use-ai-card.webp",
+        "jpg": "/assets/images/blog/ways-small-businesses-can-use-ai-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: 10 Practical Ways Small Businesses in India Can Use AI"
+      }
+    },
+    {
+      "slug": "ai-chatbots-for-business",
+      "title": "AI Chatbots for Business: How They Work and What They Can Do",
+      "path": "/blog/ai-chatbots-for-business/",
+      "cardImage": {
+        "webp": "/assets/images/blog/ai-chatbots-for-business-card.webp",
+        "jpg": "/assets/images/blog/ai-chatbots-for-business-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: AI Chatbots for Business: How They Work and What They Can Do"
+      }
+    }
+  ],
+  "/services/managed-it-infrastructure/": [
+    {
+      "slug": "first-steps-after-company-registration",
+      "title": "Business Email, Domain and Website: First Steps After Company Registration",
+      "path": "/blog/first-steps-after-company-registration/",
+      "cardImage": {
+        "webp": "/assets/images/blog/first-steps-after-company-registration-card.webp",
+        "jpg": "/assets/images/blog/first-steps-after-company-registration-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Business Email, Domain and Website: First Steps After Company Registration"
+      }
+    },
+    {
+      "slug": "how-to-choose-domain-name",
+      "title": "How to Choose a Domain Name for Your Business",
+      "path": "/blog/how-to-choose-domain-name/",
+      "cardImage": {
+        "webp": "/assets/images/blog/how-to-choose-domain-name-card.webp",
+        "jpg": "/assets/images/blog/how-to-choose-domain-name-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Choose a Domain Name for Your Business"
+      }
+    },
+    {
+      "slug": "on-premise-vs-cloud",
+      "title": "On-Premise vs Cloud: Which Is Right for Your Business?",
+      "path": "/blog/on-premise-vs-cloud/",
+      "cardImage": {
+        "webp": "/assets/images/blog/on-premise-vs-cloud-card.webp",
+        "jpg": "/assets/images/blog/on-premise-vs-cloud-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: On-Premise vs Cloud: Which Is Right for Your Business?"
+      }
+    }
+  ],
+  "/services/ui-ux-design/": [
+    {
+      "slug": "how-to-plan-a-business-website",
+      "title": "How to Plan a Business Website: A Step-by-Step Guide",
+      "path": "/blog/how-to-plan-a-business-website/",
+      "cardImage": {
+        "webp": "/assets/images/blog/how-to-plan-a-business-website-card.webp",
+        "jpg": "/assets/images/blog/how-to-plan-a-business-website-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Plan a Business Website: A Step-by-Step Guide"
+      }
+    },
+    {
+      "slug": "website-requirements-template",
+      "title": "Website Requirements Template: What to Give Your Website Company",
+      "path": "/blog/website-requirements-template/",
+      "cardImage": {
+        "webp": "/assets/images/blog/website-requirements-template-card.webp",
+        "jpg": "/assets/images/blog/website-requirements-template-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Website Requirements Template: What to Give Your Website Company"
+      }
+    },
+    {
+      "slug": "mobile-app-requirements-template",
+      "title": "Mobile App Requirements Template for Business Owners",
+      "path": "/blog/mobile-app-requirements-template/",
+      "cardImage": {
+        "webp": "/assets/images/blog/mobile-app-requirements-template-card.webp",
+        "jpg": "/assets/images/blog/mobile-app-requirements-template-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Mobile App Requirements Template for Business Owners"
+      }
+    }
+  ],
+  "/services/application-maintenance-support/": [
+    {
+      "slug": "website-cost-and-timeline-factors",
+      "title": "What Affects the Cost and Timeline of a Business Website",
+      "path": "/blog/website-cost-and-timeline-factors/",
+      "cardImage": {
+        "webp": "/assets/images/blog/website-cost-and-timeline-factors-card.webp",
+        "jpg": "/assets/images/blog/website-cost-and-timeline-factors-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: What Affects the Cost and Timeline of a Business Website"
+      }
+    },
+    {
+      "slug": "choose-custom-software-company-india",
+      "title": "How to Choose a Custom Software Company in India: 12 Questions to Ask",
+      "path": "/blog/choose-custom-software-company-india/",
+      "cardImage": {
+        "webp": "/assets/images/blog/choose-custom-software-company-india-card.webp",
+        "jpg": "/assets/images/blog/choose-custom-software-company-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Choose a Custom Software Company in India: 12 Questions to Ask"
+      }
+    },
+    {
+      "slug": "why-is-my-website-slow",
+      "title": "Why Is My Website Slow? 12 Fixes That Improve Speed",
+      "path": "/blog/why-is-my-website-slow/",
+      "cardImage": {
+        "webp": "/assets/images/blog/why-is-my-website-slow-card.webp",
+        "jpg": "/assets/images/blog/why-is-my-website-slow-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Why Is My Website Slow? 12 Fixes That Improve Speed"
+      }
+    }
+  ],
+  "/services/ecommerce-development/": [
+    {
+      "slug": "website-cost-and-timeline-factors",
+      "title": "What Affects the Cost and Timeline of a Business Website",
+      "path": "/blog/website-cost-and-timeline-factors/",
+      "cardImage": {
+        "webp": "/assets/images/blog/website-cost-and-timeline-factors-card.webp",
+        "jpg": "/assets/images/blog/website-cost-and-timeline-factors-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: What Affects the Cost and Timeline of a Business Website"
+      }
+    },
+    {
+      "slug": "how-to-start-online-store-india",
+      "title": "How to Start an Online Store in India: A Complete Checklist",
+      "path": "/blog/how-to-start-online-store-india/",
+      "cardImage": {
+        "webp": "/assets/images/blog/how-to-start-online-store-india-card.webp",
+        "jpg": "/assets/images/blog/how-to-start-online-store-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Start an Online Store in India: A Complete Checklist"
+      }
+    },
+    {
+      "slug": "shopify-vs-woocommerce-vs-custom-ecommerce",
+      "title": "Shopify vs WooCommerce vs Custom E-commerce: Which Is Right for Your Brand?",
+      "path": "/blog/shopify-vs-woocommerce-vs-custom-ecommerce/",
+      "cardImage": {
+        "webp": "/assets/images/blog/shopify-vs-woocommerce-vs-custom-ecommerce-card.webp",
+        "jpg": "/assets/images/blog/shopify-vs-woocommerce-vs-custom-ecommerce-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Shopify vs WooCommerce vs Custom E-commerce: Which Is Right for Your Brand?"
+      }
+    }
+  ],
+  "/services/software-testing-qa/": [
+    {
+      "slug": "how-long-to-build-a-mobile-app",
+      "title": "How Long Does It Take to Build a Mobile App? Every Stage Explained",
+      "path": "/blog/how-long-to-build-a-mobile-app/",
+      "cardImage": {
+        "webp": "/assets/images/blog/how-long-to-build-a-mobile-app-card.webp",
+        "jpg": "/assets/images/blog/how-long-to-build-a-mobile-app-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How Long Does It Take to Build a Mobile App? Every Stage Explained"
+      }
+    },
+    {
+      "slug": "questions-to-ask-app-development-company",
+      "title": "Questions to Ask Before Hiring an App Development Company",
+      "path": "/blog/questions-to-ask-app-development-company/",
+      "cardImage": {
+        "webp": "/assets/images/blog/questions-to-ask-app-development-company-card.webp",
+        "jpg": "/assets/images/blog/questions-to-ask-app-development-company-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Questions to Ask Before Hiring an App Development Company"
+      }
+    },
+    {
+      "slug": "manual-vs-automation-testing",
+      "title": "Manual vs Automation Testing: When to Use Each",
+      "path": "/blog/manual-vs-automation-testing/",
+      "cardImage": {
+        "webp": "/assets/images/blog/manual-vs-automation-testing-card.webp",
+        "jpg": "/assets/images/blog/manual-vs-automation-testing-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Manual vs Automation Testing: When to Use Each"
+      }
+    }
+  ],
+  "/services/ai-ml-solutions/": [
+    {
+      "slug": "ways-small-businesses-can-use-ai",
+      "title": "10 Practical Ways Small Businesses in India Can Use AI",
+      "path": "/blog/ways-small-businesses-can-use-ai/",
+      "cardImage": {
+        "webp": "/assets/images/blog/ways-small-businesses-can-use-ai-card.webp",
+        "jpg": "/assets/images/blog/ways-small-businesses-can-use-ai-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: 10 Practical Ways Small Businesses in India Can Use AI"
+      }
+    },
+    {
+      "slug": "ai-chatbots-for-business",
+      "title": "AI Chatbots for Business: How They Work and What They Can Do",
+      "path": "/blog/ai-chatbots-for-business/",
+      "cardImage": {
+        "webp": "/assets/images/blog/ai-chatbots-for-business-card.webp",
+        "jpg": "/assets/images/blog/ai-chatbots-for-business-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: AI Chatbots for Business: How They Work and What They Can Do"
+      }
+    },
+    {
+      "slug": "how-to-start-ai-project",
+      "title": "How to Start an AI Project: Data, Cost Factors and First Steps",
+      "path": "/blog/how-to-start-ai-project/",
+      "cardImage": {
+        "webp": "/assets/images/blog/how-to-start-ai-project-card.webp",
+        "jpg": "/assets/images/blog/how-to-start-ai-project-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Start an AI Project: Data, Cost Factors and First Steps"
+      }
+    }
+  ],
+  "/services/data-analytics-bi/": [
+    {
+      "slug": "ways-small-businesses-can-use-ai",
+      "title": "10 Practical Ways Small Businesses in India Can Use AI",
+      "path": "/blog/ways-small-businesses-can-use-ai/",
+      "cardImage": {
+        "webp": "/assets/images/blog/ways-small-businesses-can-use-ai-card.webp",
+        "jpg": "/assets/images/blog/ways-small-businesses-can-use-ai-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: 10 Practical Ways Small Businesses in India Can Use AI"
+      }
+    },
+    {
+      "slug": "how-to-start-ai-project",
+      "title": "How to Start an AI Project: Data, Cost Factors and First Steps",
+      "path": "/blog/how-to-start-ai-project/",
+      "cardImage": {
+        "webp": "/assets/images/blog/how-to-start-ai-project-card.webp",
+        "jpg": "/assets/images/blog/how-to-start-ai-project-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Start an AI Project: Data, Cost Factors and First Steps"
+      }
+    },
+    {
+      "slug": "power-bi-dashboards-what-to-track",
+      "title": "Power BI Dashboards: What Business Owners Should Track",
+      "path": "/blog/power-bi-dashboards-what-to-track/",
+      "cardImage": {
+        "webp": "/assets/images/blog/power-bi-dashboards-what-to-track-card.webp",
+        "jpg": "/assets/images/blog/power-bi-dashboards-what-to-track-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Power BI Dashboards: What Business Owners Should Track"
+      }
+    }
+  ],
+  "/services/backup-disaster-recovery/": [
+    {
+      "slug": "cybersecurity-checklist-small-business-india",
+      "title": "Cybersecurity Checklist for Small Businesses in India",
+      "path": "/blog/cybersecurity-checklist-small-business-india/",
+      "cardImage": {
+        "webp": "/assets/images/blog/cybersecurity-checklist-small-business-india-card.webp",
+        "jpg": "/assets/images/blog/cybersecurity-checklist-small-business-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Cybersecurity Checklist for Small Businesses in India"
+      }
+    },
+    {
+      "slug": "why-website-needs-regular-maintenance",
+      "title": "Why Your Website Needs Regular Maintenance",
+      "path": "/blog/why-website-needs-regular-maintenance/",
+      "cardImage": {
+        "webp": "/assets/images/blog/why-website-needs-regular-maintenance-card.webp",
+        "jpg": "/assets/images/blog/why-website-needs-regular-maintenance-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Why Your Website Needs Regular Maintenance"
+      }
+    },
+    {
+      "slug": "managed-it-services-guide",
+      "title": "Managed IT Services: What They Include and When to Outsource",
+      "path": "/blog/managed-it-services-guide/",
+      "cardImage": {
+        "webp": "/assets/images/blog/managed-it-services-guide-card.webp",
+        "jpg": "/assets/images/blog/managed-it-services-guide-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Managed IT Services: What They Include and When to Outsource"
+      }
+    }
+  ],
+  "/services/cybersecurity/": [
+    {
+      "slug": "cybersecurity-checklist-small-business-india",
+      "title": "Cybersecurity Checklist for Small Businesses in India",
+      "path": "/blog/cybersecurity-checklist-small-business-india/",
+      "cardImage": {
+        "webp": "/assets/images/blog/cybersecurity-checklist-small-business-india-card.webp",
+        "jpg": "/assets/images/blog/cybersecurity-checklist-small-business-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Cybersecurity Checklist for Small Businesses in India"
+      }
+    },
+    {
+      "slug": "dpdp-act-2023-what-businesses-must-do",
+      "title": "DPDP Act 2023: What Businesses Must Do to Protect Customer Data",
+      "path": "/blog/dpdp-act-2023-what-businesses-must-do/",
+      "cardImage": {
+        "webp": "/assets/images/blog/dpdp-act-2023-what-businesses-must-do-card.webp",
+        "jpg": "/assets/images/blog/dpdp-act-2023-what-businesses-must-do-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: DPDP Act 2023: What Businesses Must Do to Protect Customer Data"
+      }
+    },
+    {
+      "slug": "build-customer-portal",
+      "title": "How to Build a Customer Portal for Your Business",
+      "path": "/blog/build-customer-portal/",
+      "cardImage": {
+        "webp": "/assets/images/blog/build-customer-portal-card.webp",
+        "jpg": "/assets/images/blog/build-customer-portal-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Build a Customer Portal for Your Business"
+      }
+    }
+  ],
+  "/services/it-infrastructure-audit/": [
+    {
+      "slug": "cybersecurity-checklist-small-business-india",
+      "title": "Cybersecurity Checklist for Small Businesses in India",
+      "path": "/blog/cybersecurity-checklist-small-business-india/",
+      "cardImage": {
+        "webp": "/assets/images/blog/cybersecurity-checklist-small-business-india-card.webp",
+        "jpg": "/assets/images/blog/cybersecurity-checklist-small-business-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Cybersecurity Checklist for Small Businesses in India"
+      }
+    },
+    {
+      "slug": "dpdp-act-2023-what-businesses-must-do",
+      "title": "DPDP Act 2023: What Businesses Must Do to Protect Customer Data",
+      "path": "/blog/dpdp-act-2023-what-businesses-must-do/",
+      "cardImage": {
+        "webp": "/assets/images/blog/dpdp-act-2023-what-businesses-must-do-card.webp",
+        "jpg": "/assets/images/blog/dpdp-act-2023-what-businesses-must-do-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: DPDP Act 2023: What Businesses Must Do to Protect Customer Data"
+      }
+    },
+    {
+      "slug": "what-is-vapt-testing",
+      "title": "What Is VAPT Testing and Does Your Business Need It?",
+      "path": "/blog/what-is-vapt-testing/",
+      "cardImage": {
+        "webp": "/assets/images/blog/what-is-vapt-testing-card.webp",
+        "jpg": "/assets/images/blog/what-is-vapt-testing-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: What Is VAPT Testing and Does Your Business Need It?"
+      }
+    }
+  ],
+  "/services/aws/": [
+    {
+      "slug": "aws-vs-azure-vs-google-cloud",
+      "title": "AWS vs Azure vs Google Cloud: Which Suits Your Business?",
+      "path": "/blog/aws-vs-azure-vs-google-cloud/",
+      "cardImage": {
+        "webp": "/assets/images/blog/aws-vs-azure-vs-google-cloud-card.webp",
+        "jpg": "/assets/images/blog/aws-vs-azure-vs-google-cloud-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: AWS vs Azure vs Google Cloud: Which Suits Your Business?"
+      }
+    },
+    {
+      "slug": "cloud-migration-checklist",
+      "title": "Cloud Migration Checklist for Growing Businesses",
+      "path": "/blog/cloud-migration-checklist/",
+      "cardImage": {
+        "webp": "/assets/images/blog/cloud-migration-checklist-card.webp",
+        "jpg": "/assets/images/blog/cloud-migration-checklist-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Cloud Migration Checklist for Growing Businesses"
+      }
+    },
+    {
+      "slug": "reduce-aws-bill",
+      "title": "How to Reduce Your AWS Bill: Practical Cost Optimisation Tips",
+      "path": "/blog/reduce-aws-bill/",
+      "cardImage": {
+        "webp": "/assets/images/blog/reduce-aws-bill-card.webp",
+        "jpg": "/assets/images/blog/reduce-aws-bill-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Reduce Your AWS Bill: Practical Cost Optimisation Tips"
+      }
+    }
+  ],
+  "/services/cloud-it-infrastructure/": [
+    {
+      "slug": "aws-vs-azure-vs-google-cloud",
+      "title": "AWS vs Azure vs Google Cloud: Which Suits Your Business?",
+      "path": "/blog/aws-vs-azure-vs-google-cloud/",
+      "cardImage": {
+        "webp": "/assets/images/blog/aws-vs-azure-vs-google-cloud-card.webp",
+        "jpg": "/assets/images/blog/aws-vs-azure-vs-google-cloud-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: AWS vs Azure vs Google Cloud: Which Suits Your Business?"
+      }
+    },
+    {
+      "slug": "on-premise-vs-cloud",
+      "title": "On-Premise vs Cloud: Which Is Right for Your Business?",
+      "path": "/blog/on-premise-vs-cloud/",
+      "cardImage": {
+        "webp": "/assets/images/blog/on-premise-vs-cloud-card.webp",
+        "jpg": "/assets/images/blog/on-premise-vs-cloud-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: On-Premise vs Cloud: Which Is Right for Your Business?"
+      }
+    }
+  ],
+  "/services/cloud-migration/": [
+    {
+      "slug": "aws-vs-azure-vs-google-cloud",
+      "title": "AWS vs Azure vs Google Cloud: Which Suits Your Business?",
+      "path": "/blog/aws-vs-azure-vs-google-cloud/",
+      "cardImage": {
+        "webp": "/assets/images/blog/aws-vs-azure-vs-google-cloud-card.webp",
+        "jpg": "/assets/images/blog/aws-vs-azure-vs-google-cloud-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: AWS vs Azure vs Google Cloud: Which Suits Your Business?"
+      }
+    },
+    {
+      "slug": "digital-transformation-small-business",
+      "title": "Digital Transformation for Small Businesses: Where to Start",
+      "path": "/blog/digital-transformation-small-business/",
+      "cardImage": {
+        "webp": "/assets/images/blog/digital-transformation-small-business-card.webp",
+        "jpg": "/assets/images/blog/digital-transformation-small-business-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Digital Transformation for Small Businesses: Where to Start"
+      }
+    },
+    {
+      "slug": "how-to-build-saas-product",
+      "title": "How to Build a SaaS Product: From Idea to First Customers",
+      "path": "/blog/how-to-build-saas-product/",
+      "cardImage": {
+        "webp": "/assets/images/blog/how-to-build-saas-product-card.webp",
+        "jpg": "/assets/images/blog/how-to-build-saas-product-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Build a SaaS Product: From Idea to First Customers"
+      }
+    }
+  ],
+  "/services/google-cloud/": [
+    {
+      "slug": "aws-vs-azure-vs-google-cloud",
+      "title": "AWS vs Azure vs Google Cloud: Which Suits Your Business?",
+      "path": "/blog/aws-vs-azure-vs-google-cloud/",
+      "cardImage": {
+        "webp": "/assets/images/blog/aws-vs-azure-vs-google-cloud-card.webp",
+        "jpg": "/assets/images/blog/aws-vs-azure-vs-google-cloud-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: AWS vs Azure vs Google Cloud: Which Suits Your Business?"
+      }
+    },
+    {
+      "slug": "cloud-migration-checklist",
+      "title": "Cloud Migration Checklist for Growing Businesses",
+      "path": "/blog/cloud-migration-checklist/",
+      "cardImage": {
+        "webp": "/assets/images/blog/cloud-migration-checklist-card.webp",
+        "jpg": "/assets/images/blog/cloud-migration-checklist-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Cloud Migration Checklist for Growing Businesses"
+      }
+    }
+  ],
+  "/services/microsoft-azure/": [
+    {
+      "slug": "aws-vs-azure-vs-google-cloud",
+      "title": "AWS vs Azure vs Google Cloud: Which Suits Your Business?",
+      "path": "/blog/aws-vs-azure-vs-google-cloud/",
+      "cardImage": {
+        "webp": "/assets/images/blog/aws-vs-azure-vs-google-cloud-card.webp",
+        "jpg": "/assets/images/blog/aws-vs-azure-vs-google-cloud-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: AWS vs Azure vs Google Cloud: Which Suits Your Business?"
+      }
+    },
+    {
+      "slug": "power-bi-dashboards-what-to-track",
+      "title": "Power BI Dashboards: What Business Owners Should Track",
+      "path": "/blog/power-bi-dashboards-what-to-track/",
+      "cardImage": {
+        "webp": "/assets/images/blog/power-bi-dashboards-what-to-track-card.webp",
+        "jpg": "/assets/images/blog/power-bi-dashboards-what-to-track-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Power BI Dashboards: What Business Owners Should Track"
+      }
+    },
+    {
+      "slug": "cloud-migration-checklist",
+      "title": "Cloud Migration Checklist for Growing Businesses",
+      "path": "/blog/cloud-migration-checklist/",
+      "cardImage": {
+        "webp": "/assets/images/blog/cloud-migration-checklist-card.webp",
+        "jpg": "/assets/images/blog/cloud-migration-checklist-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Cloud Migration Checklist for Growing Businesses"
+      }
+    }
+  ],
+  "/services/saas-development/": [
+    {
+      "slug": "build-tech-product-without-technical-cofounder",
+      "title": "How to Build a Tech Product Without a Technical Co-founder",
+      "path": "/blog/build-tech-product-without-technical-cofounder/",
+      "cardImage": {
+        "webp": "/assets/images/blog/build-tech-product-without-technical-cofounder-card.webp",
+        "jpg": "/assets/images/blog/build-tech-product-without-technical-cofounder-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Build a Tech Product Without a Technical Co-founder"
+      }
+    },
+    {
+      "slug": "how-to-build-saas-product",
+      "title": "How to Build a SaaS Product: From Idea to First Customers",
+      "path": "/blog/how-to-build-saas-product/",
+      "cardImage": {
+        "webp": "/assets/images/blog/how-to-build-saas-product-card.webp",
+        "jpg": "/assets/images/blog/how-to-build-saas-product-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Build a SaaS Product: From Idea to First Customers"
+      }
+    }
+  ],
+  "/services/digital-transformation-consulting/": [
+    {
+      "slug": "digital-transformation-small-business",
+      "title": "Digital Transformation for Small Businesses: Where to Start",
+      "path": "/blog/digital-transformation-small-business/",
+      "cardImage": {
+        "webp": "/assets/images/blog/digital-transformation-small-business-card.webp",
+        "jpg": "/assets/images/blog/digital-transformation-small-business-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Digital Transformation for Small Businesses: Where to Start"
+      }
+    }
+  ],
+  "/services/annual-maintenance-contract/": [
+    {
+      "slug": "why-website-needs-regular-maintenance",
+      "title": "Why Your Website Needs Regular Maintenance",
+      "path": "/blog/why-website-needs-regular-maintenance/",
+      "cardImage": {
+        "webp": "/assets/images/blog/why-website-needs-regular-maintenance-card.webp",
+        "jpg": "/assets/images/blog/why-website-needs-regular-maintenance-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Why Your Website Needs Regular Maintenance"
+      }
+    },
+    {
+      "slug": "what-should-software-amc-include",
+      "title": "What Should a Software AMC Include? A Checklist",
+      "path": "/blog/what-should-software-amc-include/",
+      "cardImage": {
+        "webp": "/assets/images/blog/what-should-software-amc-include-card.webp",
+        "jpg": "/assets/images/blog/what-should-software-amc-include-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: What Should a Software AMC Include? A Checklist"
+      }
+    }
+  ],
+  "/services/devops-automation/": [
+    {
+      "slug": "manual-vs-automation-testing",
+      "title": "Manual vs Automation Testing: When to Use Each",
+      "path": "/blog/manual-vs-automation-testing/",
+      "cardImage": {
+        "webp": "/assets/images/blog/manual-vs-automation-testing-card.webp",
+        "jpg": "/assets/images/blog/manual-vs-automation-testing-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Manual vs Automation Testing: When to Use Each"
+      }
+    },
+    {
+      "slug": "reduce-aws-bill",
+      "title": "How to Reduce Your AWS Bill: Practical Cost Optimisation Tips",
+      "path": "/blog/reduce-aws-bill/",
+      "cardImage": {
+        "webp": "/assets/images/blog/reduce-aws-bill-card.webp",
+        "jpg": "/assets/images/blog/reduce-aws-bill-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Reduce Your AWS Bill: Practical Cost Optimisation Tips"
+      }
+    }
+  ],
+  "/services/it-helpdesk-support/": [
+    {
+      "slug": "managed-it-services-guide",
+      "title": "Managed IT Services: What They Include and When to Outsource",
+      "path": "/blog/managed-it-services-guide/",
+      "cardImage": {
+        "webp": "/assets/images/blog/managed-it-services-guide-card.webp",
+        "jpg": "/assets/images/blog/managed-it-services-guide-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Managed IT Services: What They Include and When to Outsource"
+      }
+    },
+    {
+      "slug": "in-house-vs-outsourced-it-support",
+      "title": "In-House IT vs Outsourced IT Support for Small Businesses",
+      "path": "/blog/in-house-vs-outsourced-it-support/",
+      "cardImage": {
+        "webp": "/assets/images/blog/in-house-vs-outsourced-it-support-card.webp",
+        "jpg": "/assets/images/blog/in-house-vs-outsourced-it-support-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: In-House IT vs Outsourced IT Support for Small Businesses"
+      }
+    }
+  ],
+  "/services/bug-fixing/": [
+    {
+      "slug": "what-should-software-amc-include",
+      "title": "What Should a Software AMC Include? A Checklist",
+      "path": "/blog/what-should-software-amc-include/",
+      "cardImage": {
+        "webp": "/assets/images/blog/what-should-software-amc-include-card.webp",
+        "jpg": "/assets/images/blog/what-should-software-amc-include-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: What Should a Software AMC Include? A Checklist"
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "banner": "Intellisoft never requests payment for job offers. Beware of scams and report any suspicious activity immediately.",
+  "intro": "Build your future with Intellisoft — a digital-first, cloud-first, AI-ready technology partner at the forefront of business evolution.",
+  "openings": [
+    {
+      "id": "fullstack",
+      "title": "Full Stack Developer",
+      "type": "Full-time",
+      "team": "Engineering"
+    },
+    {
+      "id": "uiux",
+      "title": "UI/UX Designer",
+      "type": "Full-time",
+      "team": "Design"
+    },
+    {
+      "id": "cloud",
+      "title": "Cloud Engineer (AWS/Azure)",
+      "type": "Full-time",
+      "team": "Infrastructure"
+    },
+    {
+      "id": "ba",
+      "title": "Business Analyst",
+      "type": "Full-time",
+      "team": "Consulting"
+    },
+    {
+      "id": "intern-dev",
+      "title": "Software Development Intern",
+      "type": "Internship",
+      "team": "Engineering"
+    },
+    {
+      "id": "intern-marketing",
+      "title": "Digital Marketing Intern",
+      "type": "Internship",
+      "team": "Growth"
+    }
+  ]
+}

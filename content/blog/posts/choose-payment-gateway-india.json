@@ -1,0 +1,61 @@
+{
+  "title": "Choosing a Payment Gateway for Your Online Store in India",
+  "slug": "choose-payment-gateway-india",
+  "metaTitle": "Choosing a Payment Gateway in India | Intellisoft",
+  "metaDescription": "How to choose a payment gateway for your online store in India: payment methods, charges, settlement, integration, security and the questions to ask.",
+  "excerpt": "How to choose a payment gateway for your online store in India: payment methods, charges, settlement, integration, security and the questions to ask.",
+  "category": "Software Solutions",
+  "categorySlug": "software-solutions",
+  "author": "Intellisoft Team",
+  "targetKeyword": "payment gateway for ecommerce website india",
+  "linksTo": [
+    "/enquiry?service=ecommerce-development",
+    "/services/api-integration/",
+    "/services/ecommerce-development/",
+    "/services/website-development/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-08-23T05:00:00.000Z",
+  "updatedAt": "2023-08-23T05:00:00.000Z",
+  "readingTimeMin": 4,
+  "bodyHtml": "<h1>Choosing a Payment Gateway for Your Online Store in India</h1>\n<p>A payment gateway connects your website or app to banks and payment networks, so customers can pay by UPI, card, net banking or wallet. The gateway you choose affects how many customers complete their purchase, how much you pay in charges and how quickly money reaches your bank account.</p>\n<p>This guide explains what to compare and the questions to ask before you choose.</p>\n<h2>Popular payment gateways in India</h2>\n<p>Widely used options include Razorpay, Cashfree, PayU, CCAvenue and others. Each offers a similar core service, but they differ in features, pricing, support and how easily they connect to your platform. Always check each provider&#39;s current terms on their official website.</p>\n<h2>What to compare</h2>\n<h3>1. Payment methods</h3>\n<p>Make sure the gateway supports the methods your customers use: UPI, debit and credit cards, net banking, wallets, and options such as EMI or pay later if relevant to your products.</p>\n<h3>2. Charges</h3>\n<p>Compare transaction fees for each payment method, any setup or annual fees, and charges for international payments, refunds or extra features.</p>\n<h3>3. Settlement time</h3>\n<p>Check how quickly money reaches your bank account after a payment, and whether faster settlement is available.</p>\n<h3>4. Integration with your platform</h3>\n<p>Check for ready plugins for Shopify, WooCommerce or your platform, and good APIs and documentation for custom websites and apps.</p>\n<h3>5. Checkout experience</h3>\n<p>A fast, mobile-friendly checkout with saved payment methods and clear steps reduces abandoned carts.</p>\n<h3>6. Success rates</h3>\n<p>Payment failures lose sales. Ask about success rates and how failed payments are handled and retried.</p>\n<h3>7. Security and compliance</h3>\n<p>Look for PCI DSS compliance, secure card storage and fraud checks. Your own website must use HTTPS everywhere.</p>\n<h3>8. Refunds and disputes</h3>\n<p>Check how refunds work, how long they take and how chargebacks are handled.</p>\n<h3>9. Dashboard and reports</h3>\n<p>A clear dashboard helps your team track payments, refunds and settlements, and reconcile accounts.</p>\n<h3>10. Support</h3>\n<p>Fast, responsive support matters when payments fail during a sale.</p>\n<h2>Comparison checklist</h2>\n<table>\n<thead>\n<tr>\n<th>Factor</th>\n<th>Questions to ask</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Payment methods</td>\n<td>UPI, cards, net banking, wallets, EMI?</td>\n</tr>\n<tr>\n<td>Charges</td>\n<td>Fees per method, setup, international, refunds?</td>\n</tr>\n<tr>\n<td>Settlement</td>\n<td>How many days? Faster options?</td>\n</tr>\n<tr>\n<td>Integration</td>\n<td>Plugins and APIs for our platform?</td>\n</tr>\n<tr>\n<td>Checkout</td>\n<td>Mobile-friendly, saved methods?</td>\n</tr>\n<tr>\n<td>Success rate</td>\n<td>Failure handling and retries?</td>\n</tr>\n<tr>\n<td>Security</td>\n<td>PCI DSS, fraud checks?</td>\n</tr>\n<tr>\n<td>Refunds</td>\n<td>Process and timelines?</td>\n</tr>\n<tr>\n<td>Reports</td>\n<td>Reconciliation and exports?</td>\n</tr>\n<tr>\n<td>Support</td>\n<td>Response times during issues?</td>\n</tr>\n</tbody></table>\n<h2>Before you go live</h2>\n<ul>\n<li>Complete the gateway&#39;s business verification (KYC) with correct documents.</li>\n<li>Publish clear refund, cancellation, shipping and privacy policies, as gateways and India&#39;s e-commerce rules expect.</li>\n<li>Test every payment method, failed payments and refunds in test mode.</li>\n<li>Make sure order status updates correctly after payment.</li>\n</ul>\n<h2>Can you use more than one gateway?</h2>\n<p>Yes. Some growing stores use a second gateway as a backup or for specific payment methods. This adds setup and reconciliation work, so it is usually worth it only at higher volumes.</p>\n<h2>How Intellisoft sets up payments</h2>\n<p>At Intellisoft, we set up payment gateways as part of our <a href=\"/services/ecommerce-development/\">e-commerce development</a> and <a href=\"/services/website-development/\">website development</a> projects, and connect payments to your order, accounting or ERP systems through <a href=\"/services/api-integration/\">API integration</a>. We test every payment path before launch.</p>\n<p><strong>Setting up online payments?</strong> Tell us about your store in our <a href=\"/enquiry?service=ecommerce-development\">Project Enquiry form</a> and we&#39;ll recommend the right setup.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Which payment gateway is best in India?</strong>\nThere is no single best option. The right gateway depends on your payment methods, volumes, platform and support needs. Compare current terms from each provider.</p>\n<p><strong>Do I need a company to get a payment gateway?</strong>\nRequirements vary by provider and business type. Most gateways accept registered businesses and some individual sellers, subject to verification.</p>\n<p><strong>How long does gateway approval take?</strong>\nIt depends on the provider and how quickly your documents and website policies are ready.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/choose-payment-gateway-india-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/choose-payment-gateway-india-card.webp",
+    "card_jpg": "/assets/images/blog/choose-payment-gateway-india-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/choose-payment-gateway-india-og.webp",
+    "hero_jpg": "/assets/images/blog/choose-payment-gateway-india-og.jpg",
+    "alt": "Blog cover: Choosing a Payment Gateway for Your Online Store in India"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/choose-payment-gateway-india-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/choose-payment-gateway-india-og.jpg\" alt=\"Blog cover: Choosing a Payment Gateway for Your Online Store in India\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/choose-payment-gateway-india-card.webp",
+    "jpg": "/assets/images/blog/choose-payment-gateway-india-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: Choosing a Payment Gateway for Your Online Store in India"
+  },
+  "faqs": [
+    {
+      "question": "Which payment gateway is best in India?",
+      "answer": "There is no single best option. The right gateway depends on your payment methods, volumes, platform and support needs. Compare current terms from each provider."
+    },
+    {
+      "question": "Do I need a company to get a payment gateway?",
+      "answer": "Requirements vary by provider and business type. Most gateways accept registered businesses and some individual sellers, subject to verification."
+    },
+    {
+      "question": "How long does gateway approval take?",
+      "answer": "It depends on the provider and how quickly your documents and website policies are ready."
+    }
+  ],
+  "canonicalPath": "/blog/choose-payment-gateway-india/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/choose-payment-gateway-india-og.jpg",
+  "sourceFile": "45-choose-payment-gateway-india.md",
+  "missingLinks": []
+}

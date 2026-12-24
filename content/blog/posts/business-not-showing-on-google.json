@@ -1,0 +1,61 @@
+{
+  "title": "Why Is My Business Not Showing on Google?",
+  "slug": "business-not-showing-on-google",
+  "metaTitle": "Why Is My Business Not Showing on Google? | Intellisoft",
+  "metaDescription": "Can't find your business on Google? Learn the 10 most common reasons, from indexing problems to weak content, and the steps to get your website found.",
+  "excerpt": "Can't find your business on Google? Learn the 10 most common reasons, from indexing problems to weak content, and the steps to get your website found.",
+  "category": "Business problems",
+  "categorySlug": "business-problems",
+  "author": "Intellisoft Team",
+  "targetKeyword": "business not showing on google",
+  "linksTo": [
+    "/enquiry?service=seo",
+    "/services/digital-marketing/",
+    "/services/seo/",
+    "/services/website-development/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-08-10T05:00:00.000Z",
+  "updatedAt": "2023-08-10T05:00:00.000Z",
+  "readingTimeMin": 5,
+  "bodyHtml": "<h1>Why Is My Business Not Showing on Google?</h1>\n<p>You search for your business or your service on Google, and your website is nowhere to be found. It is frustrating, especially when competitors appear on the first page.</p>\n<p>There is almost always a clear reason. This guide walks you through the most common causes, how to check each one and what to do about it.</p>\n<h2>First, check whether Google knows your website exists</h2>\n<p>Type this into Google:</p>\n<p><code>site:yourwebsite.com</code></p>\n<ul>\n<li><strong>If no results appear,</strong> Google has not indexed your website. Start with reasons 1 to 4 below.</li>\n<li><strong>If results appear but you do not rank for your services,</strong> Google knows your website but does not see it as the best answer yet. Look at reasons 5 to 10.</li>\n</ul>\n<h2>10 common reasons, and how to fix them</h2>\n<h3>1. Your website is new</h3>\n<p>New websites can take days or weeks to be discovered and indexed, and longer to rank. <strong>Fix:</strong> set up Google Search Console, submit your sitemap and request indexing for your main pages.</p>\n<h3>2. Your website is blocking Google</h3>\n<p>A &quot;noindex&quot; tag or a robots.txt rule, often left over from development, can tell Google not to index your pages. <strong>Fix:</strong> check the Pages report in Search Console and remove accidental blocks.</p>\n<h3>3. Technical problems</h3>\n<p>Broken pages, redirect loops, very slow loading or pages that only load with heavy JavaScript can stop Google from reading your content. <strong>Fix:</strong> review the Search Console reports and fix errors.</p>\n<h3>4. Search Console is not set up</h3>\n<p>Without it, you cannot see indexing problems, search queries or penalties. <strong>Fix:</strong> verify your domain in Google Search Console and check it monthly.</p>\n<h3>5. You are searching for the wrong words</h3>\n<p>Your customers may use different words than you do. <strong>Fix:</strong> research what people actually search for and use those words naturally in your page titles, headings and content.</p>\n<h3>6. There is no page for each service</h3>\n<p>If one page lists all your services, it is hard for Google to rank you for each one. <strong>Fix:</strong> create a separate, detailed page for each main service.</p>\n<h3>7. Your content is thin</h3>\n<p>Short pages with little useful information rarely rank. <strong>Fix:</strong> answer your customers&#39; real questions with clear, helpful, original content, including FAQs.</p>\n<h3>8. Your website is new to competitive searches</h3>\n<p>Broad terms such as &quot;software company&quot; are very competitive. <strong>Fix:</strong> start with more specific searches, such as a service plus your industry or location, and build up.</p>\n<h3>9. Few other websites mention you</h3>\n<p>Links and mentions from trusted websites, directories, partners and media help Google trust your business. <strong>Fix:</strong> list your business in relevant directories, partner with related businesses and publish content others want to reference.</p>\n<h3>10. Your website is slow or not mobile-friendly</h3>\n<p>Google mainly looks at the mobile version of your website. <strong>Fix:</strong> make sure every page works well and loads quickly on phones.</p>\n<h2>A quick check you can do today</h2>\n<table>\n<thead>\n<tr>\n<th>Check</th>\n<th>How</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Is the website indexed?</td>\n<td>Search <code>site:yourwebsite.com</code></td>\n</tr>\n<tr>\n<td>Is Search Console set up?</td>\n<td>Verify your domain and submit your sitemap</td>\n</tr>\n<tr>\n<td>Any pages blocked?</td>\n<td>Check the Pages report in Search Console</td>\n</tr>\n<tr>\n<td>One page per service?</td>\n<td>Review your website&#39;s menu and pages</td>\n</tr>\n<tr>\n<td>Do titles use customer search terms?</td>\n<td>Compare page titles with what customers search for</td>\n</tr>\n<tr>\n<td>Works well on mobile?</td>\n<td>Open every key page on your phone</td>\n</tr>\n<tr>\n<td>Loads quickly?</td>\n<td>Test with Google PageSpeed Insights</td>\n</tr>\n</tbody></table>\n<h2>Being found in your city without depending on maps</h2>\n<p>Many businesses rely only on map listings. A strong website with location-relevant content, clear contact details and helpful service pages helps you appear in regular search results for local searches too. A Google Business Profile can add to this, but your website should be able to bring enquiries on its own.</p>\n<h2>How long does it take to start showing?</h2>\n<p>Fixing technical problems can get pages indexed within days or weeks. Ranking well for competitive services usually takes several months of consistent work on content, technical health and trust.</p>\n<h2>How Intellisoft helps businesses get found</h2>\n<p>At Intellisoft, our <a href=\"/services/seo/\">SEO services</a> start with a full check of why your website is not showing, then fix technical issues, build strong service pages and create helpful content. If your current website is holding you back, our <a href=\"/services/website-development/\">website development</a> team can build one designed to rank from day one. For faster results while SEO grows, our <a href=\"/services/digital-marketing/\">digital marketing</a> team can run targeted campaigns.</p>\n<p><strong>Can&#39;t find your business on Google?</strong> Share your website address in our <a href=\"/enquiry?service=seo\">Project Enquiry form</a> and we&#39;ll tell you what is holding it back.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Why does my business show for its name but not for my services?</strong>\nGoogle knows your website exists but does not yet see it as the best answer for service searches. Separate service pages, better content and more trusted mentions usually help.</p>\n<p><strong>Can I pay Google to rank higher in normal results?</strong>\nNo. Normal (organic) results cannot be bought. Google Ads place your business in the ad spaces, which is separate from organic ranking.</p>\n<p><strong>How do I get Google to index my website faster?</strong>\nSet up Google Search Console, submit your sitemap, request indexing for key pages and make sure nothing is blocking Google.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/business-not-showing-on-google-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/business-not-showing-on-google-card.webp",
+    "card_jpg": "/assets/images/blog/business-not-showing-on-google-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/business-not-showing-on-google-og.webp",
+    "hero_jpg": "/assets/images/blog/business-not-showing-on-google-og.jpg",
+    "alt": "Blog cover: Why Is My Business Not Showing on Google?"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/business-not-showing-on-google-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/business-not-showing-on-google-og.jpg\" alt=\"Blog cover: Why Is My Business Not Showing on Google?\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/business-not-showing-on-google-card.webp",
+    "jpg": "/assets/images/blog/business-not-showing-on-google-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: Why Is My Business Not Showing on Google?"
+  },
+  "faqs": [
+    {
+      "question": "Why does my business show for its name but not for my services?",
+      "answer": "Google knows your website exists but does not yet see it as the best answer for service searches. Separate service pages, better content and more trusted mentions usually help."
+    },
+    {
+      "question": "Can I pay Google to rank higher in normal results?",
+      "answer": "No. Normal (organic) results cannot be bought. Google Ads place your business in the ad spaces, which is separate from organic ranking."
+    },
+    {
+      "question": "How do I get Google to index my website faster?",
+      "answer": "Set up Google Search Console, submit your sitemap, request indexing for key pages and make sure nothing is blocking Google."
+    }
+  ],
+  "canonicalPath": "/blog/business-not-showing-on-google/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/business-not-showing-on-google-og.jpg",
+  "sourceFile": "32-business-not-showing-on-google.md",
+  "missingLinks": []
+}

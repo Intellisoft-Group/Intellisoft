@@ -1,0 +1,61 @@
+{
+  "title": "Website vs Web Application: What Is the Difference?",
+  "slug": "website-vs-web-application",
+  "metaTitle": "Website vs Web Application: The Difference | Intellisoft",
+  "metaDescription": "Website or web application? Learn the difference in purpose, features, cost and timeline, with examples, so you know exactly what your business needs.",
+  "excerpt": "Website or web application? Learn the difference in purpose, features, cost and timeline, with examples, so you know exactly what your business needs.",
+  "category": "Software Solutions",
+  "categorySlug": "software-solutions",
+  "author": "Intellisoft Team",
+  "targetKeyword": "website vs web application",
+  "linksTo": [
+    "/enquiry?service=web-application-development",
+    "/services/custom-software-development/",
+    "/services/web-application-development/",
+    "/services/website-development/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-08-22T05:00:00.000Z",
+  "updatedAt": "2023-08-22T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>Website vs Web Application: What Is the Difference?</h1>\n<p>Both open in a browser, both have pages and buttons, and both can look similar. But a website and a web application are built for different purposes, and knowing the difference helps you plan the right project, budget and timeline.</p>\n<h2>What is a website?</h2>\n<p>A website mainly shares information. Visitors read about your business, browse services, view examples and contact you.</p>\n<p><strong>Typical features:</strong> pages of content, images and videos, a blog, enquiry forms, WhatsApp and call buttons.</p>\n<p><strong>Examples:</strong> a company website, a portfolio, a restaurant&#39;s menu site, a school&#39;s information site.</p>\n<h2>What is a web application?</h2>\n<p>A web application lets users do things: log in, enter data, manage tasks, make transactions and see personalised information.</p>\n<p><strong>Typical features:</strong> user accounts, dashboards, forms that save and process data, workflows, reports, payments and integrations with other systems.</p>\n<p><strong>Examples:</strong> a customer portal, an online booking system, a CRM, a learning platform, an online banking dashboard.</p>\n<h2>Side-by-side comparison</h2>\n<table>\n<thead>\n<tr>\n<th>Factor</th>\n<th>Website</th>\n<th>Web application</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Main purpose</td>\n<td>Share information and get enquiries</td>\n<td>Let users complete tasks</td>\n</tr>\n<tr>\n<td>User interaction</td>\n<td>Read, browse, contact</td>\n<td>Log in, create, update, transact</td>\n</tr>\n<tr>\n<td>Content</td>\n<td>Mostly the same for everyone</td>\n<td>Personalised for each user</td>\n</tr>\n<tr>\n<td>Login</td>\n<td>Usually not needed</td>\n<td>Usually required</td>\n</tr>\n<tr>\n<td>Data</td>\n<td>Little or none stored</td>\n<td>Stores and processes data</td>\n</tr>\n<tr>\n<td>Complexity</td>\n<td>Lower</td>\n<td>Higher</td>\n</tr>\n<tr>\n<td>Timeline</td>\n<td>Weeks</td>\n<td>Months</td>\n</tr>\n<tr>\n<td>Built with</td>\n<td>CMS or custom code</td>\n<td>Custom frontend, backend and database</td>\n</tr>\n</tbody></table>\n<h2>Many businesses need both</h2>\n<p>A common setup is a public website that brings visitors and enquiries, plus a web application behind a login for customers, partners or staff. For example, a training institute might have a website for admissions and a learning portal for enrolled students.</p>\n<h2>How to know what you need</h2>\n<p>Ask yourself:</p>\n<ul>\n<li>Do users need to log in?</li>\n<li>Will users create, update or save information?</li>\n<li>Do different users see different information?</li>\n<li>Does it need to connect to your other business systems?</li>\n</ul>\n<p>If you answered yes to any of these, you likely need a web application, possibly alongside a website.</p>\n<h2>Where websites end and applications begin</h2>\n<p>Some features sit in between. An online store, a booking form or a members-only area adds application features to a website. These are often built on a website platform with extra functionality, or as a separate application connected to the website.</p>\n<h2>How Intellisoft builds both</h2>\n<p>At Intellisoft, we build <a href=\"/services/website-development/\">business websites</a> that bring enquiries and <a href=\"/services/web-application-development/\">web applications</a> such as portals, dashboards and booking systems. For processes unique to your business, our <a href=\"/services/custom-software-development/\">custom software development</a> team designs systems around exactly how you work.</p>\n<p><strong>Not sure which one you need?</strong> Describe what you want users to do in our <a href=\"/enquiry?service=web-application-development\">Project Enquiry form</a> and we&#39;ll recommend the right approach.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Is an online store a website or a web application?</strong>\nIt has features of both. It shares product information like a website, and handles carts, accounts and payments like an application.</p>\n<p><strong>Can my website be upgraded into a web application later?</strong>\nOften, yes. Planning for future features from the start makes this easier.</p>\n<p><strong>Do web applications work on phones?</strong>\nYes. Well-built web applications are responsive and work on phones, tablets and computers.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/website-vs-web-application-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/website-vs-web-application-card.webp",
+    "card_jpg": "/assets/images/blog/website-vs-web-application-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/website-vs-web-application-og.webp",
+    "hero_jpg": "/assets/images/blog/website-vs-web-application-og.jpg",
+    "alt": "Blog cover: Website vs Web Application: What Is the Difference?"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/website-vs-web-application-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/website-vs-web-application-og.jpg\" alt=\"Blog cover: Website vs Web Application: What Is the Difference?\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/website-vs-web-application-card.webp",
+    "jpg": "/assets/images/blog/website-vs-web-application-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: Website vs Web Application: What Is the Difference?"
+  },
+  "faqs": [
+    {
+      "question": "Is an online store a website or a web application?",
+      "answer": "It has features of both. It shares product information like a website, and handles carts, accounts and payments like an application."
+    },
+    {
+      "question": "Can my website be upgraded into a web application later?",
+      "answer": "Often, yes. Planning for future features from the start makes this easier."
+    },
+    {
+      "question": "Do web applications work on phones?",
+      "answer": "Yes. Well-built web applications are responsive and work on phones, tablets and computers."
+    }
+  ],
+  "canonicalPath": "/blog/website-vs-web-application/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/website-vs-web-application-og.jpg",
+  "sourceFile": "44-website-vs-web-application.md",
+  "missingLinks": []
+}

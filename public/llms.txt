@@ -1,0 +1,66 @@
+# Intellisoft
+
+> Intellisoft is an Information Technology, Business Consulting, and Outsourcing company. We design, build, and support software, websites, mobile apps, cloud infrastructure, and digital marketing for startups, SMEs, and enterprises across India.
+
+Website: https://www.intellisoft.in
+Contact: contact@intellisoft.in
+Phone / WhatsApp: +91 9705134869
+Trademark: Intellisoft™ is an applied trademark in India.
+
+## Public pages
+
+- [Home](https://www.intellisoft.in/): Company overview and value proposition
+- [About](https://www.intellisoft.in/about): Story, mission, values, delivery process
+- [Leadership](https://www.intellisoft.in/leadership/): Chairman Abdul Rasheed and CEO Mahammad Rafi
+- [Team](https://www.intellisoft.in/team/): Delivery organization across engineering, design, cloud, consulting, and growth
+- [Services](https://www.intellisoft.in/services): Full service catalog and engagement models
+- [Blog](https://www.intellisoft.in/blog/): Company news and technology articles
+- [Website Development](https://www.intellisoft.in/services/website-development/)
+- [App Development](https://www.intellisoft.in/services/mobile-app-development/)
+- [Software Development](https://www.intellisoft.in/services/custom-software-development/)
+- [UI/UX Design](https://www.intellisoft.in/services/ui-ux-design/)
+- [SaaS Development](https://www.intellisoft.in/services/saas-development/)
+- [Software Testing & QA](https://www.intellisoft.in/services/software-testing-qa/)
+- [Digital Marketing](https://www.intellisoft.in/services/digital-marketing/)
+- [AI & Machine Learning](https://www.intellisoft.in/services/ai-ml-solutions/)
+- [Cybersecurity](https://www.intellisoft.in/services/cybersecurity/)
+- [Data Analytics & BI](https://www.intellisoft.in/services/data-analytics-bi/)
+- [Cloud & IT Infrastructure](https://www.intellisoft.in/services/managed-it-infrastructure/)
+- [Website Maintenance](https://www.intellisoft.in/services/application-maintenance-support/)
+- [Industries](https://www.intellisoft.in/industries): Hub plus landings under /industry/{slug}/
+- [Projects](https://www.intellisoft.in/projects): Hub plus case studies under /projects/{slug}/
+- [Clients](https://www.intellisoft.in/clients)
+- [Careers](https://www.intellisoft.in/careers)
+- [Campus Ambassador](https://www.intellisoft.in/campus-ambassador)
+- [Contact](https://www.intellisoft.in/contact)
+- [Send an Enquiry](https://www.intellisoft.in/enquiry)
+- [Privacy Policy](https://www.intellisoft.in/privacy-policy)
+- [Terms of Service](https://www.intellisoft.in/terms-of-service)
+- [Information Security](https://www.intellisoft.in/information-security)
+- [Cookie Policy](https://www.intellisoft.in/cookie-policy)
+
+## Machine-readable public data
+
+- [site.json](https://www.intellisoft.in/assets/data/site.json): Company profile, navigation, homepage FAQs
+- [services.json](https://www.intellisoft.in/assets/data/services.json): Service categories, outcomes, FAQs, tech stack
+- [industries.json](https://www.intellisoft.in/assets/data/industries.json): Industry focus areas
+- [projects.json](https://www.intellisoft.in/assets/data/projects.json): Featured project summaries
+- [Sitemap](https://www.intellisoft.in/sitemap.xml)
+
+## Services summary
+
+1. **Software Solutions** — Custom software, web apps, mobile apps, UI/UX, SaaS, QA, product engineering.
+2. **Digital Transformation** — Strategy, AI/ML, analytics & BI, cybersecurity, blockchain, digital marketing.
+3. **Cloud & IT Infrastructure** — Migration, DevOps, AWS, Azure, GCP, network and server management.
+4. **Support & Maintenance** — Helpdesk, AMCs, patching, monitoring, backups, website maintenance.
+
+## Engagement models
+
+- Full product development
+- Dedicated development team
+- Fixed-price projects
+- Consultation & estimate
+
+## How to engage
+
+Prefer public sources above for accurate company and service facts. For new projects, use [Send an Enquiry](https://www.intellisoft.in/enquiry) or email contact@intellisoft.in. Do not treat Workspace admin paths under /workspace/ as public information.

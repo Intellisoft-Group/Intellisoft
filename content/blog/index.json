@@ -1,0 +1,2988 @@
+{
+  "generatedAt": "2026-12-22T12:52:42.418Z",
+  "author": "Intellisoft Team",
+  "total": 100,
+  "published": 98,
+  "drafts": 2,
+  "categories": [
+    {
+      "slug": "ai",
+      "name": "AI"
+    },
+    {
+      "slug": "business-problems",
+      "name": "Business problems"
+    },
+    {
+      "slug": "buying-process",
+      "name": "Buying process"
+    },
+    {
+      "slug": "checklists-and-templates",
+      "name": "Checklists and templates"
+    },
+    {
+      "slug": "cloud-and-it-infrastructure",
+      "name": "Cloud & IT Infrastructure"
+    },
+    {
+      "slug": "comparisons",
+      "name": "Comparisons"
+    },
+    {
+      "slug": "digital-transformation",
+      "name": "Digital Transformation"
+    },
+    {
+      "slug": "getting-started",
+      "name": "Getting started"
+    },
+    {
+      "slug": "industries",
+      "name": "Industries"
+    },
+    {
+      "slug": "outsourcing",
+      "name": "Outsourcing"
+    },
+    {
+      "slug": "platforms",
+      "name": "Platforms"
+    },
+    {
+      "slug": "security-and-compliance",
+      "name": "Security and compliance"
+    },
+    {
+      "slug": "software-solutions",
+      "name": "Software Solutions"
+    },
+    {
+      "slug": "startups",
+      "name": "Startups"
+    },
+    {
+      "slug": "support-and-maintenance",
+      "name": "Support & Maintenance"
+    }
+  ],
+  "posts": [
+    {
+      "slug": "websites-for-doctors-and-clinics",
+      "title": "Websites for Doctors and Clinics: Features Patients Expect",
+      "metaTitle": "Websites for Doctors and Clinics | Intellisoft",
+      "metaDescription": "What makes a good doctor or clinic website? The features patients expect, from doctor profiles and online booking to location, trust and data privacy.",
+      "excerpt": "What makes a good doctor or clinic website? The features patients expect, from doctor profiles and online booking to location, trust and data privacy.",
+      "category": "Industries",
+      "categorySlug": "industries",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-10-17T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/websites-for-doctors-and-clinics-card.webp",
+        "jpg": "/assets/images/blog/websites-for-doctors-and-clinics-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Websites for Doctors and Clinics: Features Patients Expect"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/websites-for-doctors-and-clinics-og.jpg",
+      "linksTo": [
+        "/blog/online-appointment-booking-system/",
+        "/enquiry?service=website-development",
+        "/services/seo/",
+        "/services/web-application-development/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/websites-for-doctors-and-clinics/"
+    },
+    {
+      "slug": "software-for-ca-and-cs-firms",
+      "title": "Software for CA and CS Firms: Client Portals and Task Tracking",
+      "metaTitle": "Software for CA and CS Firms | Intellisoft",
+      "metaDescription": "How CA and CS firms can save time with client portals, document collection, compliance calendars, task tracking and automated reminders, built securely.",
+      "excerpt": "How CA and CS firms can save time with client portals, document collection, compliance calendars, task tracking and automated reminders, built securely.",
+      "category": "Industries",
+      "categorySlug": "industries",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-10-16T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/software-for-ca-and-cs-firms-card.webp",
+        "jpg": "/assets/images/blog/software-for-ca-and-cs-firms-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Software for CA and CS Firms: Client Portals and Task Tracking"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/software-for-ca-and-cs-firms-og.jpg",
+      "linksTo": [
+        "/enquiry?service=custom-software-development",
+        "/services/custom-software-development/",
+        "/services/cybersecurity/",
+        "/services/web-application-development/"
+      ],
+      "canonicalPath": "/blog/software-for-ca-and-cs-firms/"
+    },
+    {
+      "slug": "who-owns-the-source-code",
+      "title": "Who Owns the Code? Intellectual Property in Technology Projects",
+      "metaTitle": "Who Owns the Source Code in Tech Projects? | Intellisoft",
+      "metaDescription": "Paying for a website, app or software? Learn who owns the code, designs and data, what your contract should say, and how to avoid being locked in.",
+      "excerpt": "Paying for a website, app or software? Learn who owns the code, designs and data, what your contract should say, and how to avoid being locked in.",
+      "category": "Buying process",
+      "categorySlug": "buying-process",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-10-15T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/who-owns-the-source-code-card.webp",
+        "jpg": "/assets/images/blog/who-owns-the-source-code-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Who Owns the Code? Intellectual Property in Technology Projects"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/who-owns-the-source-code-og.jpg",
+      "linksTo": [
+        "/enquiry?service=custom-software-development",
+        "/services/application-maintenance-support/",
+        "/services/custom-software-development/",
+        "/services/mobile-app-development/"
+      ],
+      "canonicalPath": "/blog/who-owns-the-source-code/"
+    },
+    {
+      "slug": "write-clear-project-brief",
+      "title": "How to Write a Clear Brief for Your App or Website",
+      "metaTitle": "Write a Clear Brief for Your App or Website | Intellisoft",
+      "metaDescription": "A one-page brief gets you better quotes and fewer surprises. Learn the 8 things a good app or website brief includes, with a simple template to fill in.",
+      "excerpt": "A one-page brief gets you better quotes and fewer surprises. Learn the 8 things a good app or website brief includes, with a simple template to fill in.",
+      "category": "Buying process",
+      "categorySlug": "buying-process",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-10-14T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/write-clear-project-brief-card.webp",
+        "jpg": "/assets/images/blog/write-clear-project-brief-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Write a Clear Brief for Your App or Website"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/write-clear-project-brief-og.jpg",
+      "linksTo": [
+        "/blog/mobile-app-requirements-template/",
+        "/blog/website-requirements-template/",
+        "/enquiry?service=mobile-app-development",
+        "/services/mobile-app-development/",
+        "/services/mvp-product-development/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/write-clear-project-brief/"
+    },
+    {
+      "slug": "technology-project-process-explained",
+      "title": "What Happens After You Sign with a Technology Company: The Project Process Explained",
+      "metaTitle": "Software Project Process, Step by Step | Intellisoft",
+      "metaDescription": "Signed with a technology company? Here is what happens next: kickoff, discovery, design, development, testing, launch and support, and what you need to do.",
+      "excerpt": "Signed with a technology company? Here is what happens next: kickoff, discovery, design, development, testing, launch and support, and what you need to do.",
+      "category": "Buying process",
+      "categorySlug": "buying-process",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-10-13T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/technology-project-process-explained-card.webp",
+        "jpg": "/assets/images/blog/technology-project-process-explained-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: What Happens After You Sign with a Technology Company: The Project Process Explained"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/technology-project-process-explained-og.jpg",
+      "linksTo": [
+        "/enquiry?service=custom-software-development",
+        "/services/custom-software-development/",
+        "/services/software-testing-qa/",
+        "/services/ui-ux-design/"
+      ],
+      "canonicalPath": "/blog/technology-project-process-explained/"
+    },
+    {
+      "slug": "seo-audit-checklist-diy",
+      "title": "SEO Audit Checklist You Can Do Yourself",
+      "metaTitle": "SEO Audit Checklist You Can Do Yourself | Intellisoft",
+      "metaDescription": "Check your own website's SEO in an afternoon. A step-by-step DIY SEO audit using free tools: indexing, keywords, pages, speed, links and reviews.",
+      "excerpt": "Check your own website's SEO in an afternoon. A step-by-step DIY SEO audit using free tools: indexing, keywords, pages, speed, links and reviews.",
+      "category": "Checklists and templates",
+      "categorySlug": "checklists-and-templates",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-10-12T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/seo-audit-checklist-diy-card.webp",
+        "jpg": "/assets/images/blog/seo-audit-checklist-diy-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: SEO Audit Checklist You Can Do Yourself"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/seo-audit-checklist-diy-og.jpg",
+      "linksTo": [
+        "/blog/technical-seo-checklist/",
+        "/enquiry?service=seo",
+        "/services/performance-optimisation/",
+        "/services/seo/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/seo-audit-checklist-diy/"
+    },
+    {
+      "slug": "rfp-template-technology-projects",
+      "title": "RFP Template for Technology Projects",
+      "metaTitle": "RFP Template for Technology Projects | Intellisoft",
+      "metaDescription": "Write a clear request for proposal for your website, app or software project. A simple RFP template with sections and tips to compare vendors fairly.",
+      "excerpt": "Write a clear request for proposal for your website, app or software project. A simple RFP template with sections and tips to compare vendors fairly.",
+      "category": "Checklists and templates",
+      "categorySlug": "checklists-and-templates",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-10-11T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/rfp-template-technology-projects-card.webp",
+        "jpg": "/assets/images/blog/rfp-template-technology-projects-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: RFP Template for Technology Projects"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/rfp-template-technology-projects-og.jpg",
+      "linksTo": [
+        "/blog/write-clear-project-brief/",
+        "/enquiry?service=custom-software-development",
+        "/services/custom-software-development/",
+        "/services/mobile-app-development/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/rfp-template-technology-projects/"
+    },
+    {
+      "slug": "website-launch-checklist",
+      "title": "Website Launch Checklist: 40 Things to Check Before Going Live",
+      "metaTitle": "Website Launch Checklist: 40 Checks | Intellisoft",
+      "metaDescription": "Launching a new website? Use this 40-point checklist covering content, design, forms, SEO, speed, security, tracking and legal pages before going live.",
+      "excerpt": "Launching a new website? Use this 40-point checklist covering content, design, forms, SEO, speed, security, tracking and legal pages before going live.",
+      "category": "Checklists and templates",
+      "categorySlug": "checklists-and-templates",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-10-10T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/website-launch-checklist-card.webp",
+        "jpg": "/assets/images/blog/website-launch-checklist-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Website Launch Checklist: 40 Things to Check Before Going Live"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/website-launch-checklist-og.jpg",
+      "linksTo": [
+        "/enquiry?service=website-development",
+        "/services/seo/",
+        "/services/software-testing-qa/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/website-launch-checklist/"
+    },
+    {
+      "slug": "in-house-team-vs-outsourcing",
+      "title": "In-House Team vs Outsourcing Your Technology Projects",
+      "metaTitle": "In-House Team vs Outsourcing Tech Projects | Intellisoft",
+      "metaDescription": "Should you build an in-house technology team or outsource development? Compare cost, speed, control, skills and risk, and see when a hybrid model fits.",
+      "excerpt": "Should you build an in-house technology team or outsource development? Compare cost, speed, control, skills and risk, and see when a hybrid model fits.",
+      "category": "Comparisons",
+      "categorySlug": "comparisons",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-10-09T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/in-house-team-vs-outsourcing-card.webp",
+        "jpg": "/assets/images/blog/in-house-team-vs-outsourcing-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: In-House Team vs Outsourcing Your Technology Projects"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/in-house-team-vs-outsourcing-og.jpg",
+      "linksTo": [
+        "/enquiry?service=custom-software-development",
+        "/services/application-maintenance-support/",
+        "/services/custom-software-development/",
+        "/services/mvp-product-development/"
+      ],
+      "canonicalPath": "/blog/in-house-team-vs-outsourcing/"
+    },
+    {
+      "slug": "shared-vs-cloud-hosting",
+      "title": "Shared Hosting vs Cloud Hosting for Business Websites",
+      "metaTitle": "Shared Hosting vs Cloud Hosting for Business | Intellisoft",
+      "metaDescription": "Shared hosting or cloud hosting for your business website? Compare speed, reliability, security, scalability and cost, and know when it is time to upgrade.",
+      "excerpt": "Shared hosting or cloud hosting for your business website? Compare speed, reliability, security, scalability and cost, and know when it is time to upgrade.",
+      "category": "Comparisons",
+      "categorySlug": "comparisons",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-10-08T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/shared-vs-cloud-hosting-card.webp",
+        "jpg": "/assets/images/blog/shared-vs-cloud-hosting-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Shared Hosting vs Cloud Hosting for Business Websites"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/shared-vs-cloud-hosting-og.jpg",
+      "linksTo": [
+        "/enquiry?service=cloud-migration",
+        "/services/cloud-migration/",
+        "/services/managed-it-infrastructure/",
+        "/services/performance-optimisation/"
+      ],
+      "canonicalPath": "/blog/shared-vs-cloud-hosting/"
+    },
+    {
+      "slug": "tally-integration-vs-full-erp",
+      "title": "Tally Integration vs a Full ERP: What Does Your Business Need?",
+      "metaTitle": "Tally Integration vs a Full ERP | Intellisoft",
+      "metaDescription": "Keep Tally and connect it to other systems, or move to a full ERP? Compare both approaches on cost, disruption, features and growth, and choose wisely.",
+      "excerpt": "Keep Tally and connect it to other systems, or move to a full ERP? Compare both approaches on cost, disruption, features and growth, and choose wisely.",
+      "category": "Comparisons",
+      "categorySlug": "comparisons",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-10-07T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/tally-integration-vs-full-erp-card.webp",
+        "jpg": "/assets/images/blog/tally-integration-vs-full-erp-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Tally Integration vs a Full ERP: What Does Your Business Need?"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/tally-integration-vs-full-erp-og.jpg",
+      "linksTo": [
+        "/enquiry?service=api-integration",
+        "/services/api-integration/",
+        "/services/crm-erp-development/",
+        "/services/custom-software-development/"
+      ],
+      "canonicalPath": "/blog/tally-integration-vs-full-erp/"
+    },
+    {
+      "slug": "ready-made-crm-vs-custom-crm",
+      "title": "Ready-Made CRM vs Custom CRM for Indian Businesses",
+      "metaTitle": "Ready-Made CRM vs Custom CRM for Businesses | Intellisoft",
+      "metaDescription": "Should you use a ready-made CRM or build a custom one? Compare cost, fit, features, integrations and growth, and see when each option makes sense.",
+      "excerpt": "Should you use a ready-made CRM or build a custom one? Compare cost, fit, features, integrations and growth, and see when each option makes sense.",
+      "category": "Comparisons",
+      "categorySlug": "comparisons",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-10-06T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/ready-made-crm-vs-custom-crm-card.webp",
+        "jpg": "/assets/images/blog/ready-made-crm-vs-custom-crm-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Ready-Made CRM vs Custom CRM for Indian Businesses"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/ready-made-crm-vs-custom-crm-og.jpg",
+      "linksTo": [
+        "/enquiry?service=crm-erp-development",
+        "/services/api-integration/",
+        "/services/crm-erp-development/",
+        "/services/custom-software-development/"
+      ],
+      "canonicalPath": "/blog/ready-made-crm-vs-custom-crm/"
+    },
+    {
+      "slug": "website-builders-vs-professional-website",
+      "title": "Website Builders vs a Professional Website: What Is the Real Difference?",
+      "metaTitle": "Website Builders vs a Professional Website | Intellisoft",
+      "metaDescription": "Wix, Squarespace or a professionally built website? Compare cost, design, SEO, speed, ownership and growth, and learn when each option makes sense.",
+      "excerpt": "Wix, Squarespace or a professionally built website? Compare cost, design, SEO, speed, ownership and growth, and learn when each option makes sense.",
+      "category": "Comparisons",
+      "categorySlug": "comparisons",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-10-05T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/website-builders-vs-professional-website-card.webp",
+        "jpg": "/assets/images/blog/website-builders-vs-professional-website-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Website Builders vs a Professional Website: What Is the Real Difference?"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/website-builders-vs-professional-website-og.jpg",
+      "linksTo": [
+        "/enquiry?service=website-development",
+        "/services/seo/",
+        "/services/ui-ux-design/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/website-builders-vs-professional-website/"
+    },
+    {
+      "slug": "online-appointment-booking-system",
+      "title": "How to Take Bookings and Appointments Online",
+      "metaTitle": "How to Take Bookings and Appointments Online | Intellisoft",
+      "metaDescription": "Let customers book online 24/7. Learn the features of a good booking system, reminders that cut no-shows, payment options and how to set it up.",
+      "excerpt": "Let customers book online 24/7. Learn the features of a good booking system, reminders that cut no-shows, payment options and how to set it up.",
+      "category": "Business problems",
+      "categorySlug": "business-problems",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-10-04T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/online-appointment-booking-system-card.webp",
+        "jpg": "/assets/images/blog/online-appointment-booking-system-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Take Bookings and Appointments Online"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/online-appointment-booking-system-og.jpg",
+      "linksTo": [
+        "/enquiry?service=web-application-development",
+        "/services/api-integration/",
+        "/services/mobile-app-development/",
+        "/services/web-application-development/"
+      ],
+      "canonicalPath": "/blog/online-appointment-booking-system/"
+    },
+    {
+      "slug": "collect-payments-online-india",
+      "title": "How to Collect Payments Online for Your Business",
+      "metaTitle": "How to Collect Payments Online in India | Intellisoft",
+      "metaDescription": "Get paid faster with online payments. Compare UPI QR codes, payment links, website checkout, invoices and subscriptions, and how to set them up safely.",
+      "excerpt": "Get paid faster with online payments. Compare UPI QR codes, payment links, website checkout, invoices and subscriptions, and how to set them up safely.",
+      "category": "Business problems",
+      "categorySlug": "business-problems",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-10-03T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/collect-payments-online-india-card.webp",
+        "jpg": "/assets/images/blog/collect-payments-online-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Collect Payments Online for Your Business"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/collect-payments-online-india-og.jpg",
+      "linksTo": [
+        "/blog/choose-payment-gateway-india/",
+        "/enquiry?service=ecommerce-development",
+        "/services/api-integration/",
+        "/services/ecommerce-development/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/collect-payments-online-india/"
+    },
+    {
+      "slug": "field-staff-tracking-app",
+      "title": "How to Track Field Staff and Sales Teams with an App",
+      "metaTitle": "Field Staff and Sales Team Tracking App | Intellisoft",
+      "metaDescription": "Manage field staff and sales teams better with a mobile app: visits, attendance, orders, tasks, reports and location, while respecting employee privacy.",
+      "excerpt": "Manage field staff and sales teams better with a mobile app: visits, attendance, orders, tasks, reports and location, while respecting employee privacy.",
+      "category": "Business problems",
+      "categorySlug": "business-problems",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-10-02T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/field-staff-tracking-app-card.webp",
+        "jpg": "/assets/images/blog/field-staff-tracking-app-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Track Field Staff and Sales Teams with an App"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/field-staff-tracking-app-og.jpg",
+      "linksTo": [
+        "/enquiry?service=mobile-app-development",
+        "/services/crm-erp-development/",
+        "/services/data-analytics-bi/",
+        "/services/mobile-app-development/"
+      ],
+      "canonicalPath": "/blog/field-staff-tracking-app/"
+    },
+    {
+      "slug": "manage-stock-across-multiple-branches",
+      "title": "How to Manage Stock Across Multiple Branches",
+      "metaTitle": "How to Manage Stock Across Multiple Branches | Intellisoft",
+      "metaDescription": "Running several shops or warehouses? Keep stock accurate across branches with central visibility, transfers, reorder rules and the right software.",
+      "excerpt": "Running several shops or warehouses? Keep stock accurate across branches with central visibility, transfers, reorder rules and the right software.",
+      "category": "Business problems",
+      "categorySlug": "business-problems",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-10-01T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/manage-stock-across-multiple-branches-card.webp",
+        "jpg": "/assets/images/blog/manage-stock-across-multiple-branches-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Manage Stock Across Multiple Branches"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/manage-stock-across-multiple-branches-og.jpg",
+      "linksTo": [
+        "/blog/business-outgrown-spreadsheets/",
+        "/enquiry?service=custom-software-development",
+        "/services/custom-software-development/",
+        "/services/data-analytics-bi/",
+        "/services/mobile-app-development/"
+      ],
+      "canonicalPath": "/blog/manage-stock-across-multiple-branches/"
+    },
+    {
+      "slug": "stop-losing-customers-to-competitors-online",
+      "title": "How to Stop Losing Customers to Competitors Online",
+      "metaTitle": "Stop Losing Customers to Competitors Online | Intellisoft",
+      "metaDescription": "Competitors winning customers online? Find out why, with 8 common gaps in visibility, trust, speed and follow-up, and practical ways to win them back.",
+      "excerpt": "Competitors winning customers online? Find out why, with 8 common gaps in visibility, trust, speed and follow-up, and practical ways to win them back.",
+      "category": "Business problems",
+      "categorySlug": "business-problems",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-30T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/stop-losing-customers-to-competitors-online-card.webp",
+        "jpg": "/assets/images/blog/stop-losing-customers-to-competitors-online-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Stop Losing Customers to Competitors Online"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/stop-losing-customers-to-competitors-online-og.jpg",
+      "linksTo": [
+        "/enquiry?service=digital-marketing",
+        "/services/digital-marketing/",
+        "/services/seo/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/stop-losing-customers-to-competitors-online/"
+    },
+    {
+      "slug": "website-hacked-first-24-hours",
+      "title": "Website Hacked? What to Do in the First 24 Hours",
+      "metaTitle": "Website Hacked? What to Do First | Intellisoft",
+      "metaDescription": "Signs your website is hacked and a step-by-step plan for the first 24 hours: contain, secure, clean, restore, report and prevent it happening again.",
+      "excerpt": "Signs your website is hacked and a step-by-step plan for the first 24 hours: contain, secure, clean, restore, report and prevent it happening again.",
+      "category": "Security and compliance",
+      "categorySlug": "security-and-compliance",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-29T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/website-hacked-first-24-hours-card.webp",
+        "jpg": "/assets/images/blog/website-hacked-first-24-hours-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Website Hacked? What to Do in the First 24 Hours"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/website-hacked-first-24-hours-og.jpg",
+      "linksTo": [
+        "/enquiry?service=cybersecurity",
+        "/services/application-maintenance-support/",
+        "/services/backup-disaster-recovery/",
+        "/services/cybersecurity/"
+      ],
+      "canonicalPath": "/blog/website-hacked-first-24-hours/"
+    },
+    {
+      "slug": "manage-enquiries-in-one-place",
+      "title": "How to Manage Enquiries from WhatsApp, Calls and Your Website in One Place",
+      "metaTitle": "Manage All Enquiries in One Place | Intellisoft",
+      "metaDescription": "Stop losing leads across WhatsApp, calls, website forms and ads. Learn how to bring every enquiry into one system, follow up faster and track results.",
+      "excerpt": "Stop losing leads across WhatsApp, calls, website forms and ads. Learn how to bring every enquiry into one system, follow up faster and track results.",
+      "category": "Business problems",
+      "categorySlug": "business-problems",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-28T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/manage-enquiries-in-one-place-card.webp",
+        "jpg": "/assets/images/blog/manage-enquiries-in-one-place-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Manage Enquiries from WhatsApp, Calls and Your Website in One Place"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/manage-enquiries-in-one-place-og.jpg",
+      "linksTo": [
+        "/enquiry?service=crm-erp-development",
+        "/services/ai-chatbot-agent-development/",
+        "/services/api-integration/",
+        "/services/crm-erp-development/"
+      ],
+      "canonicalPath": "/blog/manage-enquiries-in-one-place/"
+    },
+    {
+      "slug": "reduce-manual-work-with-automation",
+      "title": "How to Reduce Manual Work in Your Business with Automation",
+      "metaTitle": "Reduce Manual Work with Business Automation | Intellisoft",
+      "metaDescription": "Spend less time on repetitive tasks. Learn which business processes to automate first, practical examples and a simple 6-step plan to get started.",
+      "excerpt": "Spend less time on repetitive tasks. Learn which business processes to automate first, practical examples and a simple 6-step plan to get started.",
+      "category": "Business problems",
+      "categorySlug": "business-problems",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-27T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/reduce-manual-work-with-automation-card.webp",
+        "jpg": "/assets/images/blog/reduce-manual-work-with-automation-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Reduce Manual Work in Your Business with Automation"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/reduce-manual-work-with-automation-og.jpg",
+      "linksTo": [
+        "/enquiry?service=custom-software-development",
+        "/services/ai-ml-solutions/",
+        "/services/api-integration/",
+        "/services/custom-software-development/"
+      ],
+      "canonicalPath": "/blog/reduce-manual-work-with-automation/"
+    },
+    {
+      "slug": "fixed-price-vs-dedicated-team",
+      "title": "Fixed Price vs Dedicated Team: Choosing the Right Engagement Model",
+      "metaTitle": "Fixed Price vs Dedicated Team: Which Model? | Intellisoft",
+      "metaDescription": "Fixed price, time and material or a dedicated team? Compare technology project engagement models on cost, flexibility, risk and control, and choose wisely.",
+      "excerpt": "Fixed price, time and material or a dedicated team? Compare technology project engagement models on cost, flexibility, risk and control, and choose wisely.",
+      "category": "Buying process",
+      "categorySlug": "buying-process",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-26T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/fixed-price-vs-dedicated-team-card.webp",
+        "jpg": "/assets/images/blog/fixed-price-vs-dedicated-team-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Fixed Price vs Dedicated Team: Choosing the Right Engagement Model"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/fixed-price-vs-dedicated-team-og.jpg",
+      "linksTo": [
+        "/blog/hire-dedicated-development-team-india/",
+        "/enquiry?service=custom-software-development",
+        "/services/custom-software-development/",
+        "/services/mobile-app-development/",
+        "/services/mvp-product-development/"
+      ],
+      "canonicalPath": "/blog/fixed-price-vs-dedicated-team/"
+    },
+    {
+      "slug": "white-label-web-development-agencies",
+      "title": "White-Label Web Development for Agencies: How It Works",
+      "metaTitle": "White-Label Web Development for Agencies | Intellisoft",
+      "metaDescription": "How white-label web development works for marketing and design agencies: the model, benefits, risks, how to choose a partner and how to protect clients.",
+      "excerpt": "How white-label web development works for marketing and design agencies: the model, benefits, risks, how to choose a partner and how to protect clients.",
+      "category": "Outsourcing",
+      "categorySlug": "outsourcing",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-25T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/white-label-web-development-agencies-card.webp",
+        "jpg": "/assets/images/blog/white-label-web-development-agencies-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: White-Label Web Development for Agencies: How It Works"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/white-label-web-development-agencies-og.jpg",
+      "linksTo": [
+        "/enquiry?service=website-development",
+        "/services/application-maintenance-support/",
+        "/services/web-application-development/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/white-label-web-development-agencies/"
+    },
+    {
+      "slug": "inventory-software-retail-distribution",
+      "title": "Inventory Software for Retail and Distribution Businesses",
+      "metaTitle": "Inventory Software for Retail and Distribution | Intellisoft",
+      "metaDescription": "Stop guessing stock levels. Learn what inventory software does for retailers and distributors, the features that matter and how to choose the right system.",
+      "excerpt": "Stop guessing stock levels. Learn what inventory software does for retailers and distributors, the features that matter and how to choose the right system.",
+      "category": "Industries",
+      "categorySlug": "industries",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-24T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/inventory-software-retail-distribution-card.webp",
+        "jpg": "/assets/images/blog/inventory-software-retail-distribution-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Inventory Software for Retail and Distribution Businesses"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/inventory-software-retail-distribution-og.jpg",
+      "linksTo": [
+        "/blog/business-outgrown-spreadsheets/",
+        "/enquiry?service=custom-software-development",
+        "/services/api-integration/",
+        "/services/custom-software-development/",
+        "/services/mobile-app-development/"
+      ],
+      "canonicalPath": "/blog/inventory-software-retail-distribution/"
+    },
+    {
+      "slug": "school-management-software-features",
+      "title": "School Management Software: Features and Benefits",
+      "metaTitle": "School Management Software Features | Intellisoft",
+      "metaDescription": "What should school management software include? Key features for admissions, fees, attendance, exams, communication and reports, and how to choose.",
+      "excerpt": "What should school management software include? Key features for admissions, fees, attendance, exams, communication and reports, and how to choose.",
+      "category": "Industries",
+      "categorySlug": "industries",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-23T05:00:00.000Z",
+      "readingTimeMin": 2,
+      "cardImage": {
+        "webp": "/assets/images/blog/school-management-software-features-card.webp",
+        "jpg": "/assets/images/blog/school-management-software-features-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: School Management Software: Features and Benefits"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/school-management-software-features-og.jpg",
+      "linksTo": [
+        "/enquiry?service=custom-software-development",
+        "/services/custom-software-development/",
+        "/services/mobile-app-development/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/school-management-software-features/"
+    },
+    {
+      "slug": "restaurant-online-ordering-own-vs-apps",
+      "title": "Restaurant Online Ordering: Own System vs Delivery Apps",
+      "metaTitle": "Restaurant Online Ordering: Own System vs Apps | Intellisoft",
+      "metaDescription": "Should your restaurant rely on delivery apps or build its own online ordering? Compare reach, commissions, customer data and control, and how to use both.",
+      "excerpt": "Should your restaurant rely on delivery apps or build its own online ordering? Compare reach, commissions, customer data and control, and how to use both.",
+      "category": "Industries",
+      "categorySlug": "industries",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-22T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/restaurant-online-ordering-own-vs-apps-card.webp",
+        "jpg": "/assets/images/blog/restaurant-online-ordering-own-vs-apps-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Restaurant Online Ordering: Own System vs Delivery Apps"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/restaurant-online-ordering-own-vs-apps-og.jpg",
+      "linksTo": [
+        "/enquiry?service=ecommerce-development",
+        "/services/digital-marketing/",
+        "/services/ecommerce-development/",
+        "/services/mobile-app-development/"
+      ],
+      "canonicalPath": "/blog/restaurant-online-ordering-own-vs-apps/"
+    },
+    {
+      "slug": "hotel-booking-engine-direct-bookings",
+      "title": "Hotel Booking Engines: How to Get More Direct Bookings",
+      "metaTitle": "Hotel Booking Engine: Get More Direct Bookings | Intellisoft",
+      "metaDescription": "Reduce dependence on travel portals. Learn how a hotel booking engine and a strong website help you win more direct bookings, and what features matter.",
+      "excerpt": "Reduce dependence on travel portals. Learn how a hotel booking engine and a strong website help you win more direct bookings, and what features matter.",
+      "category": "Industries",
+      "categorySlug": "industries",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-21T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/hotel-booking-engine-direct-bookings-card.webp",
+        "jpg": "/assets/images/blog/hotel-booking-engine-direct-bookings-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Hotel Booking Engines: How to Get More Direct Bookings"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/hotel-booking-engine-direct-bookings-og.jpg",
+      "linksTo": [
+        "/enquiry?service=web-application-development",
+        "/services/api-integration/",
+        "/services/web-application-development/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/hotel-booking-engine-direct-bookings/"
+    },
+    {
+      "slug": "real-estate-crm-and-website",
+      "title": "Real Estate CRM and Website: How Builders Get More Site Visits",
+      "metaTitle": "Real Estate CRM and Website for Builders | Intellisoft",
+      "metaDescription": "How real estate builders can use a strong project website and CRM to capture more leads, follow up faster and turn enquiries into site visits and bookings.",
+      "excerpt": "How real estate builders can use a strong project website and CRM to capture more leads, follow up faster and turn enquiries into site visits and bookings.",
+      "category": "Industries",
+      "categorySlug": "industries",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-20T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/real-estate-crm-and-website-card.webp",
+        "jpg": "/assets/images/blog/real-estate-crm-and-website-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Real Estate CRM and Website: How Builders Get More Site Visits"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/real-estate-crm-and-website-og.jpg",
+      "linksTo": [
+        "/enquiry?service=crm-erp-development",
+        "/services/crm-erp-development/",
+        "/services/digital-marketing/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/real-estate-crm-and-website/"
+    },
+    {
+      "slug": "coaching-institutes-more-admissions-online",
+      "title": "How Coaching Institutes Can Get More Admissions Online",
+      "metaTitle": "More Admissions Online for Coaching Institutes | Intellisoft",
+      "metaDescription": "Practical ways coaching institutes can get more admissions online: a strong website, course pages, SEO, demo classes, WhatsApp follow-up and lead tracking.",
+      "excerpt": "Practical ways coaching institutes can get more admissions online: a strong website, course pages, SEO, demo classes, WhatsApp follow-up and lead tracking.",
+      "category": "Industries",
+      "categorySlug": "industries",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-19T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/coaching-institutes-more-admissions-online-card.webp",
+        "jpg": "/assets/images/blog/coaching-institutes-more-admissions-online-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How Coaching Institutes Can Get More Admissions Online"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/coaching-institutes-more-admissions-online-og.jpg",
+      "linksTo": [
+        "/enquiry?service=website-development",
+        "/services/crm-erp-development/",
+        "/services/digital-marketing/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/coaching-institutes-more-admissions-online/"
+    },
+    {
+      "slug": "software-for-clinics-and-hospitals",
+      "title": "Websites and Software for Clinics and Hospitals: What to Build First",
+      "metaTitle": "Software for Clinics and Hospitals | Intellisoft",
+      "metaDescription": "Planning digital tools for a clinic or hospital? See what to build first: website, appointments, records, billing and reports, and how to protect data.",
+      "excerpt": "Planning digital tools for a clinic or hospital? See what to build first: website, appointments, records, billing and reports, and how to protect data.",
+      "category": "Industries",
+      "categorySlug": "industries",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-18T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/software-for-clinics-and-hospitals-card.webp",
+        "jpg": "/assets/images/blog/software-for-clinics-and-hospitals-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Websites and Software for Clinics and Hospitals: What to Build First"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/software-for-clinics-and-hospitals-og.jpg",
+      "linksTo": [
+        "/enquiry?service=custom-software-development",
+        "/services/custom-software-development/",
+        "/services/cybersecurity/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/software-for-clinics-and-hospitals/"
+    },
+    {
+      "slug": "in-house-vs-outsourced-it-support",
+      "title": "In-House IT vs Outsourced IT Support for Small Businesses",
+      "metaTitle": "In-House IT vs Outsourced IT Support | Intellisoft",
+      "metaDescription": "Should a small business hire IT staff or outsource IT support? Compare cost, expertise, coverage and control, and see when a hybrid model works best.",
+      "excerpt": "Should a small business hire IT staff or outsource IT support? Compare cost, expertise, coverage and control, and see when a hybrid model works best.",
+      "category": "Comparisons",
+      "categorySlug": "comparisons",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-17T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/in-house-vs-outsourced-it-support-card.webp",
+        "jpg": "/assets/images/blog/in-house-vs-outsourced-it-support-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: In-House IT vs Outsourced IT Support for Small Businesses"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/in-house-vs-outsourced-it-support-og.jpg",
+      "linksTo": [
+        "/enquiry?service=it-helpdesk-support",
+        "/services/cybersecurity/",
+        "/services/it-helpdesk-support/",
+        "/services/managed-it-infrastructure/"
+      ],
+      "canonicalPath": "/blog/in-house-vs-outsourced-it-support/"
+    },
+    {
+      "slug": "what-should-software-amc-include",
+      "title": "What Should a Software AMC Include? A Checklist",
+      "metaTitle": "What Should a Software AMC Include? Checklist | Intellisoft",
+      "metaDescription": "Signing an annual maintenance contract for your website, app or software? See what an AMC should include and the questions to ask before signing.",
+      "excerpt": "Signing an annual maintenance contract for your website, app or software? See what an AMC should include and the questions to ask before signing.",
+      "category": "Support & Maintenance",
+      "categorySlug": "support-and-maintenance",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-16T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/what-should-software-amc-include-card.webp",
+        "jpg": "/assets/images/blog/what-should-software-amc-include-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: What Should a Software AMC Include? A Checklist"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/what-should-software-amc-include-og.jpg",
+      "linksTo": [
+        "/enquiry?service=annual-maintenance-contract",
+        "/services/annual-maintenance-contract/",
+        "/services/application-maintenance-support/",
+        "/services/bug-fixing/"
+      ],
+      "canonicalPath": "/blog/what-should-software-amc-include/"
+    },
+    {
+      "slug": "managed-it-services-guide",
+      "title": "Managed IT Services: What They Include and When to Outsource",
+      "metaTitle": "Managed IT Services: What's Included and When | Intellisoft",
+      "metaDescription": "What do managed IT services include, and when should a business outsource IT? Learn the typical services, benefits, costs to consider and how to choose.",
+      "excerpt": "What do managed IT services include, and when should a business outsource IT? Learn the typical services, benefits, costs to consider and how to choose.",
+      "category": "Cloud & IT Infrastructure",
+      "categorySlug": "cloud-and-it-infrastructure",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-15T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/managed-it-services-guide-card.webp",
+        "jpg": "/assets/images/blog/managed-it-services-guide-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Managed IT Services: What They Include and When to Outsource"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/managed-it-services-guide-og.jpg",
+      "linksTo": [
+        "/blog/in-house-vs-outsourced-it-support/",
+        "/enquiry?service=managed-it-infrastructure",
+        "/services/backup-disaster-recovery/",
+        "/services/it-helpdesk-support/",
+        "/services/managed-it-infrastructure/"
+      ],
+      "canonicalPath": "/blog/managed-it-services-guide/"
+    },
+    {
+      "slug": "reduce-aws-bill",
+      "title": "How to Reduce Your AWS Bill: Practical Cost Optimisation Tips",
+      "metaTitle": "How to Reduce Your AWS Bill: Practical Tips | Intellisoft",
+      "metaDescription": "Is your AWS bill growing faster than your business? 10 practical cost optimisation tips: right-sizing, savings plans, storage, monitoring and more.",
+      "excerpt": "Is your AWS bill growing faster than your business? 10 practical cost optimisation tips: right-sizing, savings plans, storage, monitoring and more.",
+      "category": "Cloud & IT Infrastructure",
+      "categorySlug": "cloud-and-it-infrastructure",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-14T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/reduce-aws-bill-card.webp",
+        "jpg": "/assets/images/blog/reduce-aws-bill-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Reduce Your AWS Bill: Practical Cost Optimisation Tips"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/reduce-aws-bill-og.jpg",
+      "linksTo": [
+        "/enquiry?service=aws",
+        "/services/aws/",
+        "/services/devops-automation/"
+      ],
+      "canonicalPath": "/blog/reduce-aws-bill/"
+    },
+    {
+      "slug": "cloud-migration-checklist",
+      "title": "Cloud Migration Checklist for Growing Businesses",
+      "metaTitle": "Cloud Migration Checklist for Businesses | Intellisoft",
+      "metaDescription": "Moving to the cloud? Follow this step-by-step cloud migration checklist covering assessment, planning, security, testing, cutover and cost control.",
+      "excerpt": "Moving to the cloud? Follow this step-by-step cloud migration checklist covering assessment, planning, security, testing, cutover and cost control.",
+      "category": "Cloud & IT Infrastructure",
+      "categorySlug": "cloud-and-it-infrastructure",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-13T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/cloud-migration-checklist-card.webp",
+        "jpg": "/assets/images/blog/cloud-migration-checklist-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Cloud Migration Checklist for Growing Businesses"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/cloud-migration-checklist-og.jpg",
+      "linksTo": [
+        "/blog/aws-vs-azure-vs-google-cloud/",
+        "/enquiry?service=cloud-migration",
+        "/services/aws/",
+        "/services/cloud-migration/",
+        "/services/google-cloud/",
+        "/services/microsoft-azure/"
+      ],
+      "canonicalPath": "/blog/cloud-migration-checklist/"
+    },
+    {
+      "slug": "on-premise-vs-cloud",
+      "title": "On-Premise vs Cloud: Which Is Right for Your Business?",
+      "metaTitle": "On-Premise vs Cloud: Which Is Right for You? | Intellisoft",
+      "metaDescription": "Own servers or the cloud? Compare cost, control, security, scalability and maintenance, and see when a hybrid setup fits your business.",
+      "excerpt": "Own servers or the cloud? Compare cost, control, security, scalability and maintenance, and see when a hybrid setup fits your business.",
+      "category": "Cloud & IT Infrastructure",
+      "categorySlug": "cloud-and-it-infrastructure",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-12T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/on-premise-vs-cloud-card.webp",
+        "jpg": "/assets/images/blog/on-premise-vs-cloud-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: On-Premise vs Cloud: Which Is Right for Your Business?"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/on-premise-vs-cloud-og.jpg",
+      "linksTo": [
+        "/blog/cloud-migration-checklist/",
+        "/enquiry?service=cloud-migration",
+        "/services/cloud-it-infrastructure/",
+        "/services/cloud-migration/",
+        "/services/managed-it-infrastructure/"
+      ],
+      "canonicalPath": "/blog/on-premise-vs-cloud/"
+    },
+    {
+      "slug": "technical-seo-checklist",
+      "title": "Technical SEO Checklist for Business Websites",
+      "metaTitle": "Technical SEO Checklist for Business Websites | Intellisoft",
+      "metaDescription": "Make sure Google can find, read and trust your website. A technical SEO checklist covering indexing, speed, mobile, structure, schema and security.",
+      "excerpt": "Make sure Google can find, read and trust your website. A technical SEO checklist covering indexing, speed, mobile, structure, schema and security.",
+      "category": "Digital Transformation",
+      "categorySlug": "digital-transformation",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-11T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/technical-seo-checklist-card.webp",
+        "jpg": "/assets/images/blog/technical-seo-checklist-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Technical SEO Checklist for Business Websites"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/technical-seo-checklist-og.jpg",
+      "linksTo": [
+        "/blog/why-is-my-website-slow/",
+        "/enquiry?service=seo",
+        "/services/performance-optimisation/",
+        "/services/seo/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/technical-seo-checklist/"
+    },
+    {
+      "slug": "choose-digital-marketing-agency-india",
+      "title": "How to Choose a Digital Marketing Agency in India",
+      "metaTitle": "Choose a Digital Marketing Agency in India | Intellisoft",
+      "metaDescription": "Hiring a digital marketing agency? Use these 10 questions and red flags to compare agencies in India on strategy, transparency, reporting and results.",
+      "excerpt": "Hiring a digital marketing agency? Use these 10 questions and red flags to compare agencies in India on strategy, transparency, reporting and results.",
+      "category": "Buying process",
+      "categorySlug": "buying-process",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-10T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/choose-digital-marketing-agency-india-card.webp",
+        "jpg": "/assets/images/blog/choose-digital-marketing-agency-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Choose a Digital Marketing Agency in India"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/choose-digital-marketing-agency-india-og.jpg",
+      "linksTo": [
+        "/enquiry?service=digital-marketing",
+        "/services/digital-marketing/",
+        "/services/seo/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/choose-digital-marketing-agency-india/"
+    },
+    {
+      "slug": "google-ads-vs-meta-ads",
+      "title": "Google Ads vs Meta Ads: Which Brings Better Leads?",
+      "metaTitle": "Google Ads vs Meta Ads for Leads | Intellisoft",
+      "metaDescription": "Google Ads or Facebook and Instagram ads? Compare intent, targeting, cost and lead quality, and learn which suits your business and how to test both.",
+      "excerpt": "Google Ads or Facebook and Instagram ads? Compare intent, targeting, cost and lead quality, and learn which suits your business and how to test both.",
+      "category": "Comparisons",
+      "categorySlug": "comparisons",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-09T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/google-ads-vs-meta-ads-card.webp",
+        "jpg": "/assets/images/blog/google-ads-vs-meta-ads-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Google Ads vs Meta Ads: Which Brings Better Leads?"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/google-ads-vs-meta-ads-og.jpg",
+      "linksTo": [
+        "/enquiry?service=digital-marketing",
+        "/services/digital-marketing/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/google-ads-vs-meta-ads/"
+    },
+    {
+      "slug": "what-is-vapt-testing",
+      "title": "What Is VAPT Testing and Does Your Business Need It?",
+      "metaTitle": "What Is VAPT Testing? | Intellisoft",
+      "metaDescription": "VAPT explained simply: what vulnerability assessment and penetration testing are, how they differ, when your business needs them and what a test includes.",
+      "excerpt": "VAPT explained simply: what vulnerability assessment and penetration testing are, how they differ, when your business needs them and what a test includes.",
+      "category": "Digital Transformation",
+      "categorySlug": "digital-transformation",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-08T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/what-is-vapt-testing-card.webp",
+        "jpg": "/assets/images/blog/what-is-vapt-testing-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: What Is VAPT Testing and Does Your Business Need It?"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/what-is-vapt-testing-og.jpg",
+      "linksTo": [
+        "/enquiry?service=cybersecurity",
+        "/services/cybersecurity/",
+        "/services/it-infrastructure-audit/",
+        "/services/software-testing-qa/"
+      ],
+      "canonicalPath": "/blog/what-is-vapt-testing/"
+    },
+    {
+      "slug": "power-bi-dashboards-what-to-track",
+      "title": "Power BI Dashboards: What Business Owners Should Track",
+      "metaTitle": "Power BI Dashboards: What Owners Should Track | Intellisoft",
+      "metaDescription": "Turn scattered data into clear decisions. Learn which numbers to track in Power BI dashboards for sales, marketing, operations and finance.",
+      "excerpt": "Turn scattered data into clear decisions. Learn which numbers to track in Power BI dashboards for sales, marketing, operations and finance.",
+      "category": "Digital Transformation",
+      "categorySlug": "digital-transformation",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-07T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/power-bi-dashboards-what-to-track-card.webp",
+        "jpg": "/assets/images/blog/power-bi-dashboards-what-to-track-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Power BI Dashboards: What Business Owners Should Track"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/power-bi-dashboards-what-to-track-og.jpg",
+      "linksTo": [
+        "/enquiry?service=data-analytics-bi",
+        "/services/api-integration/",
+        "/services/data-analytics-bi/",
+        "/services/microsoft-azure/"
+      ],
+      "canonicalPath": "/blog/power-bi-dashboards-what-to-track/"
+    },
+    {
+      "slug": "how-to-start-ai-project",
+      "title": "How to Start an AI Project: Data, Cost Factors and First Steps",
+      "metaTitle": "How to Start an AI Project in Your Business | Intellisoft",
+      "metaDescription": "Starting an AI project? Learn how to choose the right use case, check your data, understand cost factors and run a pilot that proves real business value.",
+      "excerpt": "Starting an AI project? Learn how to choose the right use case, check your data, understand cost factors and run a pilot that proves real business value.",
+      "category": "Digital Transformation",
+      "categorySlug": "digital-transformation",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-06T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/how-to-start-ai-project-card.webp",
+        "jpg": "/assets/images/blog/how-to-start-ai-project-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Start an AI Project: Data, Cost Factors and First Steps"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/how-to-start-ai-project-og.jpg",
+      "linksTo": [
+        "/blog/ways-small-businesses-can-use-ai/",
+        "/enquiry?service=ai-ml-solutions",
+        "/services/ai-chatbot-agent-development/",
+        "/services/ai-ml-solutions/",
+        "/services/data-analytics-bi/"
+      ],
+      "canonicalPath": "/blog/how-to-start-ai-project/"
+    },
+    {
+      "slug": "what-is-api-integration",
+      "title": "What Is API Integration? A Plain-Language Guide for Business Owners",
+      "metaTitle": "What Is API Integration? Plain-Language Guide | Intellisoft",
+      "metaDescription": "API integration explained simply: how it connects your website, CRM, accounting, payments and WhatsApp so data flows automatically and work gets faster.",
+      "excerpt": "API integration explained simply: how it connects your website, CRM, accounting, payments and WhatsApp so data flows automatically and work gets faster.",
+      "category": "Software Solutions",
+      "categorySlug": "software-solutions",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-05T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/what-is-api-integration-card.webp",
+        "jpg": "/assets/images/blog/what-is-api-integration-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: What Is API Integration? A Plain-Language Guide for Business Owners"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/what-is-api-integration-og.jpg",
+      "linksTo": [
+        "/enquiry?service=api-integration",
+        "/services/api-integration/",
+        "/services/crm-erp-development/",
+        "/services/custom-software-development/"
+      ],
+      "canonicalPath": "/blog/what-is-api-integration/"
+    },
+    {
+      "slug": "manual-vs-automation-testing",
+      "title": "Manual vs Automation Testing: When to Use Each",
+      "metaTitle": "Manual vs Automation Testing: When to Use Each | Intellisoft",
+      "metaDescription": "Manual or automated software testing? Compare strengths, costs and best uses, and learn how to combine both for reliable websites and apps.",
+      "excerpt": "Manual or automated software testing? Compare strengths, costs and best uses, and learn how to combine both for reliable websites and apps.",
+      "category": "Software Solutions",
+      "categorySlug": "software-solutions",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-04T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/manual-vs-automation-testing-card.webp",
+        "jpg": "/assets/images/blog/manual-vs-automation-testing-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Manual vs Automation Testing: When to Use Each"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/manual-vs-automation-testing-og.jpg",
+      "linksTo": [
+        "/enquiry?service=software-testing-qa",
+        "/services/custom-software-development/",
+        "/services/devops-automation/",
+        "/services/software-testing-qa/"
+      ],
+      "canonicalPath": "/blog/manual-vs-automation-testing/"
+    },
+    {
+      "slug": "ui-vs-ux-design",
+      "title": "UI vs UX Design: What Is the Difference and Why Both Matter",
+      "metaTitle": "UI vs UX Design: What Is the Difference? | Intellisoft",
+      "metaDescription": "UI and UX are not the same. Learn the difference between user interface and user experience design, what each involves, and why your product needs both.",
+      "excerpt": "UI and UX are not the same. Learn the difference between user interface and user experience design, what each involves, and why your product needs both.",
+      "category": "Software Solutions",
+      "categorySlug": "software-solutions",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-03T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/ui-vs-ux-design-card.webp",
+        "jpg": "/assets/images/blog/ui-vs-ux-design-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: UI vs UX Design: What Is the Difference and Why Both Matter"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/ui-vs-ux-design-og.jpg",
+      "linksTo": [
+        "/enquiry?service=ui-ux-design",
+        "/services/mobile-app-development/",
+        "/services/ui-ux-design/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/ui-vs-ux-design/"
+    },
+    {
+      "slug": "erp-for-small-manufacturers-india",
+      "title": "ERP for Small Manufacturers in India: A Practical Guide",
+      "metaTitle": "ERP for Small Manufacturers in India | Intellisoft",
+      "metaDescription": "How small manufacturers in India can use ERP to manage purchase, stock, production, sales and accounts in one system, and how to implement it step by step.",
+      "excerpt": "How small manufacturers in India can use ERP to manage purchase, stock, production, sales and accounts in one system, and how to implement it step by step.",
+      "category": "Software Solutions",
+      "categorySlug": "software-solutions",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-02T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/erp-for-small-manufacturers-india-card.webp",
+        "jpg": "/assets/images/blog/erp-for-small-manufacturers-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: ERP for Small Manufacturers in India: A Practical Guide"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/erp-for-small-manufacturers-india-og.jpg",
+      "linksTo": [
+        "/enquiry?service=crm-erp-development",
+        "/services/api-integration/",
+        "/services/crm-erp-development/",
+        "/services/custom-software-development/"
+      ],
+      "canonicalPath": "/blog/erp-for-small-manufacturers-india/"
+    },
+    {
+      "slug": "how-to-build-saas-product",
+      "title": "How to Build a SaaS Product: From Idea to First Customers",
+      "metaTitle": "How to Build a SaaS Product: Idea to Customers | Intellisoft",
+      "metaDescription": "Planning a SaaS product? Follow 8 practical steps from validating the idea and building an MVP to pricing, launch and getting your first paying customers.",
+      "excerpt": "Planning a SaaS product? Follow 8 practical steps from validating the idea and building an MVP to pricing, launch and getting your first paying customers.",
+      "category": "Software Solutions",
+      "categorySlug": "software-solutions",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-09-01T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/how-to-build-saas-product-card.webp",
+        "jpg": "/assets/images/blog/how-to-build-saas-product-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Build a SaaS Product: From Idea to First Customers"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/how-to-build-saas-product-og.jpg",
+      "linksTo": [
+        "/blog/mvp-features-what-to-build-first/",
+        "/enquiry?service=saas-development",
+        "/services/cloud-migration/",
+        "/services/mvp-product-development/",
+        "/services/saas-development/"
+      ],
+      "canonicalPath": "/blog/how-to-build-saas-product/"
+    },
+    {
+      "slug": "build-customer-portal",
+      "title": "How to Build a Customer Portal for Your Business",
+      "metaTitle": "How to Build a Customer Portal | Intellisoft",
+      "metaDescription": "A customer portal lets clients log in to see orders, documents, invoices and support. Learn the key features, benefits and steps to build one.",
+      "excerpt": "A customer portal lets clients log in to see orders, documents, invoices and support. Learn the key features, benefits and steps to build one.",
+      "category": "Software Solutions",
+      "categorySlug": "software-solutions",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-31T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/build-customer-portal-card.webp",
+        "jpg": "/assets/images/blog/build-customer-portal-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Build a Customer Portal for Your Business"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/build-customer-portal-og.jpg",
+      "linksTo": [
+        "/enquiry?service=web-application-development",
+        "/services/api-integration/",
+        "/services/cybersecurity/",
+        "/services/web-application-development/"
+      ],
+      "canonicalPath": "/blog/build-customer-portal/"
+    },
+    {
+      "slug": "branding-basics-new-companies",
+      "title": "Branding Basics for New Companies: Logo, Website and Social Media",
+      "metaTitle": "Branding Basics for New Companies | Intellisoft",
+      "metaDescription": "Build a professional brand from day one. Learn the branding basics every new company needs: name, logo, colours, voice, website and social media.",
+      "excerpt": "Build a professional brand from day one. Learn the branding basics every new company needs: name, logo, colours, voice, website and social media.",
+      "category": "Getting started",
+      "categorySlug": "getting-started",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-30T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/branding-basics-new-companies-card.webp",
+        "jpg": "/assets/images/blog/branding-basics-new-companies-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Branding Basics for New Companies: Logo, Website and Social Media"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/branding-basics-new-companies-og.jpg",
+      "linksTo": [
+        "/enquiry?service=digital-marketing",
+        "/services/digital-marketing/",
+        "/services/ui-ux-design/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/branding-basics-new-companies/"
+    },
+    {
+      "slug": "how-to-choose-domain-name",
+      "title": "How to Choose a Domain Name for Your Business",
+      "metaTitle": "How to Choose a Domain Name for Your Business | Intellisoft",
+      "metaDescription": "Pick a domain name that is easy to remember, safe to own and good for your brand. 10 practical rules, mistakes to avoid and how to register it correctly.",
+      "excerpt": "Pick a domain name that is easy to remember, safe to own and good for your brand. 10 practical rules, mistakes to avoid and how to register it correctly.",
+      "category": "Getting started",
+      "categorySlug": "getting-started",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-29T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/how-to-choose-domain-name-card.webp",
+        "jpg": "/assets/images/blog/how-to-choose-domain-name-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Choose a Domain Name for Your Business"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/how-to-choose-domain-name-og.jpg",
+      "linksTo": [
+        "/blog/first-steps-after-company-registration/",
+        "/enquiry?service=website-development",
+        "/services/managed-it-infrastructure/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/how-to-choose-domain-name/"
+    },
+    {
+      "slug": "seo-vs-google-ads",
+      "title": "SEO vs Google Ads: Where Should a New Business Invest First?",
+      "metaTitle": "SEO vs Google Ads: Where to Invest First? | Intellisoft",
+      "metaDescription": "SEO or Google Ads for a new business? Compare cost, speed, lasting value and lead quality, and learn when to use each, or both together.",
+      "excerpt": "SEO or Google Ads for a new business? Compare cost, speed, lasting value and lead quality, and learn when to use each, or both together.",
+      "category": "Comparisons",
+      "categorySlug": "comparisons",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-28T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/seo-vs-google-ads-card.webp",
+        "jpg": "/assets/images/blog/seo-vs-google-ads-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: SEO vs Google Ads: Where Should a New Business Invest First?"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/seo-vs-google-ads-og.jpg",
+      "linksTo": [
+        "/blog/how-long-does-seo-take/",
+        "/enquiry?service=digital-marketing",
+        "/services/digital-marketing/",
+        "/services/seo/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/seo-vs-google-ads/"
+    },
+    {
+      "slug": "why-website-needs-regular-maintenance",
+      "title": "Why Your Website Needs Regular Maintenance",
+      "metaTitle": "Why Your Website Needs Regular Maintenance | Intellisoft",
+      "metaDescription": "A website is not a one-time project. Learn what website maintenance includes, what happens without it, and a simple weekly, monthly and yearly checklist.",
+      "excerpt": "A website is not a one-time project. Learn what website maintenance includes, what happens without it, and a simple weekly, monthly and yearly checklist.",
+      "category": "Support & Maintenance",
+      "categorySlug": "support-and-maintenance",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-27T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/why-website-needs-regular-maintenance-card.webp",
+        "jpg": "/assets/images/blog/why-website-needs-regular-maintenance-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Why Your Website Needs Regular Maintenance"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/why-website-needs-regular-maintenance-og.jpg",
+      "linksTo": [
+        "/enquiry?service=application-maintenance-support",
+        "/services/annual-maintenance-contract/",
+        "/services/application-maintenance-support/",
+        "/services/backup-disaster-recovery/"
+      ],
+      "canonicalPath": "/blog/why-website-needs-regular-maintenance/"
+    },
+    {
+      "slug": "how-long-does-seo-take",
+      "title": "How Long Does SEO Take to Show Results?",
+      "metaTitle": "How Long Does SEO Take to Show Results? | Intellisoft",
+      "metaDescription": "SEO takes time, but how much? See a realistic month-by-month timeline, the factors that speed it up or slow it down, and how to measure progress early.",
+      "excerpt": "SEO takes time, but how much? See a realistic month-by-month timeline, the factors that speed it up or slow it down, and how to measure progress early.",
+      "category": "Digital Transformation",
+      "categorySlug": "digital-transformation",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-26T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/how-long-does-seo-take-card.webp",
+        "jpg": "/assets/images/blog/how-long-does-seo-take-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How Long Does SEO Take to Show Results?"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/how-long-does-seo-take-og.jpg",
+      "linksTo": [
+        "/enquiry?service=seo",
+        "/services/performance-optimisation/",
+        "/services/seo/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/how-long-does-seo-take/"
+    },
+    {
+      "slug": "local-seo-get-found-in-your-city",
+      "title": "Local SEO: How Businesses Get Found in Their City",
+      "metaTitle": "Local SEO: How to Get Found in Your City | Intellisoft",
+      "metaDescription": "Want customers in your city to find you on Google? Learn how local SEO works and 9 practical steps to rank for local searches, with or without maps.",
+      "excerpt": "Want customers in your city to find you on Google? Learn how local SEO works and 9 practical steps to rank for local searches, with or without maps.",
+      "category": "Digital Transformation",
+      "categorySlug": "digital-transformation",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-25T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/local-seo-get-found-in-your-city-card.webp",
+        "jpg": "/assets/images/blog/local-seo-get-found-in-your-city-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Local SEO: How Businesses Get Found in Their City"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/local-seo-get-found-in-your-city-og.jpg",
+      "linksTo": [
+        "/enquiry?service=seo",
+        "/services/digital-marketing/",
+        "/services/seo/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/local-seo-get-found-in-your-city/"
+    },
+    {
+      "slug": "digital-transformation-small-business",
+      "title": "Digital Transformation for Small Businesses: Where to Start",
+      "metaTitle": "Digital Transformation for Small Business | Intellisoft",
+      "metaDescription": "Digital transformation is not just for big companies. A practical 6-step guide for small businesses to choose priorities, pick tools and see real results.",
+      "excerpt": "Digital transformation is not just for big companies. A practical 6-step guide for small businesses to choose priorities, pick tools and see real results.",
+      "category": "Digital Transformation",
+      "categorySlug": "digital-transformation",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-24T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/digital-transformation-small-business-card.webp",
+        "jpg": "/assets/images/blog/digital-transformation-small-business-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Digital Transformation for Small Businesses: Where to Start"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/digital-transformation-small-business-og.jpg",
+      "linksTo": [
+        "/enquiry?service=digital-transformation-consulting",
+        "/services/cloud-migration/",
+        "/services/custom-software-development/",
+        "/services/digital-transformation-consulting/"
+      ],
+      "canonicalPath": "/blog/digital-transformation-small-business/"
+    },
+    {
+      "slug": "choose-payment-gateway-india",
+      "title": "Choosing a Payment Gateway for Your Online Store in India",
+      "metaTitle": "Choosing a Payment Gateway in India | Intellisoft",
+      "metaDescription": "How to choose a payment gateway for your online store in India: payment methods, charges, settlement, integration, security and the questions to ask.",
+      "excerpt": "How to choose a payment gateway for your online store in India: payment methods, charges, settlement, integration, security and the questions to ask.",
+      "category": "Software Solutions",
+      "categorySlug": "software-solutions",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-23T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/choose-payment-gateway-india-card.webp",
+        "jpg": "/assets/images/blog/choose-payment-gateway-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Choosing a Payment Gateway for Your Online Store in India"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/choose-payment-gateway-india-og.jpg",
+      "linksTo": [
+        "/enquiry?service=ecommerce-development",
+        "/services/api-integration/",
+        "/services/ecommerce-development/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/choose-payment-gateway-india/"
+    },
+    {
+      "slug": "website-vs-web-application",
+      "title": "Website vs Web Application: What Is the Difference?",
+      "metaTitle": "Website vs Web Application: The Difference | Intellisoft",
+      "metaDescription": "Website or web application? Learn the difference in purpose, features, cost and timeline, with examples, so you know exactly what your business needs.",
+      "excerpt": "Website or web application? Learn the difference in purpose, features, cost and timeline, with examples, so you know exactly what your business needs.",
+      "category": "Software Solutions",
+      "categorySlug": "software-solutions",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-22T05:00:00.000Z",
+      "readingTimeMin": 3,
+      "cardImage": {
+        "webp": "/assets/images/blog/website-vs-web-application-card.webp",
+        "jpg": "/assets/images/blog/website-vs-web-application-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Website vs Web Application: What Is the Difference?"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/website-vs-web-application-og.jpg",
+      "linksTo": [
+        "/enquiry?service=web-application-development",
+        "/services/custom-software-development/",
+        "/services/web-application-development/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/website-vs-web-application/"
+    },
+    {
+      "slug": "website-redesign-keep-rankings",
+      "title": "Website Redesign: Signs It Is Time and How to Keep Your Rankings",
+      "metaTitle": "Website Redesign Without Losing Rankings | Intellisoft",
+      "metaDescription": "Is your website due for a redesign? Learn the 8 signs it is time, and the steps to redesign without losing your Google rankings and traffic.",
+      "excerpt": "Is your website due for a redesign? Learn the 8 signs it is time, and the steps to redesign without losing your Google rankings and traffic.",
+      "category": "Software Solutions",
+      "categorySlug": "software-solutions",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-21T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/website-redesign-keep-rankings-card.webp",
+        "jpg": "/assets/images/blog/website-redesign-keep-rankings-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Website Redesign: Signs It Is Time and How to Keep Your Rankings"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/website-redesign-keep-rankings-og.jpg",
+      "linksTo": [
+        "/enquiry?service=website-development",
+        "/services/seo/",
+        "/services/ui-ux-design/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/website-redesign-keep-rankings/"
+    },
+    {
+      "slug": "mvp-features-what-to-build-first",
+      "title": "MVP Features: What to Build First and What to Leave Out",
+      "metaTitle": "MVP Features: What to Build First | Intellisoft",
+      "metaDescription": "Choosing MVP features is hard. Use these simple methods to decide what to build first, what to leave out and how to launch a focused first version faster.",
+      "excerpt": "Choosing MVP features is hard. Use these simple methods to decide what to build first, what to leave out and how to launch a focused first version faster.",
+      "category": "Software Solutions",
+      "categorySlug": "software-solutions",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-20T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/mvp-features-what-to-build-first-card.webp",
+        "jpg": "/assets/images/blog/mvp-features-what-to-build-first-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: MVP Features: What to Build First and What to Leave Out"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/mvp-features-what-to-build-first-og.jpg",
+      "linksTo": [
+        "/blog/what-is-an-mvp-how-to-build-one/",
+        "/enquiry?service=mvp-product-development",
+        "/services/mobile-app-development/",
+        "/services/mvp-product-development/",
+        "/services/ui-ux-design/"
+      ],
+      "canonicalPath": "/blog/mvp-features-what-to-build-first/"
+    },
+    {
+      "slug": "business-outgrown-spreadsheets",
+      "title": "Signs Your Business Has Outgrown Spreadsheets",
+      "metaTitle": "Signs Your Business Has Outgrown Spreadsheets | Intellisoft",
+      "metaDescription": "Still running your business on Excel? Learn the 9 signs you've outgrown spreadsheets, your options for moving on, and how to switch without disruption.",
+      "excerpt": "Still running your business on Excel? Learn the 9 signs you've outgrown spreadsheets, your options for moving on, and how to switch without disruption.",
+      "category": "Software Solutions",
+      "categorySlug": "software-solutions",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-19T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/business-outgrown-spreadsheets-card.webp",
+        "jpg": "/assets/images/blog/business-outgrown-spreadsheets-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Signs Your Business Has Outgrown Spreadsheets"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/business-outgrown-spreadsheets-og.jpg",
+      "linksTo": [
+        "/enquiry?service=custom-software-development",
+        "/services/api-integration/",
+        "/services/crm-erp-development/",
+        "/services/custom-software-development/"
+      ],
+      "canonicalPath": "/blog/business-outgrown-spreadsheets/"
+    },
+    {
+      "slug": "pages-every-business-website-needs",
+      "title": "10 Pages Every Business Website Needs",
+      "metaTitle": "10 Pages Every Business Website Needs | Intellisoft",
+      "metaDescription": "Planning a business website? These 10 essential pages build trust, help you rank on Google and turn visitors into enquiries, with what to include on each.",
+      "excerpt": "Planning a business website? These 10 essential pages build trust, help you rank on Google and turn visitors into enquiries, with what to include on each.",
+      "category": "Software Solutions",
+      "categorySlug": "software-solutions",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-18T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/pages-every-business-website-needs-card.webp",
+        "jpg": "/assets/images/blog/pages-every-business-website-needs-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: 10 Pages Every Business Website Needs"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/pages-every-business-website-needs-og.jpg",
+      "linksTo": [
+        "/enquiry?service=website-development",
+        "/services/seo/",
+        "/services/ui-ux-design/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/pages-every-business-website-needs/"
+    },
+    {
+      "slug": "build-tech-product-without-technical-cofounder",
+      "title": "How to Build a Tech Product Without a Technical Co-founder",
+      "metaTitle": "Build a Product Without a Technical Co-founder | Intellisoft",
+      "metaDescription": "Non-technical founder with a product idea? Learn how to validate it, plan an MVP, choose a development partner, protect your IP and manage the build.",
+      "excerpt": "Non-technical founder with a product idea? Learn how to validate it, plan an MVP, choose a development partner, protect your IP and manage the build.",
+      "category": "Startups",
+      "categorySlug": "startups",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-17T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/build-tech-product-without-technical-cofounder-card.webp",
+        "jpg": "/assets/images/blog/build-tech-product-without-technical-cofounder-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Build a Tech Product Without a Technical Co-founder"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/build-tech-product-without-technical-cofounder-og.jpg",
+      "linksTo": [
+        "/blog/native-vs-hybrid-vs-pwa/",
+        "/blog/what-is-an-mvp-how-to-build-one/",
+        "/enquiry?service=mvp-product-development",
+        "/services/mobile-app-development/",
+        "/services/mvp-product-development/",
+        "/services/saas-development/"
+      ],
+      "canonicalPath": "/blog/build-tech-product-without-technical-cofounder/"
+    },
+    {
+      "slug": "get-recommended-by-chatgpt-and-google-ai",
+      "title": "How to Get Your Business Recommended by ChatGPT and Google's AI Answers",
+      "metaTitle": "Get Recommended by ChatGPT and Google AI | Intellisoft",
+      "metaDescription": "More people ask AI tools for recommendations. Learn how AI answers choose sources and 9 steps to make your business easier for them to find and trust.",
+      "excerpt": "More people ask AI tools for recommendations. Learn how AI answers choose sources and 9 steps to make your business easier for them to find and trust.",
+      "category": "AI",
+      "categorySlug": "ai",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-16T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/get-recommended-by-chatgpt-and-google-ai-card.webp",
+        "jpg": "/assets/images/blog/get-recommended-by-chatgpt-and-google-ai-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Get Your Business Recommended by ChatGPT and Google's AI Answers"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/get-recommended-by-chatgpt-and-google-ai-og.jpg",
+      "linksTo": [
+        "/enquiry?service=seo",
+        "/services/digital-marketing/",
+        "/services/seo/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/get-recommended-by-chatgpt-and-google-ai/"
+    },
+    {
+      "slug": "questions-to-ask-app-development-company",
+      "title": "Questions to Ask Before Hiring an App Development Company",
+      "metaTitle": "Questions to Ask an App Development Company | Intellisoft",
+      "metaDescription": "Hiring an app development company? Ask these 15 questions about experience, process, design, testing, ownership and support to choose the right partner.",
+      "excerpt": "Hiring an app development company? Ask these 15 questions about experience, process, design, testing, ownership and support to choose the right partner.",
+      "category": "Checklists and templates",
+      "categorySlug": "checklists-and-templates",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-15T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/questions-to-ask-app-development-company-card.webp",
+        "jpg": "/assets/images/blog/questions-to-ask-app-development-company-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Questions to Ask Before Hiring an App Development Company"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/questions-to-ask-app-development-company-og.jpg",
+      "linksTo": [
+        "/blog/mobile-app-requirements-template/",
+        "/enquiry?service=mobile-app-development",
+        "/services/application-maintenance-support/",
+        "/services/mobile-app-development/",
+        "/services/software-testing-qa/"
+      ],
+      "canonicalPath": "/blog/questions-to-ask-app-development-company/"
+    },
+    {
+      "slug": "mobile-app-requirements-template",
+      "title": "Mobile App Requirements Template for Business Owners",
+      "metaTitle": "Mobile App Requirements Template | Intellisoft",
+      "metaDescription": "Plan your app clearly before development. Use this mobile app requirements template to define users, features, admin panel, integrations and launch needs.",
+      "excerpt": "Plan your app clearly before development. Use this mobile app requirements template to define users, features, admin panel, integrations and launch needs.",
+      "category": "Checklists and templates",
+      "categorySlug": "checklists-and-templates",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-14T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/mobile-app-requirements-template-card.webp",
+        "jpg": "/assets/images/blog/mobile-app-requirements-template-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Mobile App Requirements Template for Business Owners"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/mobile-app-requirements-template-og.jpg",
+      "linksTo": [
+        "/enquiry?service=mobile-app-development",
+        "/services/mobile-app-development/",
+        "/services/mvp-product-development/",
+        "/services/ui-ux-design/"
+      ],
+      "canonicalPath": "/blog/mobile-app-requirements-template/"
+    },
+    {
+      "slug": "website-requirements-template",
+      "title": "Website Requirements Template: What to Give Your Website Company",
+      "metaTitle": "Website Requirements Template for Businesses | Intellisoft",
+      "metaDescription": "Get accurate website quotes and fewer delays. Use this website requirements template to share your goals, pages, features, content and technical needs.",
+      "excerpt": "Get accurate website quotes and fewer delays. Use this website requirements template to share your goals, pages, features, content and technical needs.",
+      "category": "Checklists and templates",
+      "categorySlug": "checklists-and-templates",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-13T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/website-requirements-template-card.webp",
+        "jpg": "/assets/images/blog/website-requirements-template-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Website Requirements Template: What to Give Your Website Company"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/website-requirements-template-og.jpg",
+      "linksTo": [
+        "/enquiry?service=website-development",
+        "/services/seo/",
+        "/services/ui-ux-design/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/website-requirements-template/"
+    },
+    {
+      "slug": "native-vs-hybrid-vs-pwa",
+      "title": "Native App vs Hybrid App vs PWA: Which Should You Build?",
+      "metaTitle": "Native vs Hybrid App vs PWA: Which to Build? | Intellisoft",
+      "metaDescription": "Compare native apps, hybrid (cross-platform) apps and progressive web apps on performance, cost, features and reach, and choose the right one for you.",
+      "excerpt": "Compare native apps, hybrid (cross-platform) apps and progressive web apps on performance, cost, features and reach, and choose the right one for you.",
+      "category": "Comparisons",
+      "categorySlug": "comparisons",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-12T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/native-vs-hybrid-vs-pwa-card.webp",
+        "jpg": "/assets/images/blog/native-vs-hybrid-vs-pwa-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Native App vs Hybrid App vs PWA: Which Should You Build?"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/native-vs-hybrid-vs-pwa-og.jpg",
+      "linksTo": [
+        "/blog/flutter-vs-react-native/",
+        "/enquiry?service=mobile-app-development",
+        "/services/mobile-app-development/",
+        "/services/mvp-product-development/",
+        "/services/web-application-development/"
+      ],
+      "canonicalPath": "/blog/native-vs-hybrid-vs-pwa/"
+    },
+    {
+      "slug": "how-to-get-more-leads-small-business",
+      "title": "How to Get More Leads for a Small Business Online",
+      "metaTitle": "Get More Leads for a Small Business Online | Intellisoft",
+      "metaDescription": "Get more enquiries online without wasting money. 10 practical ways small businesses can attract, capture and follow up on leads from their website.",
+      "excerpt": "Get more enquiries online without wasting money. 10 practical ways small businesses can attract, capture and follow up on leads from their website.",
+      "category": "Business problems",
+      "categorySlug": "business-problems",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-11T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/how-to-get-more-leads-small-business-card.webp",
+        "jpg": "/assets/images/blog/how-to-get-more-leads-small-business-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Get More Leads for a Small Business Online"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/how-to-get-more-leads-small-business-og.jpg",
+      "linksTo": [
+        "/blog/website-not-getting-enquiries/",
+        "/enquiry?service=digital-marketing",
+        "/services/crm-erp-development/",
+        "/services/digital-marketing/",
+        "/services/seo/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/how-to-get-more-leads-small-business/"
+    },
+    {
+      "slug": "business-not-showing-on-google",
+      "title": "Why Is My Business Not Showing on Google?",
+      "metaTitle": "Why Is My Business Not Showing on Google? | Intellisoft",
+      "metaDescription": "Can't find your business on Google? Learn the 10 most common reasons, from indexing problems to weak content, and the steps to get your website found.",
+      "excerpt": "Can't find your business on Google? Learn the 10 most common reasons, from indexing problems to weak content, and the steps to get your website found.",
+      "category": "Business problems",
+      "categorySlug": "business-problems",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-10T05:00:00.000Z",
+      "readingTimeMin": 5,
+      "cardImage": {
+        "webp": "/assets/images/blog/business-not-showing-on-google-card.webp",
+        "jpg": "/assets/images/blog/business-not-showing-on-google-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Why Is My Business Not Showing on Google?"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/business-not-showing-on-google-og.jpg",
+      "linksTo": [
+        "/enquiry?service=seo",
+        "/services/digital-marketing/",
+        "/services/seo/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/business-not-showing-on-google/"
+    },
+    {
+      "slug": "offshore-software-development-guide",
+      "title": "Offshore Software Development: Benefits, Risks and Choosing a Partner",
+      "metaTitle": "Offshore Software Development: Pros and Risks | Intellisoft",
+      "metaDescription": "Thinking of offshore software development in India? Understand the real benefits, the risks and how to reduce them, and how to choose the right partner.",
+      "excerpt": "Thinking of offshore software development in India? Understand the real benefits, the risks and how to reduce them, and how to choose the right partner.",
+      "category": "Outsourcing",
+      "categorySlug": "outsourcing",
+      "author": "Intellisoft Team",
+      "status": "draft",
+      "noindex": true,
+      "publishedAt": "2023-08-09T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/offshore-software-development-guide-card.webp",
+        "jpg": "/assets/images/blog/offshore-software-development-guide-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Offshore Software Development: Benefits, Risks and Choosing a Partner"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/offshore-software-development-guide-og.jpg",
+      "linksTo": [
+        "/blog/hire-dedicated-development-team-india/",
+        "/enquiry?service=custom-software-development",
+        "/hire-developers/",
+        "/offshore-software-development/",
+        "/services/custom-software-development/"
+      ],
+      "canonicalPath": "/blog/offshore-software-development-guide/"
+    },
+    {
+      "slug": "hire-dedicated-development-team-india",
+      "title": "How to Hire a Dedicated Development Team in India",
+      "metaTitle": "Hire a Dedicated Development Team in India | Intellisoft",
+      "metaDescription": "Planning to hire a dedicated development team in India? Learn how the model works, when it fits, how to choose a partner and how to manage the team well.",
+      "excerpt": "Planning to hire a dedicated development team in India? Learn how the model works, when it fits, how to choose a partner and how to manage the team well.",
+      "category": "Outsourcing",
+      "categorySlug": "outsourcing",
+      "author": "Intellisoft Team",
+      "status": "draft",
+      "noindex": true,
+      "publishedAt": "2023-08-08T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/hire-dedicated-development-team-india-card.webp",
+        "jpg": "/assets/images/blog/hire-dedicated-development-team-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Hire a Dedicated Development Team in India"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/hire-dedicated-development-team-india-og.jpg",
+      "linksTo": [
+        "/enquiry?service=custom-software-development",
+        "/hire-developers/",
+        "/services/custom-software-development/",
+        "/services/mobile-app-development/"
+      ],
+      "canonicalPath": "/blog/hire-dedicated-development-team-india/"
+    },
+    {
+      "slug": "why-is-my-website-slow",
+      "title": "Why Is My Website Slow? 12 Fixes That Improve Speed",
+      "metaTitle": "Why Is My Website Slow? 12 Speed Fixes | Intellisoft",
+      "metaDescription": "A slow website loses visitors, enquiries and rankings. Learn how to test your speed, what Core Web Vitals mean, and 12 fixes that make websites faster.",
+      "excerpt": "A slow website loses visitors, enquiries and rankings. Learn how to test your speed, what Core Web Vitals mean, and 12 fixes that make websites faster.",
+      "category": "Support & Maintenance",
+      "categorySlug": "support-and-maintenance",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-07T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/why-is-my-website-slow-card.webp",
+        "jpg": "/assets/images/blog/why-is-my-website-slow-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Why Is My Website Slow? 12 Fixes That Improve Speed"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/why-is-my-website-slow-og.jpg",
+      "linksTo": [
+        "/enquiry?service=performance-optimisation",
+        "/services/application-maintenance-support/",
+        "/services/performance-optimisation/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/why-is-my-website-slow/"
+    },
+    {
+      "slug": "aws-vs-azure-vs-google-cloud",
+      "title": "AWS vs Azure vs Google Cloud: Which Suits Your Business?",
+      "metaTitle": "AWS vs Azure vs Google Cloud for Business | Intellisoft",
+      "metaDescription": "Compare AWS, Microsoft Azure and Google Cloud on services, strengths, India regions and fit, and learn how to choose the right cloud for your business.",
+      "excerpt": "Compare AWS, Microsoft Azure and Google Cloud on services, strengths, India regions and fit, and learn how to choose the right cloud for your business.",
+      "category": "Comparisons",
+      "categorySlug": "comparisons",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-06T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/aws-vs-azure-vs-google-cloud-card.webp",
+        "jpg": "/assets/images/blog/aws-vs-azure-vs-google-cloud-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: AWS vs Azure vs Google Cloud: Which Suits Your Business?"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/aws-vs-azure-vs-google-cloud-og.jpg",
+      "linksTo": [
+        "/enquiry?service=cloud-migration",
+        "/services/aws/",
+        "/services/cloud-it-infrastructure/",
+        "/services/cloud-migration/",
+        "/services/google-cloud/",
+        "/services/microsoft-azure/"
+      ],
+      "canonicalPath": "/blog/aws-vs-azure-vs-google-cloud/"
+    },
+    {
+      "slug": "whatsapp-business-api-vs-app",
+      "title": "WhatsApp Business API vs WhatsApp Business App: Which Do You Need?",
+      "metaTitle": "WhatsApp Business API vs App: Which to Use? | Intellisoft",
+      "metaDescription": "Compare the WhatsApp Business app and the WhatsApp Business Platform (API) on features, team use, automation and cost, and choose the right one for you.",
+      "excerpt": "Compare the WhatsApp Business app and the WhatsApp Business Platform (API) on features, team use, automation and cost, and choose the right one for you.",
+      "category": "Comparisons",
+      "categorySlug": "comparisons",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-05T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/whatsapp-business-api-vs-app-card.webp",
+        "jpg": "/assets/images/blog/whatsapp-business-api-vs-app-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: WhatsApp Business API vs WhatsApp Business App: Which Do You Need?"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/whatsapp-business-api-vs-app-og.jpg",
+      "linksTo": [
+        "/blog/whatsapp-marketing-rules-best-practices/",
+        "/enquiry?service=ai-chatbot-agent-development",
+        "/platforms/whatsmark/",
+        "/services/ai-chatbot-agent-development/",
+        "/services/api-integration/"
+      ],
+      "canonicalPath": "/blog/whatsapp-business-api-vs-app/"
+    },
+    {
+      "slug": "whatsapp-marketing-rules-best-practices",
+      "title": "WhatsApp Marketing for Businesses: Rules and Best Practices",
+      "metaTitle": "WhatsApp Marketing: Rules and Best Practices | Intellisoft",
+      "metaDescription": "Use WhatsApp marketing without getting blocked. Learn the opt-in rules, message templates, the 24-hour window and best practices that bring real results.",
+      "excerpt": "Use WhatsApp marketing without getting blocked. Learn the opt-in rules, message templates, the 24-hour window and best practices that bring real results.",
+      "category": "Platforms",
+      "categorySlug": "platforms",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-04T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/whatsapp-marketing-rules-best-practices-card.webp",
+        "jpg": "/assets/images/blog/whatsapp-marketing-rules-best-practices-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: WhatsApp Marketing for Businesses: Rules and Best Practices"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/whatsapp-marketing-rules-best-practices-og.jpg",
+      "linksTo": [
+        "/blog/whatsapp-business-api-vs-app/",
+        "/enquiry?service=digital-marketing",
+        "/platforms/whatsmark/",
+        "/services/ai-chatbot-agent-development/",
+        "/services/digital-marketing/"
+      ],
+      "canonicalPath": "/blog/whatsapp-marketing-rules-best-practices/"
+    },
+    {
+      "slug": "digital-marketing-plan-new-business-90-days",
+      "title": "Digital Marketing Plan for a New Business: The First 90 Days",
+      "metaTitle": "90-Day Marketing Plan for a New Business | Intellisoft",
+      "metaDescription": "Launching a new business? Follow this 90-day digital marketing plan to set up your foundation, build visibility, run small tests and grow what works.",
+      "excerpt": "Launching a new business? Follow this 90-day digital marketing plan to set up your foundation, build visibility, run small tests and grow what works.",
+      "category": "Digital Transformation",
+      "categorySlug": "digital-transformation",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-03T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/digital-marketing-plan-new-business-90-days-card.webp",
+        "jpg": "/assets/images/blog/digital-marketing-plan-new-business-90-days-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Digital Marketing Plan for a New Business: The First 90 Days"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/digital-marketing-plan-new-business-90-days-og.jpg",
+      "linksTo": [
+        "/enquiry?service=digital-marketing",
+        "/services/digital-marketing/",
+        "/services/seo/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/digital-marketing-plan-new-business-90-days/"
+    },
+    {
+      "slug": "dpdp-act-2023-what-businesses-must-do",
+      "title": "DPDP Act 2023: What Businesses Must Do to Protect Customer Data",
+      "metaTitle": "DPDP Act 2023: What Businesses Must Do | Intellisoft",
+      "metaDescription": "A plain-language guide to India's DPDP Act 2023 and DPDP Rules 2025: key terms, timelines, business duties and a practical checklist to prepare.",
+      "excerpt": "A plain-language guide to India's DPDP Act 2023 and DPDP Rules 2025: key terms, timelines, business duties and a practical checklist to prepare.",
+      "category": "Security and compliance",
+      "categorySlug": "security-and-compliance",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-02T05:00:00.000Z",
+      "readingTimeMin": 5,
+      "cardImage": {
+        "webp": "/assets/images/blog/dpdp-act-2023-what-businesses-must-do-card.webp",
+        "jpg": "/assets/images/blog/dpdp-act-2023-what-businesses-must-do-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: DPDP Act 2023: What Businesses Must Do to Protect Customer Data"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/dpdp-act-2023-what-businesses-must-do-og.jpg",
+      "linksTo": [
+        "/enquiry?service=cybersecurity",
+        "/services/cybersecurity/",
+        "/services/it-infrastructure-audit/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/dpdp-act-2023-what-businesses-must-do/"
+    },
+    {
+      "slug": "ai-chatbots-for-business",
+      "title": "AI Chatbots for Business: How They Work and What They Can Do",
+      "metaTitle": "AI Chatbots for Business: How They Work | Intellisoft",
+      "metaDescription": "Learn how AI chatbots work, what they can do for sales and support, where they fall short, and how to launch one on your website or WhatsApp the right way.",
+      "excerpt": "Learn how AI chatbots work, what they can do for sales and support, where they fall short, and how to launch one on your website or WhatsApp the right way.",
+      "category": "Digital Transformation",
+      "categorySlug": "digital-transformation",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-08-01T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/ai-chatbots-for-business-card.webp",
+        "jpg": "/assets/images/blog/ai-chatbots-for-business-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: AI Chatbots for Business: How They Work and What They Can Do"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/ai-chatbots-for-business-og.jpg",
+      "linksTo": [
+        "/blog/whatsapp-chatbot-for-business/",
+        "/enquiry?service=ai-chatbot-agent-development",
+        "/services/ai-chatbot-agent-development/",
+        "/services/ai-ml-solutions/",
+        "/services/api-integration/"
+      ],
+      "canonicalPath": "/blog/ai-chatbots-for-business/"
+    },
+    {
+      "slug": "cybersecurity-checklist-small-business-india",
+      "title": "Cybersecurity Checklist for Small Businesses in India",
+      "metaTitle": "Cybersecurity Checklist for Small Businesses | Intellisoft",
+      "metaDescription": "Protect your business from hacking, phishing and data loss. A practical cybersecurity checklist for small businesses in India covering 10 essential areas.",
+      "excerpt": "Protect your business from hacking, phishing and data loss. A practical cybersecurity checklist for small businesses in India covering 10 essential areas.",
+      "category": "Security and compliance",
+      "categorySlug": "security-and-compliance",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-07-31T05:00:00.000Z",
+      "readingTimeMin": 5,
+      "cardImage": {
+        "webp": "/assets/images/blog/cybersecurity-checklist-small-business-india-card.webp",
+        "jpg": "/assets/images/blog/cybersecurity-checklist-small-business-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Cybersecurity Checklist for Small Businesses in India"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/cybersecurity-checklist-small-business-india-og.jpg",
+      "linksTo": [
+        "/enquiry?service=cybersecurity",
+        "/services/backup-disaster-recovery/",
+        "/services/cybersecurity/",
+        "/services/it-infrastructure-audit/"
+      ],
+      "canonicalPath": "/blog/cybersecurity-checklist-small-business-india/"
+    },
+    {
+      "slug": "ways-small-businesses-can-use-ai",
+      "title": "10 Practical Ways Small Businesses in India Can Use AI",
+      "metaTitle": "10 Practical Ways Small Businesses Can Use AI | Intellisoft",
+      "metaDescription": "AI is not just for big companies. Discover 10 practical, affordable ways small businesses in India can use AI for sales, support, marketing and operations.",
+      "excerpt": "AI is not just for big companies. Discover 10 practical, affordable ways small businesses in India can use AI for sales, support, marketing and operations.",
+      "category": "Digital Transformation",
+      "categorySlug": "digital-transformation",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-07-30T05:00:00.000Z",
+      "readingTimeMin": 5,
+      "cardImage": {
+        "webp": "/assets/images/blog/ways-small-businesses-can-use-ai-card.webp",
+        "jpg": "/assets/images/blog/ways-small-businesses-can-use-ai-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: 10 Practical Ways Small Businesses in India Can Use AI"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/ways-small-businesses-can-use-ai-og.jpg",
+      "linksTo": [
+        "/enquiry?service=ai-ml-solutions",
+        "/services/ai-chatbot-agent-development/",
+        "/services/ai-ml-solutions/",
+        "/services/data-analytics-bi/"
+      ],
+      "canonicalPath": "/blog/ways-small-businesses-can-use-ai/"
+    },
+    {
+      "slug": "choose-custom-software-company-india",
+      "title": "How to Choose a Custom Software Company in India: 12 Questions to Ask",
+      "metaTitle": "Choose a Custom Software Company: 12 Questions | Intellisoft",
+      "metaDescription": "Hiring a custom software company in India? Ask these 12 questions about experience, process, ownership, security and support before you sign a contract.",
+      "excerpt": "Hiring a custom software company in India? Ask these 12 questions about experience, process, ownership, security and support before you sign a contract.",
+      "category": "Buying process",
+      "categorySlug": "buying-process",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-07-29T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/choose-custom-software-company-india-card.webp",
+        "jpg": "/assets/images/blog/choose-custom-software-company-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Choose a Custom Software Company in India: 12 Questions to Ask"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/choose-custom-software-company-india-og.jpg",
+      "linksTo": [
+        "/enquiry?service=custom-software-development",
+        "/services/application-maintenance-support/",
+        "/services/custom-software-development/"
+      ],
+      "canonicalPath": "/blog/choose-custom-software-company-india/"
+    },
+    {
+      "slug": "how-long-to-build-a-mobile-app",
+      "title": "How Long Does It Take to Build a Mobile App? Every Stage Explained",
+      "metaTitle": "How Long Does It Take to Build an App? Stages | Intellisoft",
+      "metaDescription": "How long does app development take? See each stage from discovery to launch, typical timelines by app type, and what speeds up or slows down a project.",
+      "excerpt": "How long does app development take? See each stage from discovery to launch, typical timelines by app type, and what speeds up or slows down a project.",
+      "category": "Software Solutions",
+      "categorySlug": "software-solutions",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-07-28T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/how-long-to-build-a-mobile-app-card.webp",
+        "jpg": "/assets/images/blog/how-long-to-build-a-mobile-app-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How Long Does It Take to Build a Mobile App? Every Stage Explained"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/how-long-to-build-a-mobile-app-og.jpg",
+      "linksTo": [
+        "/enquiry?service=mobile-app-development",
+        "/services/mobile-app-development/",
+        "/services/mvp-product-development/",
+        "/services/software-testing-qa/"
+      ],
+      "canonicalPath": "/blog/how-long-to-build-a-mobile-app/"
+    },
+    {
+      "slug": "flutter-vs-react-native",
+      "title": "Flutter vs React Native: Choosing the Right Framework for Your App",
+      "metaTitle": "Flutter vs React Native: Which to Choose? | Intellisoft",
+      "metaDescription": "Flutter or React Native for your business app? Compare performance, design, development speed, team skills and long-term support in plain language.",
+      "excerpt": "Flutter or React Native for your business app? Compare performance, design, development speed, team skills and long-term support in plain language.",
+      "category": "Comparisons",
+      "categorySlug": "comparisons",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-07-27T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/flutter-vs-react-native-card.webp",
+        "jpg": "/assets/images/blog/flutter-vs-react-native-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Flutter vs React Native: Choosing the Right Framework for Your App"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/flutter-vs-react-native-og.jpg",
+      "linksTo": [
+        "/enquiry?service=mobile-app-development",
+        "/services/mobile-app-development/",
+        "/services/mvp-product-development/"
+      ],
+      "canonicalPath": "/blog/flutter-vs-react-native/"
+    },
+    {
+      "slug": "shopify-vs-woocommerce-vs-custom-ecommerce",
+      "title": "Shopify vs WooCommerce vs Custom E-commerce: Which Is Right for Your Brand?",
+      "metaTitle": "Shopify vs WooCommerce vs Custom E-commerce | Intellisoft",
+      "metaDescription": "Compare Shopify, WooCommerce and custom e-commerce on cost, control, features and growth, and find the right platform for your online store in India.",
+      "excerpt": "Compare Shopify, WooCommerce and custom e-commerce on cost, control, features and growth, and find the right platform for your online store in India.",
+      "category": "Comparisons",
+      "categorySlug": "comparisons",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-07-26T05:00:00.000Z",
+      "readingTimeMin": 5,
+      "cardImage": {
+        "webp": "/assets/images/blog/shopify-vs-woocommerce-vs-custom-ecommerce-card.webp",
+        "jpg": "/assets/images/blog/shopify-vs-woocommerce-vs-custom-ecommerce-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Shopify vs WooCommerce vs Custom E-commerce: Which Is Right for Your Brand?"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/shopify-vs-woocommerce-vs-custom-ecommerce-og.jpg",
+      "linksTo": [
+        "/enquiry?service=ecommerce-development",
+        "/services/ecommerce-development/"
+      ],
+      "canonicalPath": "/blog/shopify-vs-woocommerce-vs-custom-ecommerce/"
+    },
+    {
+      "slug": "how-to-start-online-store-india",
+      "title": "How to Start an Online Store in India: A Complete Checklist",
+      "metaTitle": "Start an Online Store in India: Checklist | Intellisoft",
+      "metaDescription": "Planning to sell online in India? Follow this checklist on registration, platform, payments, shipping, legal pages and marketing to launch your store.",
+      "excerpt": "Planning to sell online in India? Follow this checklist on registration, platform, payments, shipping, legal pages and marketing to launch your store.",
+      "category": "Software Solutions",
+      "categorySlug": "software-solutions",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-07-25T05:00:00.000Z",
+      "readingTimeMin": 5,
+      "cardImage": {
+        "webp": "/assets/images/blog/how-to-start-online-store-india-card.webp",
+        "jpg": "/assets/images/blog/how-to-start-online-store-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Start an Online Store in India: A Complete Checklist"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/how-to-start-online-store-india-og.jpg",
+      "linksTo": [
+        "/blog/shopify-vs-woocommerce-vs-custom-ecommerce/",
+        "/enquiry?service=ecommerce-development",
+        "/services/digital-marketing/",
+        "/services/ecommerce-development/",
+        "/services/seo/"
+      ],
+      "canonicalPath": "/blog/how-to-start-online-store-india/"
+    },
+    {
+      "slug": "website-cost-and-timeline-factors",
+      "title": "What Affects the Cost and Timeline of a Business Website",
+      "metaTitle": "Website Cost and Timeline Factors in India | Intellisoft",
+      "metaDescription": "Why do website quotes vary so much? Learn the 9 factors that decide the cost and timeline of a business website in India, and how to plan your budget.",
+      "excerpt": "Why do website quotes vary so much? Learn the 9 factors that decide the cost and timeline of a business website in India, and how to plan your budget.",
+      "category": "Software Solutions",
+      "categorySlug": "software-solutions",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-07-24T05:00:00.000Z",
+      "readingTimeMin": 5,
+      "cardImage": {
+        "webp": "/assets/images/blog/website-cost-and-timeline-factors-card.webp",
+        "jpg": "/assets/images/blog/website-cost-and-timeline-factors-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: What Affects the Cost and Timeline of a Business Website"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/website-cost-and-timeline-factors-og.jpg",
+      "linksTo": [
+        "/enquiry?service=website-development",
+        "/services/application-maintenance-support/",
+        "/services/ecommerce-development/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/website-cost-and-timeline-factors/"
+    },
+    {
+      "slug": "how-to-plan-a-business-website",
+      "title": "How to Plan a Business Website: A Step-by-Step Guide",
+      "metaTitle": "How to Plan a Business Website: Step-by-Step | Intellisoft",
+      "metaDescription": "Plan your business website the right way. Set goals, map pages, prepare content and choose features in 8 clear steps before design and development begin.",
+      "excerpt": "Plan your business website the right way. Set goals, map pages, prepare content and choose features in 8 clear steps before design and development begin.",
+      "category": "Software Solutions",
+      "categorySlug": "software-solutions",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-07-23T05:00:00.000Z",
+      "readingTimeMin": 5,
+      "cardImage": {
+        "webp": "/assets/images/blog/how-to-plan-a-business-website-card.webp",
+        "jpg": "/assets/images/blog/how-to-plan-a-business-website-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Plan a Business Website: A Step-by-Step Guide"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/how-to-plan-a-business-website-og.jpg",
+      "linksTo": [
+        "/enquiry?service=website-development",
+        "/services/seo/",
+        "/services/ui-ux-design/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/how-to-plan-a-business-website/"
+    },
+    {
+      "slug": "first-steps-after-company-registration",
+      "title": "Business Email, Domain and Website: First Steps After Company Registration",
+      "metaTitle": "First Digital Steps After Company Registration | Intellisoft",
+      "metaDescription": "Just registered your company? Set up your domain, business email and website in the right order, avoid common mistakes and look professional from day one.",
+      "excerpt": "Just registered your company? Set up your domain, business email and website in the right order, avoid common mistakes and look professional from day one.",
+      "category": "Getting started",
+      "categorySlug": "getting-started",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-07-22T05:00:00.000Z",
+      "readingTimeMin": 5,
+      "cardImage": {
+        "webp": "/assets/images/blog/first-steps-after-company-registration-card.webp",
+        "jpg": "/assets/images/blog/first-steps-after-company-registration-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Business Email, Domain and Website: First Steps After Company Registration"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/first-steps-after-company-registration-og.jpg",
+      "linksTo": [
+        "/enquiry?service=website-development",
+        "/services/managed-it-infrastructure/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/first-steps-after-company-registration/"
+    },
+    {
+      "slug": "seo-for-new-businesses",
+      "title": "SEO for New Businesses: A Beginner's Guide",
+      "metaTitle": "SEO for New Businesses: A Beginner's Guide | Intellisoft",
+      "metaDescription": "New to SEO? Learn how search engines work, what helps a new business rank on Google, and a simple step-by-step plan to start getting organic enquiries.",
+      "excerpt": "New to SEO? Learn how search engines work, what helps a new business rank on Google, and a simple step-by-step plan to start getting organic enquiries.",
+      "category": "Digital Transformation",
+      "categorySlug": "digital-transformation",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-07-21T05:00:00.000Z",
+      "readingTimeMin": 5,
+      "cardImage": {
+        "webp": "/assets/images/blog/seo-for-new-businesses-card.webp",
+        "jpg": "/assets/images/blog/seo-for-new-businesses-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: SEO for New Businesses: A Beginner's Guide"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/seo-for-new-businesses-og.jpg",
+      "linksTo": [
+        "/enquiry?service=seo",
+        "/services/seo/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/seo-for-new-businesses/"
+    },
+    {
+      "slug": "whatsapp-chatbot-for-business",
+      "title": "WhatsApp Chatbot for Business: Setup, Uses and Benefits",
+      "metaTitle": "WhatsApp Chatbot for Business: Uses and Setup | Intellisoft",
+      "metaDescription": "Learn how a WhatsApp chatbot can answer customers, take bookings and qualify leads around the clock, and what you need to set one up properly.",
+      "excerpt": "Learn how a WhatsApp chatbot can answer customers, take bookings and qualify leads around the clock, and what you need to set one up properly.",
+      "category": "Digital Transformation",
+      "categorySlug": "digital-transformation",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-07-20T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/whatsapp-chatbot-for-business-card.webp",
+        "jpg": "/assets/images/blog/whatsapp-chatbot-for-business-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: WhatsApp Chatbot for Business: Setup, Uses and Benefits"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/whatsapp-chatbot-for-business-og.jpg",
+      "linksTo": [
+        "/enquiry?service=ai-chatbot-agent-development",
+        "/platforms/whatsmark/",
+        "/services/ai-chatbot-agent-development/"
+      ],
+      "canonicalPath": "/blog/whatsapp-chatbot-for-business/"
+    },
+    {
+      "slug": "what-is-an-mvp-how-to-build-one",
+      "title": "What Is an MVP and How to Build One for Your Startup",
+      "metaTitle": "What Is an MVP and How to Build One | Intellisoft",
+      "metaDescription": "Learn what a minimum viable product (MVP) is, why startups build one first, and a step-by-step process to launch your MVP quickly and wisely.",
+      "excerpt": "Learn what a minimum viable product (MVP) is, why startups build one first, and a step-by-step process to launch your MVP quickly and wisely.",
+      "category": "Software Solutions",
+      "categorySlug": "software-solutions",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-07-19T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/what-is-an-mvp-how-to-build-one-card.webp",
+        "jpg": "/assets/images/blog/what-is-an-mvp-how-to-build-one-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: What Is an MVP and How to Build One for Your Startup"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/what-is-an-mvp-how-to-build-one-og.jpg",
+      "linksTo": [
+        "/enquiry?service=mvp-product-development",
+        "/services/mobile-app-development/",
+        "/services/mvp-product-development/"
+      ],
+      "canonicalPath": "/blog/what-is-an-mvp-how-to-build-one/"
+    },
+    {
+      "slug": "freelancer-vs-agency-vs-technology-company",
+      "title": "Freelancer vs Agency vs Technology Company: Who Should Build Your Project?",
+      "metaTitle": "Freelancer vs Agency vs Technology Company | Intellisoft",
+      "metaDescription": "Deciding who should build your website, app or software? Compare freelancers, agencies and technology companies on cost, risk, quality and support.",
+      "excerpt": "Deciding who should build your website, app or software? Compare freelancers, agencies and technology companies on cost, risk, quality and support.",
+      "category": "Comparisons",
+      "categorySlug": "comparisons",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-07-18T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/freelancer-vs-agency-vs-technology-company-card.webp",
+        "jpg": "/assets/images/blog/freelancer-vs-agency-vs-technology-company-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Freelancer vs Agency vs Technology Company: Who Should Build Your Project?"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/freelancer-vs-agency-vs-technology-company-og.jpg",
+      "linksTo": [
+        "/enquiry",
+        "/services/custom-software-development/",
+        "/services/support-maintenance/"
+      ],
+      "canonicalPath": "/blog/freelancer-vs-agency-vs-technology-company/"
+    },
+    {
+      "slug": "wordpress-vs-custom-website",
+      "title": "WordPress vs Custom Website: Which Is Better for Your Business?",
+      "metaTitle": "WordPress vs Custom Website: Which to Choose? | Intellisoft",
+      "metaDescription": "Should your business website use WordPress or be custom built? Compare speed, cost, security, flexibility and ease of updates to make the right choice.",
+      "excerpt": "Should your business website use WordPress or be custom built? Compare speed, cost, security, flexibility and ease of updates to make the right choice.",
+      "category": "Comparisons",
+      "categorySlug": "comparisons",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-07-17T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/wordpress-vs-custom-website-card.webp",
+        "jpg": "/assets/images/blog/wordpress-vs-custom-website-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: WordPress vs Custom Website: Which Is Better for Your Business?"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/wordpress-vs-custom-website-og.jpg",
+      "linksTo": [
+        "/enquiry?service=website-development",
+        "/services/web-application-development/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/wordpress-vs-custom-website/"
+    },
+    {
+      "slug": "how-to-get-customers-for-new-business-india",
+      "title": "How to Get Customers for a New Business in India",
+      "metaTitle": "Getting Customers for a New Business in India | Intellisoft",
+      "metaDescription": "Started a new business? Learn practical ways to win your first customers in India, from referrals and your website to search, social media and WhatsApp.",
+      "excerpt": "Started a new business? Learn practical ways to win your first customers in India, from referrals and your website to search, social media and WhatsApp.",
+      "category": "Business problems",
+      "categorySlug": "business-problems",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-07-16T05:00:00.000Z",
+      "readingTimeMin": 5,
+      "cardImage": {
+        "webp": "/assets/images/blog/how-to-get-customers-for-new-business-india-card.webp",
+        "jpg": "/assets/images/blog/how-to-get-customers-for-new-business-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Get Customers for a New Business in India"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/how-to-get-customers-for-new-business-india-og.jpg",
+      "linksTo": [
+        "/enquiry?service=digital-marketing",
+        "/services/digital-marketing/",
+        "/services/seo/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/how-to-get-customers-for-new-business-india/"
+    },
+    {
+      "slug": "mobile-app-development-cost-factors-india",
+      "title": "What Affects the Cost of Mobile App Development in India",
+      "metaTitle": "What Affects App Development Cost in India? | Intellisoft",
+      "metaDescription": "Planning an app? Learn the main factors that affect mobile app development cost in India, from features and platforms to design and support.",
+      "excerpt": "Planning an app? Learn the main factors that affect mobile app development cost in India, from features and platforms to design and support.",
+      "category": "Software Solutions",
+      "categorySlug": "software-solutions",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-07-15T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/mobile-app-development-cost-factors-india-card.webp",
+        "jpg": "/assets/images/blog/mobile-app-development-cost-factors-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: What Affects the Cost of Mobile App Development in India"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/mobile-app-development-cost-factors-india-og.jpg",
+      "linksTo": [
+        "/enquiry?service=mobile-app-development",
+        "/services/mobile-app-development/",
+        "/services/mvp-product-development/"
+      ],
+      "canonicalPath": "/blog/mobile-app-development-cost-factors-india/"
+    },
+    {
+      "slug": "website-not-getting-enquiries",
+      "title": "Why Is My Website Not Getting Enquiries? 10 Common Reasons",
+      "metaTitle": "Website Not Getting Enquiries? 10 Fixes | Intellisoft",
+      "metaDescription": "Your website gets visitors but no enquiries? Here are 10 common reasons, from slow loading to unclear messages, and practical ways to fix each one.",
+      "excerpt": "Your website gets visitors but no enquiries? Here are 10 common reasons, from slow loading to unclear messages, and practical ways to fix each one.",
+      "category": "Business problems",
+      "categorySlug": "business-problems",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-07-14T05:00:00.000Z",
+      "readingTimeMin": 5,
+      "cardImage": {
+        "webp": "/assets/images/blog/website-not-getting-enquiries-card.webp",
+        "jpg": "/assets/images/blog/website-not-getting-enquiries-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Why Is My Website Not Getting Enquiries? 10 Common Reasons"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/website-not-getting-enquiries-og.jpg",
+      "linksTo": [
+        "/enquiry?service=website-development",
+        "/services/performance-optimisation/",
+        "/services/seo/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/website-not-getting-enquiries/"
+    },
+    {
+      "slug": "custom-software-vs-off-the-shelf",
+      "title": "Custom Software vs Off-the-Shelf Tools: How to Decide",
+      "metaTitle": "Custom vs Ready-Made Software: How to Decide | Intellisoft",
+      "metaDescription": "Should you buy ready-made software or build your own? Compare cost, flexibility and growth, and use a simple framework to choose the right option.",
+      "excerpt": "Should you buy ready-made software or build your own? Compare cost, flexibility and growth, and use a simple framework to choose the right option.",
+      "category": "Software Solutions",
+      "categorySlug": "software-solutions",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-07-13T05:00:00.000Z",
+      "readingTimeMin": 4,
+      "cardImage": {
+        "webp": "/assets/images/blog/custom-software-vs-off-the-shelf-card.webp",
+        "jpg": "/assets/images/blog/custom-software-vs-off-the-shelf-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Custom Software vs Off-the-Shelf Tools: How to Decide"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/custom-software-vs-off-the-shelf-og.jpg",
+      "linksTo": [
+        "/enquiry?service=custom-software-development",
+        "/services/api-integration/",
+        "/services/crm-erp-development/",
+        "/services/custom-software-development/"
+      ],
+      "canonicalPath": "/blog/custom-software-vs-off-the-shelf/"
+    },
+    {
+      "slug": "how-to-choose-a-technology-partner",
+      "title": "How to Choose a Technology Partner: 15 Things to Check",
+      "metaTitle": "How to Choose a Technology Partner: 15 Checks | Intellisoft",
+      "metaDescription": "Choosing a company to build your website, app or software? Use these 15 practical checks to avoid costly mistakes and find a partner you can trust.",
+      "excerpt": "Choosing a company to build your website, app or software? Use these 15 practical checks to avoid costly mistakes and find a partner you can trust.",
+      "category": "Buying process",
+      "categorySlug": "buying-process",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-07-12T05:00:00.000Z",
+      "readingTimeMin": 5,
+      "cardImage": {
+        "webp": "/assets/images/blog/how-to-choose-a-technology-partner-card.webp",
+        "jpg": "/assets/images/blog/how-to-choose-a-technology-partner-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: How to Choose a Technology Partner: 15 Things to Check"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/how-to-choose-a-technology-partner-og.jpg",
+      "linksTo": [
+        "/enquiry",
+        "/projects",
+        "/services",
+        "/services/support-maintenance/"
+      ],
+      "canonicalPath": "/blog/how-to-choose-a-technology-partner/"
+    },
+    {
+      "slug": "digital-setup-checklist-new-company-india",
+      "title": "Digital Setup Checklist for a Newly Registered Company in India",
+      "metaTitle": "Digital Setup Checklist for New Companies | Intellisoft",
+      "metaDescription": "Just registered your company? Use this checklist to set up your domain, business email, website, Google presence and digital tools the right way.",
+      "excerpt": "Just registered your company? Use this checklist to set up your domain, business email, website, Google presence and digital tools the right way.",
+      "category": "Getting started",
+      "categorySlug": "getting-started",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-07-11T05:00:00.000Z",
+      "readingTimeMin": 5,
+      "cardImage": {
+        "webp": "/assets/images/blog/digital-setup-checklist-new-company-india-card.webp",
+        "jpg": "/assets/images/blog/digital-setup-checklist-new-company-india-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Digital Setup Checklist for a Newly Registered Company in India"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/digital-setup-checklist-new-company-india-og.jpg",
+      "linksTo": [
+        "/enquiry?service=website-development",
+        "/services/digital-marketing/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/digital-setup-checklist-new-company-india/"
+    },
+    {
+      "slug": "website-or-mobile-app-first",
+      "title": "Website or Mobile App: What Does Your Business Need First?",
+      "metaTitle": "Website or Mobile App First? Business Guide | Intellisoft",
+      "metaDescription": "Not sure whether to build a website or a mobile app first? Compare costs, reach and goals, and learn which one suits your business right now.",
+      "excerpt": "Not sure whether to build a website or a mobile app first? Compare costs, reach and goals, and learn which one suits your business right now.",
+      "category": "Getting started",
+      "categorySlug": "getting-started",
+      "author": "Intellisoft Team",
+      "status": "published",
+      "noindex": false,
+      "publishedAt": "2023-07-10T05:00:00.000Z",
+      "readingTimeMin": 5,
+      "cardImage": {
+        "webp": "/assets/images/blog/website-or-mobile-app-first-card.webp",
+        "jpg": "/assets/images/blog/website-or-mobile-app-first-card.jpg",
+        "width": 800,
+        "height": 500,
+        "alt": "Blog cover: Website or Mobile App: What Does Your Business Need First?"
+      },
+      "ogImage": "https://www.intellisoft.in/assets/images/blog/website-or-mobile-app-first-og.jpg",
+      "linksTo": [
+        "/enquiry?service=mobile-app-development",
+        "/services/mobile-app-development/",
+        "/services/web-application-development/",
+        "/services/website-development/"
+      ],
+      "canonicalPath": "/blog/website-or-mobile-app-first/"
+    }
+  ]
+}

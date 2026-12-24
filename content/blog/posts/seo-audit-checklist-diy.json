@@ -1,0 +1,62 @@
+{
+  "title": "SEO Audit Checklist You Can Do Yourself",
+  "slug": "seo-audit-checklist-diy",
+  "metaTitle": "SEO Audit Checklist You Can Do Yourself | Intellisoft",
+  "metaDescription": "Check your own website's SEO in an afternoon. A step-by-step DIY SEO audit using free tools: indexing, keywords, pages, speed, links and reviews.",
+  "excerpt": "Check your own website's SEO in an afternoon. A step-by-step DIY SEO audit using free tools: indexing, keywords, pages, speed, links and reviews.",
+  "category": "Checklists and templates",
+  "categorySlug": "checklists-and-templates",
+  "author": "Intellisoft Team",
+  "targetKeyword": "seo audit checklist",
+  "linksTo": [
+    "/blog/technical-seo-checklist/",
+    "/enquiry?service=seo",
+    "/services/performance-optimisation/",
+    "/services/seo/",
+    "/services/website-development/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-10-12T05:00:00.000Z",
+  "updatedAt": "2023-10-12T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>SEO Audit Checklist You Can Do Yourself</h1>\n<p>You do not need expensive tools to find out why your website is not ranking. With a few free tools and an afternoon, you can spot the most common SEO problems yourself.</p>\n<h2>Tools you need</h2>\n<ul>\n<li><strong>Google Search Console</strong> (free)</li>\n<li><strong>Google Analytics</strong> (free)</li>\n<li><strong>Google PageSpeed Insights</strong> (free)</li>\n<li><strong>A phone</strong> to test your website on mobile</li>\n</ul>\n<h2>Step 1: Indexing</h2>\n<ul>\n<li>Search <code>site:yourwebsite.com</code>. Are your important pages listed?</li>\n<li>In Search Console, check the Pages report for errors and excluded pages.</li>\n<li>Is your XML sitemap submitted?</li>\n</ul>\n<h2>Step 2: Search performance</h2>\n<ul>\n<li>In Search Console, check which searches bring impressions and clicks.</li>\n<li>Which pages get the most clicks?</li>\n<li>Are there searches with many impressions but few clicks? Improve those page titles and descriptions.</li>\n</ul>\n<h2>Step 3: Service pages</h2>\n<ul>\n<li>Does every main service have its own page?</li>\n<li>Does each page clearly explain the service, who it is for and how to contact you?</li>\n<li>Do pages include FAQs and real examples?</li>\n</ul>\n<h2>Step 4: Titles and headings</h2>\n<ul>\n<li>Does every page have a unique title, ideally under 60 characters?</li>\n<li>Does each page have one clear H1?</li>\n<li>Do titles use the words customers search for?</li>\n</ul>\n<h2>Step 5: Content quality</h2>\n<ul>\n<li>Is content helpful, original and up to date?</li>\n<li>Are there thin pages with very little text?</li>\n<li>Are there near-duplicate pages competing with each other?</li>\n</ul>\n<h2>Step 6: Speed and mobile</h2>\n<ul>\n<li>Test key pages in PageSpeed Insights, focusing on mobile.</li>\n<li>Open your website on a phone. Is it fast and easy to use?</li>\n</ul>\n<h2>Step 7: Internal links</h2>\n<ul>\n<li>Do blog posts link to relevant service pages?</li>\n<li>Can visitors reach important pages within two or three clicks?</li>\n</ul>\n<h2>Step 8: Technical basics</h2>\n<ul>\n<li>HTTPS on every page.</li>\n<li>No broken links or error pages.</li>\n<li>Old URLs redirect to new ones.</li>\n</ul>\n<h2>Step 9: Trust signals</h2>\n<ul>\n<li>Are your business details consistent online?</li>\n<li>Do you have genuine reviews?</li>\n<li>Do other relevant websites link to or mention you?</li>\n</ul>\n<h2>Step 10: Conversions</h2>\n<ul>\n<li>Are forms, calls and WhatsApp clicks tracked in Analytics?</li>\n<li>Do visitors from search actually enquire?</li>\n</ul>\n<h2>DIY audit scorecard</h2>\n<table>\n<thead>\n<tr>\n<th>Area</th>\n<th>Good</th>\n<th>Needs work</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Indexing</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Search performance</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Service pages</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Titles and headings</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Content quality</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Speed and mobile</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Internal links</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Technical basics</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Trust signals</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Conversion tracking</td>\n<td></td>\n<td></td>\n</tr>\n</tbody></table>\n<h2>What to do next</h2>\n<p>Fix the biggest problems first: indexing issues, missing service pages and slow mobile speed usually have the largest impact. For deeper checks, see our <a href=\"/blog/technical-seo-checklist/\">technical SEO checklist</a>.</p>\n<h2>How Intellisoft helps</h2>\n<p>At Intellisoft, our <a href=\"/services/seo/\">SEO services</a> start with a professional audit and a prioritised action plan. If speed is the problem, our <a href=\"/services/performance-optimisation/\">performance optimisation</a> team can help, and if the website itself is holding you back, our <a href=\"/services/website-development/\">website development</a> team can rebuild it for search.</p>\n<p><strong>Want a professional SEO audit?</strong> Share your website in our <a href=\"/enquiry?service=seo\">Project Enquiry form</a>.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>How often should I audit my website&#39;s SEO?</strong>\nA quick check monthly in Search Console, and a fuller audit every six to twelve months.</p>\n<p><strong>Do I need paid SEO tools?</strong>\nNot to start. Free Google tools reveal most common problems.</p>\n<p><strong>What should I fix first?</strong>\nAnything stopping Google from indexing your pages, then missing or weak service pages and mobile speed.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/seo-audit-checklist-diy-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/seo-audit-checklist-diy-card.webp",
+    "card_jpg": "/assets/images/blog/seo-audit-checklist-diy-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/seo-audit-checklist-diy-og.webp",
+    "hero_jpg": "/assets/images/blog/seo-audit-checklist-diy-og.jpg",
+    "alt": "Blog cover: SEO Audit Checklist You Can Do Yourself"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/seo-audit-checklist-diy-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/seo-audit-checklist-diy-og.jpg\" alt=\"Blog cover: SEO Audit Checklist You Can Do Yourself\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/seo-audit-checklist-diy-card.webp",
+    "jpg": "/assets/images/blog/seo-audit-checklist-diy-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: SEO Audit Checklist You Can Do Yourself"
+  },
+  "faqs": [
+    {
+      "question": "How often should I audit my website&#39;s SEO?",
+      "answer": "A quick check monthly in Search Console, and a fuller audit every six to twelve months."
+    },
+    {
+      "question": "Do I need paid SEO tools?",
+      "answer": "Not to start. Free Google tools reveal most common problems."
+    },
+    {
+      "question": "What should I fix first?",
+      "answer": "Anything stopping Google from indexing your pages, then missing or weak service pages and mobile speed."
+    }
+  ],
+  "canonicalPath": "/blog/seo-audit-checklist-diy/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/seo-audit-checklist-diy-og.jpg",
+  "sourceFile": "95-seo-audit-checklist-diy.md",
+  "missingLinks": []
+}

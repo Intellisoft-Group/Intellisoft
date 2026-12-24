@@ -1,0 +1,61 @@
+{
+  "title": "Manual vs Automation Testing: When to Use Each",
+  "slug": "manual-vs-automation-testing",
+  "metaTitle": "Manual vs Automation Testing: When to Use Each | Intellisoft",
+  "metaDescription": "Manual or automated software testing? Compare strengths, costs and best uses, and learn how to combine both for reliable websites and apps.",
+  "excerpt": "Manual or automated software testing? Compare strengths, costs and best uses, and learn how to combine both for reliable websites and apps.",
+  "category": "Software Solutions",
+  "categorySlug": "software-solutions",
+  "author": "Intellisoft Team",
+  "targetKeyword": "manual vs automation testing",
+  "linksTo": [
+    "/enquiry?service=software-testing-qa",
+    "/services/custom-software-development/",
+    "/services/devops-automation/",
+    "/services/software-testing-qa/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-09-04T05:00:00.000Z",
+  "updatedAt": "2023-09-04T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>Manual vs Automation Testing: When to Use Each</h1>\n<p>Every website, app or software system needs testing before it reaches customers. The question is how. Manual testing uses people to check the software. Automation testing uses scripts and tools to run checks automatically.</p>\n<p>Both have a place. This guide explains the difference and how to combine them.</p>\n<h2>What is manual testing?</h2>\n<p>Testers use the software as real users would: clicking, typing, completing tasks and looking for problems.</p>\n<p><strong>Strengths</strong></p>\n<ul>\n<li>Finds usability problems and confusing screens.</li>\n<li>Good for new features that change often.</li>\n<li>Needs no setup of test scripts.</li>\n<li>Human judgement spots things scripts miss.</li>\n</ul>\n<p><strong>Limitations</strong></p>\n<ul>\n<li>Slow for repeated checks.</li>\n<li>Can miss issues when testers are tired or rushed.</li>\n<li>Becomes costly when the same tests run every release.</li>\n</ul>\n<h2>What is automation testing?</h2>\n<p>Test scripts check the software automatically, for example logging in, adding items to a cart and checking out, then report any failures.</p>\n<p><strong>Strengths</strong></p>\n<ul>\n<li>Very fast for repeated tests.</li>\n<li>Runs consistently every time.</li>\n<li>Can run on every code change, as part of a <a href=\"/services/devops-automation/\">DevOps and CI/CD</a> pipeline.</li>\n<li>Ideal for checking that old features still work after changes (regression testing).</li>\n</ul>\n<p><strong>Limitations</strong></p>\n<ul>\n<li>Takes time to write and maintain scripts.</li>\n<li>Not good at judging design or ease of use.</li>\n<li>Less useful for features that change every week.</li>\n</ul>\n<h2>Side-by-side comparison</h2>\n<table>\n<thead>\n<tr>\n<th>Factor</th>\n<th>Manual testing</th>\n<th>Automation testing</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Best for</td>\n<td>New features, usability, exploratory testing</td>\n<td>Repeated checks, regression, performance</td>\n</tr>\n<tr>\n<td>Speed</td>\n<td>Slower</td>\n<td>Much faster once set up</td>\n</tr>\n<tr>\n<td>Setup effort</td>\n<td>Low</td>\n<td>Higher</td>\n</tr>\n<tr>\n<td>Consistency</td>\n<td>Varies</td>\n<td>Very consistent</td>\n</tr>\n<tr>\n<td>Finds usability issues</td>\n<td>Yes</td>\n<td>No</td>\n</tr>\n<tr>\n<td>Long-term cost</td>\n<td>Grows with every release</td>\n<td>Lower once scripts are in place</td>\n</tr>\n</tbody></table>\n<h2>When to use each</h2>\n<p><strong>Use manual testing for:</strong></p>\n<ul>\n<li>New features and early versions.</li>\n<li>Usability and design checks.</li>\n<li>One-off or rarely repeated tests.</li>\n<li>Exploratory testing to find unexpected problems.</li>\n</ul>\n<p><strong>Use automation testing for:</strong></p>\n<ul>\n<li>Login, checkout, payments and other critical paths tested every release.</li>\n<li>Regression testing after changes.</li>\n<li>Testing across many browsers and devices.</li>\n<li>Load and performance testing.</li>\n</ul>\n<h2>The best approach: combine both</h2>\n<p>Most mature teams automate stable, repeated, critical tests and use manual testing for new features and user experience. Start by automating the few journeys that would hurt most if they broke, then expand.</p>\n<h2>How Intellisoft tests software</h2>\n<p>At Intellisoft, our <a href=\"/services/software-testing-qa/\">software testing and QA</a> service combines manual testing on real devices with automated tests for critical journeys. Testing runs alongside development on every <a href=\"/services/custom-software-development/\">custom software</a>, website and app project, not just at the end.</p>\n<p><strong>Need reliable testing for your product?</strong> Tell us about it in our <a href=\"/enquiry?service=software-testing-qa\">Project Enquiry form</a>.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Can automation replace manual testing completely?</strong>\nNo. Automation is excellent for repeated checks, but people are still needed to judge usability, design and new features.</p>\n<p><strong>When should a startup start automating tests?</strong>\nOnce core features are stable. Automating too early means constantly rewriting scripts as the product changes.</p>\n<p><strong>Is automation testing expensive?</strong>\nIt needs upfront effort, but it usually saves time and money over many releases.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/manual-vs-automation-testing-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/manual-vs-automation-testing-card.webp",
+    "card_jpg": "/assets/images/blog/manual-vs-automation-testing-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/manual-vs-automation-testing-og.webp",
+    "hero_jpg": "/assets/images/blog/manual-vs-automation-testing-og.jpg",
+    "alt": "Blog cover: Manual vs Automation Testing: When to Use Each"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/manual-vs-automation-testing-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/manual-vs-automation-testing-og.jpg\" alt=\"Blog cover: Manual vs Automation Testing: When to Use Each\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/manual-vs-automation-testing-card.webp",
+    "jpg": "/assets/images/blog/manual-vs-automation-testing-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: Manual vs Automation Testing: When to Use Each"
+  },
+  "faqs": [
+    {
+      "question": "Can automation replace manual testing completely?",
+      "answer": "No. Automation is excellent for repeated checks, but people are still needed to judge usability, design and new features."
+    },
+    {
+      "question": "When should a startup start automating tests?",
+      "answer": "Once core features are stable. Automating too early means constantly rewriting scripts as the product changes."
+    },
+    {
+      "question": "Is automation testing expensive?",
+      "answer": "It needs upfront effort, but it usually saves time and money over many releases."
+    }
+  ],
+  "canonicalPath": "/blog/manual-vs-automation-testing/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/manual-vs-automation-testing-og.jpg",
+  "sourceFile": "57-manual-vs-automation-testing.md",
+  "missingLinks": []
+}

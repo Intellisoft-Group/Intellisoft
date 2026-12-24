@@ -1,0 +1,61 @@
+{
+  "title": "Website Launch Checklist: 40 Things to Check Before Going Live",
+  "slug": "website-launch-checklist",
+  "metaTitle": "Website Launch Checklist: 40 Checks | Intellisoft",
+  "metaDescription": "Launching a new website? Use this 40-point checklist covering content, design, forms, SEO, speed, security, tracking and legal pages before going live.",
+  "excerpt": "Launching a new website? Use this 40-point checklist covering content, design, forms, SEO, speed, security, tracking and legal pages before going live.",
+  "category": "Checklists and templates",
+  "categorySlug": "checklists-and-templates",
+  "author": "Intellisoft Team",
+  "targetKeyword": "website launch checklist",
+  "linksTo": [
+    "/enquiry?service=website-development",
+    "/services/seo/",
+    "/services/software-testing-qa/",
+    "/services/website-development/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-10-10T05:00:00.000Z",
+  "updatedAt": "2023-10-10T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>Website Launch Checklist: 40 Things to Check Before Going Live</h1>\n<p>Launch day is exciting, but small oversights can cost you enquiries and rankings: a broken form, a missing redirect, a page still hidden from Google. Use this 40-point checklist before your website goes live.</p>\n<h2>Content (1–6)</h2>\n<ol>\n<li>All text proofread for spelling and grammar.</li>\n<li>Company name, phone, email and addresses correct everywhere.</li>\n<li>No placeholder text or dummy images left.</li>\n<li>Service pages complete with clear calls to action.</li>\n<li>Images have descriptive alt text.</li>\n<li>Dates, figures and claims are accurate and up to date.</li>\n</ol>\n<h2>Design and usability (7–12)</h2>\n<ol start=\"7\">\n<li>Website tested on phones, tablets and computers.</li>\n<li>Tested in Chrome, Safari, Edge and Firefox.</li>\n<li>Navigation menus work on mobile and desktop.</li>\n<li>Buttons and links are easy to tap.</li>\n<li>Text is readable, with good contrast.</li>\n<li>Favicon and logo display correctly.</li>\n</ol>\n<h2>Forms and contact (13–18)</h2>\n<ol start=\"13\">\n<li>Every form submits successfully.</li>\n<li>Form submissions reach the right inbox or CRM.</li>\n<li>Thank-you messages or pages show after submission.</li>\n<li>WhatsApp and click-to-call buttons work.</li>\n<li>Spam protection is active.</li>\n<li>Consent checkbox and privacy policy link on forms.</li>\n</ol>\n<h2>SEO (19–26)</h2>\n<ol start=\"19\">\n<li>Unique title and meta description on every page.</li>\n<li>One H1 per page.</li>\n<li>Clean, readable URLs.</li>\n<li>XML sitemap created.</li>\n<li>robots.txt allows indexing, and no leftover &quot;noindex&quot; tags.</li>\n<li>301 redirects from old URLs if replacing a website.</li>\n<li>Structured data added and tested.</li>\n<li>Open Graph images for social sharing.</li>\n</ol>\n<h2>Speed (27–30)</h2>\n<ol start=\"27\">\n<li>Images compressed and in modern formats.</li>\n<li>Caching enabled.</li>\n<li>Core Web Vitals checked on mobile.</li>\n<li>Unused scripts and plugins removed.</li>\n</ol>\n<h2>Security (31–35)</h2>\n<ol start=\"31\">\n<li>HTTPS working on every page.</li>\n<li>Strong admin passwords and two-step verification.</li>\n<li>Software, themes and plugins up to date.</li>\n<li>Backups scheduled and tested.</li>\n<li>Admin login protected from repeated attempts.</li>\n</ol>\n<h2>Tracking (36–38)</h2>\n<ol start=\"36\">\n<li>Google Analytics installed and recording.</li>\n<li>Google Search Console verified and sitemap submitted.</li>\n<li>Conversions tracked: forms, calls and WhatsApp clicks.</li>\n</ol>\n<h2>Legal and final (39–40)</h2>\n<ol start=\"39\">\n<li>Privacy policy, terms and cookie notice published.</li>\n<li>Domain, hosting and SSL renewals set to auto-renew in the company&#39;s name.</li>\n</ol>\n<h2>Checklist summary</h2>\n<table>\n<thead>\n<tr>\n<th>Area</th>\n<th>Items</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Content</td>\n<td>1–6</td>\n</tr>\n<tr>\n<td>Design and usability</td>\n<td>7–12</td>\n</tr>\n<tr>\n<td>Forms and contact</td>\n<td>13–18</td>\n</tr>\n<tr>\n<td>SEO</td>\n<td>19–26</td>\n</tr>\n<tr>\n<td>Speed</td>\n<td>27–30</td>\n</tr>\n<tr>\n<td>Security</td>\n<td>31–35</td>\n</tr>\n<tr>\n<td>Tracking</td>\n<td>36–38</td>\n</tr>\n<tr>\n<td>Legal and ownership</td>\n<td>39–40</td>\n</tr>\n</tbody></table>\n<h2>After launch</h2>\n<p>Monitor Search Console, analytics, forms and speed closely for the first few weeks, and fix issues quickly.</p>\n<h2>How Intellisoft launches websites</h2>\n<p>At Intellisoft, every <a href=\"/services/website-development/\">website development</a> project goes through structured <a href=\"/services/software-testing-qa/\">testing and QA</a> and an <a href=\"/services/seo/\">SEO</a> launch check before going live, followed by post-launch monitoring.</p>\n<p><strong>Launching a new website?</strong> Tell us about it in our <a href=\"/enquiry?service=website-development\">Project Enquiry form</a>.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>How long before launch should we test?</strong>\nAllow at least several days of testing on a staging site before launch.</p>\n<p><strong>What is the most common launch mistake?</strong>\nLeaving the website blocked from Google after development, or forgetting redirects from old URLs.</p>\n<p><strong>Should we launch on a Friday?</strong>\nIt is better to launch early in the week, so the team is available to fix any issues quickly.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/website-launch-checklist-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/website-launch-checklist-card.webp",
+    "card_jpg": "/assets/images/blog/website-launch-checklist-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/website-launch-checklist-og.webp",
+    "hero_jpg": "/assets/images/blog/website-launch-checklist-og.jpg",
+    "alt": "Blog cover: Website Launch Checklist: 40 Things to Check Before Going Live"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/website-launch-checklist-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/website-launch-checklist-og.jpg\" alt=\"Blog cover: Website Launch Checklist: 40 Things to Check Before Going Live\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/website-launch-checklist-card.webp",
+    "jpg": "/assets/images/blog/website-launch-checklist-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: Website Launch Checklist: 40 Things to Check Before Going Live"
+  },
+  "faqs": [
+    {
+      "question": "How long before launch should we test?",
+      "answer": "Allow at least several days of testing on a staging site before launch."
+    },
+    {
+      "question": "What is the most common launch mistake?",
+      "answer": "Leaving the website blocked from Google after development, or forgetting redirects from old URLs."
+    },
+    {
+      "question": "Should we launch on a Friday?",
+      "answer": "It is better to launch early in the week, so the team is available to fix any issues quickly."
+    }
+  ],
+  "canonicalPath": "/blog/website-launch-checklist/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/website-launch-checklist-og.jpg",
+  "sourceFile": "93-website-launch-checklist.md",
+  "missingLinks": []
+}

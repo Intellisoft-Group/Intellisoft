@@ -1,0 +1,42 @@
+{
+  "title": "Our Leadership",
+  "lead": "Guided by experience and accountability — Intellisoft’s leadership sets the standard for how we partner, deliver, and grow with our clients.",
+  "leaders": [
+    {
+      "slug": "abdul-rasheed",
+      "name": "Abdul Rasheed",
+      "title": "Chairman",
+      "portrait": "assets/images/leadership/abdul-rasheed.jpg",
+      "initials": "AR",
+      "summary": "Abdul Rasheed provides board-level direction for Intellisoft, with a focus on long-term strategy, governance, and trusted client relationships.",
+      "paragraphs": [
+        "As Chairman of Intellisoft, Abdul Rasheed oversees the company’s strategic direction and governance. He champions disciplined growth, ethical business practices, and partnerships built on clarity and mutual trust.",
+        "His leadership emphasizes sustainable value for clients and teams alike — ensuring Intellisoft remains a dependable technology partner for organizations that expect enterprise-grade delivery with a human center.",
+        "Under his guidance, Intellisoft continues to expand its capabilities across software, cloud, consulting, and digital services while staying grounded in accountability and long-term thinking."
+      ],
+      "focus": [
+        "Board governance and strategic oversight",
+        "Long-term partnership culture",
+        "Ethical growth and enterprise trust"
+      ]
+    },
+    {
+      "slug": "mahammad-rafi",
+      "name": "Mahammad Rafi",
+      "title": "Chief Executive Officer",
+      "portrait": "assets/images/leadership/mahammad-rafi.jpg",
+      "initials": "MR",
+      "summary": "Mahammad Rafi leads Intellisoft’s day-to-day strategy and delivery — aligning product, engineering, and client success around outcomes that last.",
+      "paragraphs": [
+        "As Chief Executive Officer, Mahammad Rafi drives Intellisoft’s operating strategy, delivery excellence, and market growth. He works closely with engineering, consulting, and client teams to turn business goals into reliable digital systems.",
+        "His focus is practical leadership: clear scope, disciplined execution, and communication that keeps stakeholders aligned from discovery through launch and ongoing support.",
+        "He is committed to building teams that combine modern technology with craftsmanship — so clients get software, websites, apps, and infrastructure they can trust in production."
+      ],
+      "focus": [
+        "Strategy and operational excellence",
+        "Client outcomes and delivery quality",
+        "Product, engineering, and team growth"
+      ]
+    }
+  ]
+}

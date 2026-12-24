@@ -1,0 +1,62 @@
+{
+  "title": "Technical SEO Checklist for Business Websites",
+  "slug": "technical-seo-checklist",
+  "metaTitle": "Technical SEO Checklist for Business Websites | Intellisoft",
+  "metaDescription": "Make sure Google can find, read and trust your website. A technical SEO checklist covering indexing, speed, mobile, structure, schema and security.",
+  "excerpt": "Make sure Google can find, read and trust your website. A technical SEO checklist covering indexing, speed, mobile, structure, schema and security.",
+  "category": "Digital Transformation",
+  "categorySlug": "digital-transformation",
+  "author": "Intellisoft Team",
+  "targetKeyword": "technical seo checklist",
+  "linksTo": [
+    "/blog/why-is-my-website-slow/",
+    "/enquiry?service=seo",
+    "/services/performance-optimisation/",
+    "/services/seo/",
+    "/services/website-development/"
+  ],
+  "status": "published",
+  "noindex": false,
+  "publishedAt": "2023-09-11T05:00:00.000Z",
+  "updatedAt": "2023-09-11T05:00:00.000Z",
+  "readingTimeMin": 3,
+  "bodyHtml": "<h1>Technical SEO Checklist for Business Websites</h1>\n<p>Great content cannot rank if Google cannot find, read and trust your website. Technical SEO is the foundation that makes everything else work. This checklist covers the essentials every business website should get right.</p>\n<h2>1. Indexing and crawling</h2>\n<ul>\n<li>Google Search Console is set up and verified.</li>\n<li>An XML sitemap is submitted and lists only real, indexable pages.</li>\n<li>robots.txt does not block important pages.</li>\n<li>No accidental &quot;noindex&quot; tags on pages you want to rank.</li>\n<li>The Pages report in Search Console shows no major errors.</li>\n</ul>\n<h2>2. Site structure and URLs</h2>\n<ul>\n<li>Clear, short, readable URLs, such as /services/website-development/.</li>\n<li>Important pages are within two or three clicks of the home page.</li>\n<li>Logical internal links between related pages.</li>\n<li>Breadcrumbs on deeper pages.</li>\n<li>No orphan pages without internal links.</li>\n</ul>\n<h2>3. Speed and Core Web Vitals</h2>\n<ul>\n<li>Pages pass Core Web Vitals for real users, especially on mobile.</li>\n<li>Images are compressed and in modern formats.</li>\n<li>Caching and a CDN are in place.</li>\n<li>Unused scripts and plugins are removed.</li>\n</ul>\n<p>Read <a href=\"/blog/why-is-my-website-slow/\">Why is my website slow? 12 fixes</a>, or see our <a href=\"/services/performance-optimisation/\">performance optimisation</a> service.</p>\n<h2>4. Mobile</h2>\n<ul>\n<li>Every page works well on phones.</li>\n<li>Text is readable without zooming.</li>\n<li>Buttons are easy to tap.</li>\n<li>Content is the same on mobile and desktop.</li>\n</ul>\n<h2>5. On-page technical basics</h2>\n<ul>\n<li>Every page has a unique title and meta description.</li>\n<li>One H1 per page, with a clear heading structure.</li>\n<li>Images have descriptive alt text.</li>\n<li>Canonical tags point to the preferred version of each page.</li>\n</ul>\n<h2>6. Redirects and errors</h2>\n<ul>\n<li>Old URLs redirect (301) to their new equivalents.</li>\n<li>No redirect chains or loops.</li>\n<li>Broken links are fixed.</li>\n<li>A helpful 404 page exists.</li>\n</ul>\n<h2>7. Structured data</h2>\n<ul>\n<li>Organization schema with your name, logo and contact details.</li>\n<li>BreadcrumbList on inner pages.</li>\n<li>FAQPage, Service, Article or Product schema where relevant.</li>\n<li>No errors in Google&#39;s Rich Results Test.</li>\n</ul>\n<h2>8. Security</h2>\n<ul>\n<li>HTTPS on every page, with no mixed content.</li>\n<li>The website software is up to date.</li>\n<li>Only one version of the site is accessible (for example, with or without www), with the other redirecting.</li>\n</ul>\n<h2>9. Duplicate and thin content</h2>\n<ul>\n<li>No near-identical pages competing for the same search.</li>\n<li>Filter and tracking URLs do not create duplicate pages.</li>\n<li>Thin pages are improved, merged or removed.</li>\n</ul>\n<h2>Quick checklist</h2>\n<table>\n<thead>\n<tr>\n<th>Area</th>\n<th>Key check</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Indexing</td>\n<td>Search Console, sitemap, no accidental noindex</td>\n</tr>\n<tr>\n<td>Structure</td>\n<td>Clean URLs, internal links, breadcrumbs</td>\n</tr>\n<tr>\n<td>Speed</td>\n<td>Core Web Vitals pass on mobile</td>\n</tr>\n<tr>\n<td>Mobile</td>\n<td>Works and reads well on phones</td>\n</tr>\n<tr>\n<td>On-page</td>\n<td>Unique titles, descriptions, one H1</td>\n</tr>\n<tr>\n<td>Redirects</td>\n<td>301s for old URLs, no broken links</td>\n</tr>\n<tr>\n<td>Schema</td>\n<td>Valid structured data</td>\n</tr>\n<tr>\n<td>Security</td>\n<td>HTTPS everywhere, software updated</td>\n</tr>\n<tr>\n<td>Duplicates</td>\n<td>No competing near-identical pages</td>\n</tr>\n</tbody></table>\n<h2>How Intellisoft helps</h2>\n<p>At Intellisoft, our <a href=\"/services/seo/\">SEO services</a> begin with a full technical audit and a prioritised fix list. Our <a href=\"/services/website-development/\">website development</a> team builds new websites with technical SEO built in from day one.</p>\n<p><strong>Want a technical SEO check?</strong> Share your website in our <a href=\"/enquiry?service=seo\">Project Enquiry form</a>.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>How often should I check technical SEO?</strong>\nReview Search Console monthly and run a full technical audit at least once or twice a year, and after major website changes.</p>\n<p><strong>Can technical SEO alone improve rankings?</strong>\nIt removes barriers, which can lift rankings, but you also need helpful content and trust signals.</p>\n<p><strong>Do I need a developer for technical SEO?</strong>\nSome checks you can do yourself. Fixes to code, speed and structured data usually need a developer.</p>\n",
+  "featuredImage": {
+    "og_image": "https://www.intellisoft.in/assets/images/blog/technical-seo-checklist-og.jpg",
+    "og_width": 1200,
+    "og_height": 630,
+    "card_webp": "/assets/images/blog/technical-seo-checklist-card.webp",
+    "card_jpg": "/assets/images/blog/technical-seo-checklist-card.jpg",
+    "card_width": 800,
+    "card_height": 500,
+    "hero_webp": "/assets/images/blog/technical-seo-checklist-og.webp",
+    "hero_jpg": "/assets/images/blog/technical-seo-checklist-og.jpg",
+    "alt": "Blog cover: Technical SEO Checklist for Business Websites"
+  },
+  "featuredHtml": "<picture>\n  <source srcset=\"/assets/images/blog/technical-seo-checklist-og.webp\" type=\"image/webp\">\n  <img src=\"/assets/images/blog/technical-seo-checklist-og.jpg\" alt=\"Blog cover: Technical SEO Checklist for Business Websites\" width=\"1200\" height=\"630\" fetchpriority=\"high\" decoding=\"async\">\n</picture>",
+  "cardImage": {
+    "webp": "/assets/images/blog/technical-seo-checklist-card.webp",
+    "jpg": "/assets/images/blog/technical-seo-checklist-card.jpg",
+    "width": 800,
+    "height": 500,
+    "alt": "Blog cover: Technical SEO Checklist for Business Websites"
+  },
+  "faqs": [
+    {
+      "question": "How often should I check technical SEO?",
+      "answer": "Review Search Console monthly and run a full technical audit at least once or twice a year, and after major website changes."
+    },
+    {
+      "question": "Can technical SEO alone improve rankings?",
+      "answer": "It removes barriers, which can lift rankings, but you also need helpful content and trust signals."
+    },
+    {
+      "question": "Do I need a developer for technical SEO?",
+      "answer": "Some checks you can do yourself. Fixes to code, speed and structured data usually need a developer."
+    }
+  ],
+  "canonicalPath": "/blog/technical-seo-checklist/",
+  "ogImage": "https://www.intellisoft.in/assets/images/blog/technical-seo-checklist-og.jpg",
+  "sourceFile": "64-technical-seo-checklist.md",
+  "missingLinks": []
+}
