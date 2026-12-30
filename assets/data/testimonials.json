@@ -1,0 +1,19 @@
+{
+  "testimonials": [
+    {
+      "author": "Repute Today",
+      "role": "News publishing",
+      "quote": "Intellisoft built our news publishing platform with a content system for editors and a website that readers can use reliably."
+    },
+    {
+      "author": "Teak & Terrazzo",
+      "role": "Interior design",
+      "quote": "Intellisoft delivered a clear studio website covering our services, selected projects and the way clients can contact us."
+    },
+    {
+      "author": "Sai Pet Palace",
+      "role": "Pet care",
+      "quote": "Intellisoft built a website that presents our pet care services and gives customers a simple way to get in touch."
+    }
+  ]
+}

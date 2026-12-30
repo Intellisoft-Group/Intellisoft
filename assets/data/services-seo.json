@@ -1,0 +1,578 @@
+{
+  "_readme": "Generated from intellisoft-service-pages.json. Prefer intellisoft-service-pages.json as source of truth.",
+  "practices": [
+    {
+      "slug": "software-solutions",
+      "name": "Software Solutions",
+      "title": "Software Solutions | Intellisoft",
+      "description": "Software, websites, applications, SaaS products and interface design for organisations that require controlled delivery.",
+      "h1": "Software solutions",
+      "intro": "Intellisoft designs and builds websites, web applications, mobile apps, custom software and online products that fit the way your organisation works. Every solution is planned, tested and supported after launch."
+    },
+    {
+      "slug": "digital-transformation",
+      "name": "Digital Transformation",
+      "title": "Digital Transformation | Intellisoft",
+      "description": "Digital transformation covering strategy, artificial intelligence, analytics, cybersecurity, search and marketing operations.",
+      "h1": "Digital transformation",
+      "intro": "Intellisoft helps organisations use technology to work more clearly, serve customers better and measure results. The work can include strategy, AI, analytics, cybersecurity, search, marketing and brand."
+    },
+    {
+      "slug": "cloud-it-infrastructure",
+      "name": "Cloud & IT Infrastructure",
+      "title": "Cloud and IT Infrastructure | Intellisoft",
+      "description": "Cloud migration, DevOps, domains, servers and managed platforms for organisations that require reliable infrastructure.",
+      "h1": "Cloud and IT infrastructure",
+      "intro": "Intellisoft moves, sets up and manages systems on AWS, Microsoft Azure and Google Cloud. We also cover migration, automation, domains, servers and day-to-day infrastructure, with accounts retained in your company's name."
+    },
+    {
+      "slug": "support-maintenance",
+      "name": "Support & Maintenance",
+      "title": "Support and Maintenance | Intellisoft",
+      "description": "Helpdesk, maintenance contracts, monitoring, incident resolution and backup for production systems after launch.",
+      "h1": "Support and maintenance",
+      "intro": "Intellisoft keeps websites, apps and IT systems updated, secure and available. Support covers maintenance contracts, helpdesk, issue resolution, backups and periodic reviews, with response times agreed in writing."
+    }
+  ],
+  "services": [
+    {
+      "slug": "website-development",
+      "practice": "software-solutions",
+      "name": "Website Design & Development",
+      "title": "Website Design and Development | Intellisoft",
+      "description": "Corporate website design and development, with clear information architecture, controlled delivery and support after launch.",
+      "h1": "Website design and development",
+      "intro": "Intellisoft designs and builds professional websites that load quickly, work on every device and support a clear enquiry path. Each site is planned, launched and handed over with the access and training your team needs.",
+      "keywords": [
+        "website development company",
+        "website design company",
+        "business website development",
+        "corporate website design"
+      ],
+      "redirect_from": [
+        "/service/website-development/"
+      ]
+    },
+    {
+      "slug": "web-application-development",
+      "practice": "software-solutions",
+      "name": "Web Application Development",
+      "title": "Web Application Development | Intellisoft",
+      "description": "Secure web applications, portals and dashboards for organisations that require browser-based operating systems.",
+      "h1": "Web application development",
+      "intro": "Intellisoft builds web applications that customers, staff or partners use to complete tasks and work with data. The system is designed around your workflows, with role-based access, a clear admin and room to grow after the first release.",
+      "keywords": [
+        "web app development company",
+        "web application development services",
+        "custom web portal development"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "ecommerce-development",
+      "practice": "software-solutions",
+      "name": "E-commerce Development",
+      "title": "E-commerce Development | Intellisoft",
+      "description": "Intellisoft designs and builds online stores with clear catalogues, trusted checkout, payments, inventory and admin tools your team can run after launch.",
+      "h1": "E-commerce development",
+      "intro": "Intellisoft designs and builds online stores that customers can shop with confidence and your team can operate after launch. We plan the catalogue, checkout, payments, shipping and inventory, then hand over an admin your staff can use for orders, stock and customers.",
+      "keywords": [
+        "ecommerce website development company",
+        "online store development",
+        "ecommerce app development",
+        "shopify development"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "mobile-app-development",
+      "practice": "software-solutions",
+      "name": "Mobile App Development",
+      "title": "Mobile App Development | Intellisoft",
+      "description": "Android and iOS applications for customers, staff and field teams, with defined scope and support after launch.",
+      "h1": "Mobile app development",
+      "intro": "Intellisoft designs and builds mobile apps that customers can rely on and teams can operate. We plan the first release, publish to the stores under your accounts and support the app after launch.",
+      "keywords": [
+        "mobile app development company",
+        "android app development",
+        "ios app development",
+        "flutter app development company"
+      ],
+      "redirect_from": [
+        "/service/app-development/"
+      ]
+    },
+    {
+      "slug": "custom-software-development",
+      "practice": "software-solutions",
+      "name": "Custom Software Development",
+      "title": "Custom Software Development | Intellisoft",
+      "description": "Custom software for operational processes, with defined scope, controlled delivery and support after production release.",
+      "h1": "Custom software development",
+      "intro": "Intellisoft builds custom software for processes that packaged tools do not fit. The system connects teams and data, reduces manual work and remains owned by your organisation after handover.",
+      "keywords": [
+        "custom software development company",
+        "custom software development services",
+        "bespoke software development"
+      ],
+      "redirect_from": [
+        "/service/software-development/"
+      ]
+    },
+    {
+      "slug": "saas-development",
+      "practice": "software-solutions",
+      "name": "SaaS Application Development",
+      "title": "SaaS Application Development | Intellisoft",
+      "description": "SaaS products with user accounts, billing, administration controls and a supported path to production launch.",
+      "h1": "SaaS application development",
+      "intro": "Intellisoft builds software-as-a-service products with secure customer accounts, subscription billing and administration tools. The platform is designed so each customer's data stays separate as usage grows.",
+      "keywords": [
+        "saas development company",
+        "saas application development services",
+        "saas product development"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "mvp-product-development",
+      "practice": "software-solutions",
+      "name": "MVP & Product Development",
+      "title": "MVP and Product Development | Intellisoft",
+      "description": "First product versions that organisations can launch, evaluate and improve against defined operating criteria.",
+      "h1": "MVP and product development",
+      "intro": "Intellisoft builds a minimum viable product with the features required to test the idea with real users. Once the first release is live, the same team can improve and extend it from actual use.",
+      "keywords": [
+        "mvp development company",
+        "mvp development for startups",
+        "software product development company",
+        "product engineering services"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "crm-erp-development",
+      "practice": "software-solutions",
+      "name": "CRM & ERP Development",
+      "title": "CRM and ERP Development | Intellisoft",
+      "description": "CRM and ERP systems that bring sales, stock, operations and accounts into one controlled working process.",
+      "h1": "CRM and ERP development",
+      "intro": "Intellisoft builds CRM, ERP, HR and inventory software around the way your organisation works. Teams share current data, and managers can see enquiries, stock and activity without chasing spreadsheets.",
+      "keywords": [
+        "crm software development company",
+        "erp software development company",
+        "custom crm development",
+        "hrms software development"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "ui-ux-design",
+      "practice": "software-solutions",
+      "name": "UI/UX Design",
+      "title": "UI/UX Design | Intellisoft",
+      "description": "Interface and experience design for websites, applications and internal tools, from research through production design.",
+      "h1": "UI/UX design",
+      "intro": "Intellisoft researches users, maps journeys and designs clear screens for websites, applications and internal tools. You review and approve the design before development starts.",
+      "keywords": [
+        "ui ux design company",
+        "ui ux design services",
+        "app ui design",
+        "website ux design"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "software-testing-qa",
+      "practice": "software-solutions",
+      "name": "Software Testing & QA",
+      "title": "Software Testing and QA | Intellisoft",
+      "description": "Software testing and quality assurance for websites, applications and enterprise systems before production release.",
+      "h1": "Software testing and QA",
+      "intro": "Intellisoft tests websites, apps and software for function, speed, security and device coverage. We test systems we build and systems built by other teams, and we report issues with clear severity.",
+      "keywords": [
+        "software testing services",
+        "qa testing company",
+        "automation testing services",
+        "mobile app testing services"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "api-integration",
+      "practice": "software-solutions",
+      "name": "API & Enterprise Integration",
+      "title": "API and Enterprise Integration | Intellisoft",
+      "description": "API and enterprise integration connecting websites, software and operating systems through reliable interfaces.",
+      "h1": "API and enterprise integration",
+      "intro": "Intellisoft connects ERP, CRM, payments, accounting and other tools through secure APIs. Data moves between systems automatically, and failed transfers are monitored rather than discovered later.",
+      "keywords": [
+        "api integration services",
+        "enterprise software integration",
+        "erp integration services",
+        "crm integration"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "digital-transformation-consulting",
+      "practice": "digital-transformation",
+      "name": "Digital Transformation Consulting",
+      "title": "Digital Transformation Consulting | Intellisoft",
+      "description": "Consulting that defines processes, systems and customer journeys before a technology build begins.",
+      "h1": "Digital transformation consulting",
+      "intro": "Intellisoft reviews current processes and systems, then sets a clear sequence of technology work. The roadmap shows what to do first, what it will cost and how results will be measured.",
+      "keywords": [
+        "digital transformation consulting services",
+        "digital transformation company",
+        "it consulting company",
+        "technology consulting"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "ai-ml-solutions",
+      "practice": "digital-transformation",
+      "name": "AI & Machine Learning Solutions",
+      "title": "AI and Machine Learning | Intellisoft",
+      "description": "Artificial intelligence and machine learning solutions that support defined decisions and operating workflows.",
+      "h1": "AI and machine learning",
+      "intro": "Intellisoft builds AI that solves a defined operating problem, such as reading documents, reducing repetitive work or forecasting demand. We start with the process and the available data, then integrate the result into the systems your team already uses.",
+      "keywords": [
+        "ai development company",
+        "machine learning development services",
+        "generative ai development services",
+        "ai solutions for business"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "ai-chatbot-agent-development",
+      "practice": "digital-transformation",
+      "name": "AI Chatbot & Agent Development",
+      "title": "AI Chatbot and Agent Development | Intellisoft",
+      "description": "AI chatbots and agents that handle routine requests and escalate to a person when judgement is required.",
+      "h1": "AI chatbot and agent development",
+      "intro": "Intellisoft builds AI chatbots and agents for websites, WhatsApp and phone. They answer questions, capture leads and pass conversations that need a person, with the history attached.",
+      "keywords": [
+        "ai chatbot development company",
+        "ai agent development company",
+        "whatsapp chatbot development",
+        "ai voice agent"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "data-analytics-bi",
+      "practice": "digital-transformation",
+      "name": "Data Analytics & BI",
+      "title": "Data Analytics and BI | Intellisoft",
+      "description": "Data analytics and Power BI dashboards built from the systems an organisation already operates.",
+      "h1": "Data analytics and Power BI",
+      "intro": "Intellisoft brings operating data together and turns it into dashboards and scheduled reports. Managers can see what is working and where to act without waiting for a monthly spreadsheet.",
+      "keywords": [
+        "data analytics services",
+        "power bi consulting services",
+        "business intelligence dashboard development"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "cybersecurity",
+      "practice": "digital-transformation",
+      "name": "Cybersecurity Services",
+      "title": "Cybersecurity | Intellisoft",
+      "description": "Cybersecurity and VAPT for websites, applications, networks and business systems, with documented findings.",
+      "h1": "Cybersecurity and VAPT",
+      "intro": "Intellisoft tests systems for weaknesses, helps close the findings and sets up monitoring and practical policies. Every risk is explained in plain language with a clear action.",
+      "keywords": [
+        "cybersecurity services",
+        "vapt services",
+        "website security audit",
+        "cybersecurity for organisations"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "digital-marketing",
+      "practice": "digital-transformation",
+      "name": "Digital Marketing Services",
+      "title": "Digital Marketing | Intellisoft",
+      "description": "Digital marketing across search, social and paid channels, with tracking, reporting and accountable measurement.",
+      "h1": "Digital marketing",
+      "intro": "Intellisoft plans and runs search, social, content and messaging campaigns that are measured against leads and sales. You receive a clear report on spend, enquiries and the next actions.",
+      "keywords": [
+        "digital marketing services",
+        "digital marketing services",
+        "social media marketing services",
+        "google ads management services"
+      ],
+      "redirect_from": [
+        "/service/digital-marketing/"
+      ]
+    },
+    {
+      "slug": "seo",
+      "practice": "digital-transformation",
+      "name": "SEO Services",
+      "title": "SEO | Intellisoft",
+      "description": "Search engine optimisation covering technical foundations and content aligned to the searches organisations need to serve.",
+      "h1": "SEO services",
+      "intro": "Intellisoft improves how a website is crawled, understood and ranked for the searches customers actually use. We audit the site, fix technical issues, strengthen pages and report rankings, traffic and enquiries.",
+      "keywords": [
+        "seo services",
+        "seo company",
+        "local seo services",
+        "ecommerce seo services",
+        "seo services company"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "cloud-migration",
+      "practice": "cloud-it-infrastructure",
+      "name": "Cloud Migration",
+      "title": "Cloud Migration | Intellisoft",
+      "description": "Cloud migration of applications and data, including testing, cutover planning and support after transition.",
+      "h1": "Cloud migration",
+      "intro": "Intellisoft plans and carries out cloud migration so systems move with limited downtime. We assess the current estate, choose the platform, migrate in stages and test before users switch over.",
+      "keywords": [
+        "cloud migration services",
+        "on premise to cloud migration",
+        "cloud consulting company"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "devops-automation",
+      "practice": "cloud-it-infrastructure",
+      "name": "DevOps & Automation",
+      "title": "DevOps and Automation | Intellisoft",
+      "description": "DevOps pipelines, monitoring and infrastructure automation for reliable software releases.",
+      "h1": "DevOps and automation",
+      "intro": "Intellisoft sets up pipelines, containers, infrastructure as code and monitoring for software releases. Your team receives documentation and training so the process can be operated after handover.",
+      "keywords": [
+        "devops services company",
+        "devops consulting services",
+        "ci cd pipeline setup",
+        "kubernetes consulting services"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "aws",
+      "practice": "cloud-it-infrastructure",
+      "name": "AWS Cloud Services",
+      "title": "AWS Cloud | Intellisoft",
+      "description": "AWS setup, migration, monitoring and day-to-day management for production workloads.",
+      "h1": "AWS cloud services",
+      "intro": "Intellisoft sets up, migrates and runs workloads on Amazon Web Services. Accounts stay in your company's name, and we review security, reliability and monthly cost.",
+      "keywords": [
+        "aws consulting services",
+        "aws cloud services company",
+        "aws cost optimization services",
+        "aws migration"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "microsoft-azure",
+      "practice": "cloud-it-infrastructure",
+      "name": "Microsoft Azure Services",
+      "title": "Microsoft Azure | Intellisoft",
+      "description": "Microsoft Azure setup, migration and ongoing management for business applications and data.",
+      "h1": "Microsoft Azure cloud services",
+      "intro": "Intellisoft designs, migrates and manages Microsoft Azure environments. We connect identity and Microsoft 365 where required, and we review performance, access and cost.",
+      "keywords": [
+        "microsoft azure consulting services",
+        "azure migration services",
+        "azure cloud services"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "google-cloud",
+      "practice": "cloud-it-infrastructure",
+      "name": "Google Cloud Services",
+      "title": "Google Cloud | Intellisoft",
+      "description": "Google Cloud setup, migration and ongoing management for business applications and data.",
+      "h1": "Google Cloud services",
+      "intro": "Intellisoft plans, migrates and manages Google Cloud environments for applications, data and AI workloads. We set up secure access, monitor performance and review monthly cost.",
+      "keywords": [
+        "google cloud consulting services",
+        "gcp migration services",
+        "google cloud partner"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "managed-it-infrastructure",
+      "practice": "cloud-it-infrastructure",
+      "name": "Managed IT Infrastructure",
+      "title": "Managed IT Infrastructure | Intellisoft",
+      "description": "Managed servers, networks and cloud resources so production systems remain monitored and maintained.",
+      "h1": "Managed IT infrastructure",
+      "intro": "Intellisoft monitors and maintains the infrastructure your organisation runs on. Updates, backups, access and incidents are handled against an agreed plan, with a monthly report.",
+      "keywords": [
+        "managed it services",
+        "it infrastructure management services",
+        "network management services",
+        "managed it infrastructure"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "domain-management",
+      "practice": "cloud-it-infrastructure",
+      "name": "Domain Management",
+      "title": "Domain Management | Intellisoft",
+      "description": "Domain DNS, renewals and transfers, with the domain retained in the organisation's name.",
+      "h1": "Domain management",
+      "intro": "Intellisoft manages the domain that customers use to reach your website and email. Ownership stays with your company, and DNS, renewals and transfers are recorded so services keep working.",
+      "keywords": [
+        "domain management services",
+        "dns management services",
+        "domain renewal and transfer",
+        "business domain management"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "server-management",
+      "practice": "cloud-it-infrastructure",
+      "name": "Server Management",
+      "title": "Server Management | Intellisoft",
+      "description": "Server management covering monitoring, patching, access control and backups for production environments.",
+      "h1": "Server management",
+      "intro": "Intellisoft manages office, hosted and cloud servers so updates, access and backups stay under control. Administrator accounts remain in your company's name, and the work is reported in plain language.",
+      "keywords": [
+        "server management services",
+        "managed server services",
+        "linux server management",
+        "windows server management"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "application-maintenance-support",
+      "practice": "support-maintenance",
+      "name": "Application Maintenance & Support",
+      "title": "Application Maintenance and Support | Intellisoft",
+      "description": "Maintenance of websites, applications and software after launch, including fixes, updates and monitoring.",
+      "h1": "Application maintenance and support",
+      "intro": "Intellisoft maintains websites, applications and business software so they stay secure, available and useful. We support systems we built and systems built by other teams, after a short review.",
+      "keywords": [
+        "software maintenance and support services",
+        "application maintenance services",
+        "website maintenance services",
+        "app maintenance"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "annual-maintenance-contract",
+      "practice": "support-maintenance",
+      "name": "Annual Maintenance Contracts",
+      "title": "Annual Maintenance Contracts | Intellisoft",
+      "description": "Annual maintenance contracts with planned support, updates and a defined response path.",
+      "h1": "Annual maintenance contracts",
+      "intro": "Intellisoft annual maintenance contracts cover updates, backups, monitoring, fixes and a monthly allowance of small changes. Response times and reporting are agreed in writing.",
+      "keywords": [
+        "software amc services",
+        "website amc services",
+        "it amc services",
+        "annual maintenance contract for software"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "it-helpdesk-support",
+      "practice": "support-maintenance",
+      "name": "IT Helpdesk & Technical Support",
+      "title": "IT Helpdesk and Technical Support | Intellisoft",
+      "description": "IT helpdesk support for staff devices, user accounts and the operating systems they use.",
+      "h1": "IT helpdesk and technical support",
+      "intro": "Intellisoft helpdesk support resolves login, device, software and access issues for staff. Every request is logged, so response times and recurring problems can be reviewed.",
+      "keywords": [
+        "IT support services for organisations",
+        "it helpdesk outsourcing",
+        "remote it support services",
+        "technical support services"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "bug-fixing",
+      "practice": "support-maintenance",
+      "name": "Bug Fixing & Issue Resolution",
+      "title": "Bug Fixing and Issue Resolution | Intellisoft",
+      "description": "Diagnosis and resolution of faults in websites, applications and software, with a record of each correction.",
+      "h1": "Bug fixing and issue resolution",
+      "intro": "Intellisoft finds the cause of software faults, fixes them and tests the correction. We work on systems we built and systems built by other developers, and we report what went wrong.",
+      "keywords": [
+        "website bug fixing services",
+        "app bug fixing",
+        "fix website errors",
+        "software issue resolution"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "performance-optimisation",
+      "practice": "support-maintenance",
+      "name": "Website & App Performance Optimisation",
+      "title": "Performance Optimisation | Intellisoft",
+      "description": "Website and application performance work covering page speed, code quality and Core Web Vitals.",
+      "h1": "Website and app performance optimisation",
+      "intro": "Intellisoft measures how quickly websites and apps respond, then fixes the images, code, queries and hosting that slow them down. We measure before and after, and we can keep monitoring as traffic grows.",
+      "keywords": [
+        "website speed optimization services",
+        "page speed optimization",
+        "application performance monitoring",
+        "core web vitals"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "backup-disaster-recovery",
+      "practice": "support-maintenance",
+      "name": "Backup & Disaster Recovery",
+      "title": "Backup and Disaster Recovery | Intellisoft",
+      "description": "Backup and disaster recovery so organisational data can be restored after an incident.",
+      "h1": "Backup and disaster recovery",
+      "intro": "Intellisoft sets up automatic backups, keeps copies in separate locations and tests restores. If hardware fails, data is deleted or ransomware strikes, the recovery path is already defined.",
+      "keywords": [
+        "backup and disaster recovery services",
+        "data backup and disaster recovery services",
+        "cloud backup services for business"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "it-infrastructure-audit",
+      "practice": "support-maintenance",
+      "name": "IT Infrastructure Audit",
+      "title": "IT Infrastructure Audit | Intellisoft",
+      "description": "Audit of servers, networks, cloud setup and security gaps, with practical next steps for the organisation.",
+      "h1": "IT infrastructure audit",
+      "intro": "Intellisoft audits the technology an organisation runs on and reports what is working, what is at risk and what to fix first. The findings include practical costs and a sequence of work.",
+      "keywords": [
+        "it infrastructure audit services",
+        "IT audit services for organisations",
+        "it health check"
+      ],
+      "redirect_from": []
+    },
+    {
+      "slug": "branding-logo-design",
+      "practice": "digital-transformation",
+      "name": "Branding & Logo Design",
+      "title": "Branding and Logo Design | Intellisoft",
+      "description": "Logo design and branding, including identity, guidelines and editable files retained by the organisation.",
+      "h1": "Logo design and branding",
+      "intro": "Intellisoft designs logos and brand identities for new companies and established organisations. You receive the files, variations and guidelines needed for websites, documents, social media and print.",
+      "keywords": [],
+      "redirect_from": []
+    }
+  ]
+}

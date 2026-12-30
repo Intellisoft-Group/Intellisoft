@@ -1,0 +1,41 @@
+{
+  "intro": "Intellisoft is a technology company. We design, build and support software, cloud systems and digital services for organisations that need reliable systems. Teams work with a written scope, named owners and professional delivery standards.",
+  "openings": [
+    {
+      "id": "fullstack",
+      "title": "Full Stack Developer",
+      "type": "Full-time",
+      "team": "Engineering"
+    },
+    {
+      "id": "uiux",
+      "title": "UI/UX Designer",
+      "type": "Full-time",
+      "team": "Design"
+    },
+    {
+      "id": "cloud",
+      "title": "Cloud Engineer (AWS/Azure)",
+      "type": "Full-time",
+      "team": "Infrastructure"
+    },
+    {
+      "id": "ba",
+      "title": "Business Analyst",
+      "type": "Full-time",
+      "team": "Consulting"
+    },
+    {
+      "id": "intern-dev",
+      "title": "Software Development Intern",
+      "type": "Internship",
+      "team": "Engineering"
+    },
+    {
+      "id": "intern-marketing",
+      "title": "Digital Marketing Intern",
+      "type": "Internship",
+      "team": "Growth"
+    }
+  ]
+}

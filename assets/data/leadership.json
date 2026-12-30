@@ -1,0 +1,42 @@
+{
+  "title": "Our Leadership",
+  "lead": "The leaders responsible for client partnerships, governance and delivery quality.",
+  "leaders": [
+    {
+      "slug": "abdul-rasheed",
+      "name": "Abdul Rasheed",
+      "title": "Chairman",
+      "portrait": "assets/images/leadership/abdul-rasheed.jpg",
+      "initials": "AR",
+      "summary": "Abdul Rasheed provides board-level direction for Intellisoft, with a focus on strategy, governance and client relationships.",
+      "paragraphs": [
+        "As Chairman, Abdul Rasheed oversees Intellisoft’s strategic direction and governance. He sets expectations for disciplined growth, ethical business practice and clear client partnerships.",
+        "His role is to keep the company dependable for organisations that expect structured delivery and accountable leadership.",
+        "Under his guidance, Intellisoft continues to develop its software, cloud, consulting and digital services while remaining accountable for the work it delivers."
+      ],
+      "focus": [
+        "Board governance and strategic oversight",
+        "Long-term partnership culture",
+        "Ethical growth and enterprise trust"
+      ]
+    },
+    {
+      "slug": "mahammad-rafi",
+      "name": "Mahammad Rafi",
+      "title": "Chief Executive Officer",
+      "portrait": "assets/images/leadership/mahammad-rafi.jpg",
+      "initials": "MR",
+      "summary": "Mahammad Rafi leads Intellisoft’s day-to-day strategy and delivery, aligning engineering, consulting and client work.",
+      "paragraphs": [
+        "As Chief Executive Officer, Mahammad Rafi is responsible for operating strategy, delivery quality and business development. He works with engineering, consulting and client teams to turn business requirements into reliable systems.",
+        "His focus is practical leadership: a written scope, disciplined execution, and communication that keeps stakeholders aligned from planning through launch and support.",
+        "He expects teams to deliver software, websites, applications and infrastructure that organisations can operate after launch."
+      ],
+      "focus": [
+        "Strategy and operational excellence",
+        "Client outcomes and delivery quality",
+        "Product, engineering, and team growth"
+      ]
+    }
+  ]
+}

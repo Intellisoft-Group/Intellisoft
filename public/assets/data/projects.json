@@ -1,0 +1,235 @@
+{
+  "projects": [
+    {
+      "id": "repute-media-group",
+      "brand": "Repute Media Group",
+      "title": "Corporate Media Group Website",
+      "industry": "Media Group",
+      "website": "https://www.reputemediagroup.com/",
+      "summary": "Intellisoft designed and developed the Repute Media Group corporate website, presenting the group’s brands, services and a clear path for business enquiries.",
+      "outcome": "The group now has a clear corporate website that presents its brands and services and gives visitors a direct path to enquire. Editors and stakeholders can point people to one official source instead of scattered pages.",
+      "tags": [
+        "Brand Website",
+        "Corporate Site",
+        "SEO"
+      ],
+      "image": "assets/images/projects/repute-media-group.jpg",
+      "featured": true,
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Schema.org SEO",
+        "Open Graph",
+        "Cloudflare CDN"
+      ],
+      "architecture": "A content-led corporate marketing site with clear sections for group overview, brands, services, and contact. Built with semantic HTML, Schema.org and Open Graph metadata, and Cloudflare CDN for performance and search-friendly delivery.",
+      "features": [
+        "Group brand storytelling and capability overview",
+        "Services and media offering presentation",
+        "Clear enquiry and contact options",
+        "Mobile-first responsive layout",
+        "Foundational on-page SEO"
+      ],
+      "deliverables": [
+        "Corporate marketing website",
+        "Responsive UI",
+        "Services and brand sections",
+        "Contact and enquiry options"
+      ]
+    },
+    {
+      "id": "repute-today",
+      "tags": [
+        "Brand Website",
+        "CMS",
+        "CDN"
+      ],
+      "brand": "Repute Today",
+      "image": "assets/images/projects/repute-today.jpg",
+      "stack": [
+        "Next.js",
+        "Strapi",
+        "PostgreSQL",
+        "Redis",
+        "Cloudflare",
+        "AWS S3"
+      ],
+      "title": "News Publishing & CMS Platform",
+      "outcome": "Editors can publish faster, and readers get news pages that load quickly. The publishing process is simpler for the team that updates the site every day.",
+      "summary": "Intellisoft built the Repute Today news platform, with editorial workflows, caching and timely publishing for editors and readers.",
+      "website": "https://www.reputetoday.com/",
+      "featured": true,
+      "features": [
+        "Public news website with category, tag, and author archives",
+        "Rich-text editor with embed support (Twitter, YouTube)",
+        "Breaking news banner with scheduled publish",
+        "SEO metadata and Open Graph auto-generation",
+        "Image auto-resize and WebP conversion on upload"
+      ],
+      "industry": "News Media",
+      "architecture": "Strapi headless CMS serves content via REST APIs. Next.js generates static and ISR pages for articles. Cloudflare caches HTML at the edge. Redis caches API responses for category listing pages. AWS S3 stores optimized WebP images.",
+      "deliverables": [
+        "Public news site",
+        "Editor CMS",
+        "CDN configuration",
+        "Migration tooling"
+      ]
+    },
+    {
+      "id": "teak-and-terrazzo",
+      "tags": [
+        "Brand Website",
+        "Interior Design",
+        "SEO"
+      ],
+      "brand": "Teak & Terrazzo",
+      "image": "assets/images/projects/teak-and-terrazzo.jpg",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "WhatsApp Click-to-Chat",
+        "Technical SEO",
+        "Cloudflare CDN"
+      ],
+      "title": "Interior Design Studio Website",
+      "outcome": "The studio website presents completed projects on mobile and desktop, and visitors can request a consultation without hunting for contact details.",
+      "summary": "Intellisoft designed and built the website for Teak & Terrazzo, an interior design studio in Hyderabad, covering services, selected projects, process and enquiry paths.",
+      "website": "https://www.teakandterrazzo.com/",
+      "featured": true,
+      "features": [
+        "A clear introduction to the Hyderabad studio",
+        "Service pages covering consultancy, space planning, residential and commercial interiors",
+        "Selected project highlights with residential case imagery",
+        "Clear process narrative from consultation to handover",
+        "Contact, WhatsApp and location details so visitors can get in touch",
+        "Mobile-first layout and foundational on-page SEO"
+      ],
+      "industry": "Interior Design",
+      "architecture": "A fast website with clear sections for services, selected projects, process and contact. It includes WhatsApp contact, search-friendly page structure, and Cloudflare delivery for visitors in Hyderabad.",
+      "deliverables": [
+        "Marketing website",
+        "Responsive UI",
+        "Services and projects sections",
+        "Contact and enquiry options"
+      ]
+    },
+    {
+      "id": "sai-pet-palace",
+      "tags": [
+        "Brand Website",
+        "Local Business",
+        "SEO"
+      ],
+      "brand": "Sai Pet Palace",
+      "image": "assets/images/projects/sai-pet-palace.jpg",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Local SEO",
+        "Google Business Profile",
+        "Cloudflare CDN"
+      ],
+      "title": "Pet Care Business Website",
+      "outcome": "Pet owners can understand the services, see how to reach the business and make contact from a phone or desktop.",
+      "summary": "Intellisoft built the Sai Pet Palace website, presenting pet care services, facilities and contact options so customers can find and reach the business.",
+      "website": "https://saipetpalace.com/",
+      "featured": true,
+      "features": [
+        "Service highlights for pet care offerings",
+        "Business introduction and trust-building content",
+        "Contact and inquiry paths for pet owners",
+        "Mobile-first responsive layout",
+        "Foundational on-page SEO for local discovery"
+      ],
+      "industry": "Pet Care",
+      "architecture": "A service-led local business website with clear information architecture for offerings, about, and contact. Optimized for mobile discovery, local SEO, Google Business Profile alignment, and Cloudflare CDN delivery.",
+      "deliverables": [
+        "Marketing website",
+        "Responsive UI",
+        "Services sections",
+        "Contact and enquiry options"
+      ]
+    },
+    {
+      "id": "ethican-biologicals",
+      "tags": [
+        "Brand Website",
+        "B2B",
+        "Animal Health"
+      ],
+      "brand": "Ethican Biologicals",
+      "image": "assets/images/content/photo-1576091160399-112ba8d25d1d.jpg",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "B2B SEO",
+        "Schema.org",
+        "Secure contact forms"
+      ],
+      "title": "Animal Health and Aquaculture Website",
+      "outcome": "Partners and buyers can review the animal health, aquaculture and veterinary product range and send an enquiry from the same website.",
+      "summary": "Intellisoft delivered the Ethican Biologicals website for a company that supplies animal health, aquaculture and veterinary products. The site presents the product range and gives partners and buyers a clear way to enquire.",
+      "website": "https://ethicanbiologicals.com/",
+      "featured": true,
+      "features": [
+        "Trade and distribution of animal and aquaculture feed supplements, feeds, and veterinary and pharmaceutical products",
+        "Animal feed supplements, aqua and fish feed and supplements, and fodder",
+        "Pharmaceutical medicines, including anthelmintics",
+        "Related treatment and healthcare services",
+        "Clear contact and enquiry options for partners and buyers",
+        "Mobile-first responsive layout",
+        "Foundational on-page SEO"
+      ],
+      "industry": "Animal Health & Aquaculture",
+      "architecture": "A corporate marketing site structured around company overview, product offerings, and contact. Built with Schema.org markup, B2B SEO foundations, and secure contact forms so partners and buyers can review animal feed supplements, aqua and fish feed, fodder, and veterinary and pharmaceutical products.",
+      "deliverables": [
+        "Corporate marketing website",
+        "Responsive UI",
+        "Offerings and about sections",
+        "Contact and enquiry options"
+      ]
+    },
+    {
+      "id": "infacts",
+      "tags": [
+        "Mobile App",
+        "News Media",
+        "CMS"
+      ],
+      "brand": "Infacts",
+      "image": "assets/images/projects/mobile.jpg",
+      "stack": [
+        "Flutter",
+        "Node.js",
+        "PostgreSQL",
+        "Redis",
+        "Firebase Cloud Messaging",
+        "AWS S3"
+      ],
+      "title": "Short News Mobile App",
+      "outcome": "Readers can follow short news updates quickly, and editors have a simpler publishing process for new stories and alerts.",
+      "summary": "Intellisoft designed and developed Infacts, a short-news mobile application with category feeds, breaking-news alerts and an editorial content system.",
+      "website": "",
+      "featured": true,
+      "features": [
+        "Swipeable short-form news cards with crisp summaries",
+        "Category-based feeds and bookmarking for readers",
+        "Real-time breaking news push notifications",
+        "Editorial CMS for drafting, scheduling, and publishing stories",
+        "Fast image loading and offline-friendly reading cache"
+      ],
+      "industry": "News Media",
+      "architecture": "A cross-platform Flutter mobile app backed by Node.js REST APIs, PostgreSQL for structured stories and categories, Redis for low-latency feed caching, Firebase Cloud Messaging for breaking-news push alerts, and AWS S3 for optimized media delivery.",
+      "deliverables": [
+        "Cross-platform mobile app (Android & iOS)",
+        "Editorial CMS & publishing workflow",
+        "Backend API & push notification service",
+        "Cloud media storage and caching"
+      ]
+    }
+  ]
+}
